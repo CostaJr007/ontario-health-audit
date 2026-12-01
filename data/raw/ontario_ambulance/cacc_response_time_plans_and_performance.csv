@@ -1,0 +1,487 @@
+CACC Location,Reporting Year,Patient Severity,Response Time Plan (minutes),"Planned Response
+(%)","Performance
+(%)"
+Cambridge,2023,CTAS 1,2,80.00%,TBD
+Cambridge,2023,SCA,2,80.00%,TBD
+Georgian,2023,CTAS 1,2,80.00%,TBD
+Georgian,2023,SCA,2,80.00%,TBD
+Hamilton,2023,CTAS 1,2,80.00%,TBD
+Hamilton,2023,SCA,2,80.00%,TBD
+Kenora,2023,CTAS 1,2,80.00%,TBD
+Kenora,2023,SCA,2,80.00%,TBD
+Kingston,2023,CTAS 1,2,80.00%,TBD
+Kingston,2023,SCA,2,80.00%,TBD
+Lindsay,2023,CTAS 1,2,80.00%,TBD
+Lindsay,2023,SCA,2,80.00%,TBD
+London,2023,CTAS 1,2,80.00%,TBD
+London,2023,SCA,2,80.00%,TBD
+Mississauga,2023,CTAS 1,No data available,No data available,TBD
+Mississauga,2023,SCA,No data available,No data available,TBD
+Muskoka,2023,CTAS 1,2,80.00%,TBD
+Muskoka,2023,SCA,2,80.00%,TBD
+Niagara,2023,CTAS 1,2,90.00%,TBD
+Niagara,2023,SCA,2,90.00%,TBD
+North Bay,2023,CTAS 1,2,80.00%,TBD
+North Bay,2023,SCA,2,80.00%,TBD
+Oshawa,2023,CTAS 1,2,80.00%,TBD
+Oshawa,2023,SCA,2,80.00%,TBD
+Ottawa,2023,CTAS 1,2,80.00%,TBD
+Ottawa,2023,SCA,2,80.00%,TBD
+Parry Sound,2023,CTAS 1,2,80.00%,TBD
+Parry Sound,2023,SCA,2,80.00%,TBD
+Renfrew,2023,CTAS 1,2,80.00%,TBD
+Renfrew,2023,SCA,2,80.00%,TBD
+Sault Ste. Marie,2023,CTAS 1,2,80.00%,TBD
+Sault Ste. Marie,2023,SCA,2,80.00%,TBD
+Sudbury,2023,CTAS 1,2,80.00%,TBD
+Sudbury,2023,SCA,2,80.00%,TBD
+Thunder Bay,2023,CTAS 1,2,80.00%,TBD
+Thunder Bay,2023,SCA,2,80.00%,TBD
+Timmins,2023,CTAS 1,2,80.00%,TBD
+Timmins,2023,SCA,2,80.00%,TBD
+Toronto,2023,CTAS 1,2,80.00%,TBD
+Toronto,2023,SCA,2,80.00%,TBD
+Wallaceburg,2023,CTAS 1,2,80.00%,TBD
+Wallaceburg,2023,SCA,2,80.00%,TBD
+Windsor,2023,CTAS 1,2,80.00%,TBD
+Windsor,2023,SCA,2,80.00%,TBD
+Cambridge,2022,CTAS 1,2,80.00%,78.03%
+Cambridge,2022,SCA,2,80.00%,86.76%
+Georgian,2022,CTAS 1,2,80.00%,61.64%
+Georgian,2022,SCA,2,80.00%,70.51%
+Hamilton,2022,CTAS 1,2,80.00%,74.57%
+Hamilton,2022,SCA,2,80.00%,83.87%
+Kenora,2022,CTAS 1,2,80.00%,90.21%
+Kenora,2022,SCA,2,80.00%,86.67%
+Kingston,2022,CTAS 1,2,80.00%,75.17%
+Kingston,2022,SCA,2,80.00%,79.41%
+Lindsay,2022,CTAS 1,2,80.00%,70.16%
+Lindsay,2022,SCA,2,80.00%,79.84%
+London,2022,CTAS 1,2,80.00%,72.56%
+London,2022,SCA,2,80.00%,80.99%
+Mississauga,2022,CTAS 1,2,80.00%,57.76%
+Mississauga,2022,SCA,2,80.00%,78.95%
+Muskoka,2022,CTAS 1,2,80.00%,95.83%
+Muskoka,2022,SCA,2,80.00%,95.50%
+Niagara,2022,CTAS 1,2,90.00%,63.10%
+Niagara,2022,SCA,2,90.00%,75.30%
+North Bay,2022,CTAS 1,2,80.00%,88.77%
+North Bay,2022,SCA,2,80.00%,92.86%
+Oshawa,2022,CTAS 1,2,80.00%,66.45%
+Oshawa,2022,SCA,2,80.00%,78.36%
+Ottawa,2022,CTAS 1,2,80.00%,75.50%
+Ottawa,2022,SCA,2,80.00%,80.20%
+Parry Sound,2022,CTAS 1,2,80.00%,82.26%
+Parry Sound,2022,SCA,2,80.00%,79.13%
+Renfrew,2022,CTAS 1,2,80.00%,76.96%
+Renfrew,2022,SCA,2,80.00%,85.05%
+Sault Ste. Marie,2022,CTAS 1,2,90.00%,87.60%
+Sault Ste. Marie,2022,SCA,2,90.00%,90.00%
+Sudbury,2022,CTAS 1,2,80.00%,76.72%
+Sudbury,2022,SCA,2,80.00%,83.80%
+Thunder Bay,2022,CTAS 1,2,80.00%,79.25%
+Thunder Bay,2022,SCA,2,80.00%,80.00%
+Timmins,2022,CTAS 1,2,80.00%,79.71%
+Timmins,2022,SCA,2,80.00%,85.37%
+Toronto,2022,CTAS 1,2,80.00%,67.00%
+Toronto,2022,SCA,2,80.00%,66.40%
+Wallaceburg,2022,CTAS 1,2,80.00%,75.06%
+Wallaceburg,2022,SCA,2,80.00%,81.58%
+Windsor,2022,CTAS 1,2,80.00%,87.29%
+Windsor,2022,SCA,2,80.00%,93.22%
+Cambridge,2021,CTAS 1,2,80.00%,81.13%
+Cambridge,2021,SCA,2,80.00%,85.68%
+Georgian,2021,CTAS 1,2,80.00%,71.88%
+Georgian,2021,SCA,2,80.00%,77.41%
+Hamilton,2021,CTAS 1,2,80.00%,76.64%
+Hamilton,2021,SCA,2,80.00%,78.48%
+Kenora,2021,CTAS 1,2,80.00%,91.18%
+Kenora,2021,SCA,2,80.00%,92.98%
+Kingston,2021,CTAS 1,2,80.00%,80.25%
+Kingston,2021,SCA,2,80.00%,80.75%
+Lindsay,2021,CTAS 1,2,80.00%,79.95%
+Lindsay,2021,SCA,2,80.00%,87.56%
+London,2021,CTAS 1,2,80.00%,75.94%
+London,2021,SCA,2,80.00%,82.64%
+Mississauga,2021,CTAS 1,2,80.00%,60.59%
+Mississauga,2021,SCA,2,80.00%,64.94%
+Muskoka,2021,CTAS 1,2,80.00%,95.56%
+Muskoka,2021,SCA,2,80.00%,97.06%
+Niagara,2021,CTAS 1,2,90.00%,63.52%
+Niagara,2021,SCA,2,90.00%,74.70%
+North Bay,2021,CTAS 1,2,80.00%,89.42%
+North Bay,2021,SCA,2,80.00%,96.70%
+Oshawa,2021,CTAS 1,2,80.00%,83.16%
+Oshawa,2021,SCA,2,80.00%,86.98%
+Ottawa,2021,CTAS 1,2,80.00%,74.00%
+Ottawa,2021,SCA,2,80.00%,77.10%
+Parry Sound,2021,CTAS 1,2,80.00%,85.92%
+Parry Sound,2021,SCA,2,80.00%,85.00%
+Renfrew,2021,CTAS 1,2,80.00%,85.14%
+Renfrew,2021,SCA,2,80.00%,88.79%
+Sault Ste. Marie,2021,CTAS 1,2,90.00%,89.93%
+Sault Ste. Marie,2021,SCA,2,90.00%,93.65%
+Sudbury,2021,CTAS 1,2,80.00%,86.33%
+Sudbury,2021,SCA,2,80.00%,94.76%
+Thunder Bay,2021,CTAS 1,2,80.00%,80.28%
+Thunder Bay,2021,SCA,2,80.00%,81.20%
+Timmins,2021,CTAS 1,2,80.00%,80.00%
+Timmins,2021,SCA,2,80.00%,77.19%
+Toronto,2021,CTAS 1,2,80.00%,70.70%
+Toronto,2021,SCA,2,80.00%,70.30%
+Wallaceburg,2021,CTAS 1,2,80.00%,85.22%
+Wallaceburg,2021,SCA,2,80.00%,78.72%
+Windsor,2021,CTAS 1,2,80.00%,90.67%
+Windsor,2021,SCA,2,80.00%,93.94%
+Cambridge,2020,SCA,2,80.00%,82.02%
+Cambridge,2020,CTAS 1,2,80.00%,77.66%
+Georgian,2020,SCA,2,80.00%,89.00%
+Georgian,2020,CTAS 1,2,80.00%,83.69%
+Hamilton,2020,SCA,2,80.00%,80.49%
+Hamilton,2020,CTAS 1,2,80.00%,79.48%
+Kenora,2020,SCA,2,80.00%,92.86%
+Kenora,2020,CTAS 1,2,80.00%,92.24%
+Kingston,2020,SCA,2,80.00%,87.71%
+Kingston,2020,CTAS 1,2,80.00%,84.64%
+Lindsay,2020,SCA,2,80.00%,92.72%
+Lindsay,2020,CTAS 1,2,80.00%,86.72%
+London,2020,SCA,2,80.00%,87.31%
+London,2020,CTAS 1,2,80.00%,81.80%
+Mississauga,2020,SCA,2,80.00%,76.00%
+Mississauga,2020,CTAS 1,2,80.00%,64.09%
+Muskoka,2020,SCA,2,85.00%,92.45%
+Muskoka,2020,CTAS 1,2,85.00%,93.17%
+Niagara,2020,SCA,2,90.00%,86.39%
+Niagara,2020,CTAS 1,2,90.00%,73.30%
+North Bay,2020,SCA,2,80.00%,90.83%
+North Bay,2020,CTAS 1,2,80.00%,88.93%
+Oshawa,2020,SCA,2,80.00%,93.18%
+Oshawa,2020,CTAS 1,2,80.00%,89.96%
+Ottawa,2020,SCA,2,80.00%,81.90%
+Ottawa,2020,CTAS 1,2,80.00%,80.20%
+Parry Sound,2020,SCA,2,80.00%,90.00%
+Parry Sound,2020,CTAS 1,2,80.00%,87.23%
+Renfrew,2020,SCA,2,80.00%,90.54%
+Renfrew,2020,CTAS 1,2,80.00%,88.89%
+Sault Ste. Marie,2020,SCA,2,90.00%,90.67%
+Sault Ste. Marie,2020,CTAS 1,2,90.00%,89.45%
+Sudbury,2020,SCA,2,80.00%,92.95%
+Sudbury,2020,CTAS 1,2,80.00%,88.18%
+Thunder Bay,2020,SCA,2,80.00%,90.57%
+Thunder Bay,2020,CTAS 1,2,80.00%,82.74%
+Timmins,2020,SCA,2,80.00%,91.80%
+Timmins,2020,CTAS 1,2,80.00%,88.51%
+Toronto,2020,SCA,2,80.00%,70.20%
+Toronto,2020,CTAS 1,2,80.00%,73.10%
+Wallaceburg,2020,SCA,2,80.00%,95.74%
+Wallaceburg,2020,CTAS 1,2,80.00%,82.08%
+Windsor,2020,SCA,2,80.00%,87.18%
+Windsor,2020,CTAS 1,2,80.00%,89.78%
+Cambridge,2019,SCA,2,80.00%,82.27%
+Cambridge,2019,CTAS 1,2,80.00%,76.76%
+Georgian,2019,SCA,2,80.00%,84.56%
+Georgian,2019,CTAS 1,2,80.00%,80.41%
+Hamilton,2019,SCA,2,80.00%,72.31%
+Hamilton,2019,CTAS 1,2,80.00%,74.49%
+Kenora,2019,SCA,2,80.00%,96.05%
+Kenora,2019,CTAS 1,2,80.00%,93.50%
+Kingston,2019,SCA,2,80.00%,89.32%
+Kingston,2019,CTAS 1,2,80.00%,84.24%
+Lindsay,2019,SCA,2,80.00%,88.33%
+Lindsay,2019,CTAS 1,2,80.00%,86.76%
+London,2019,SCA,2,80.00%,87.78%
+London,2019,CTAS 1,2,80.00%,80.30%
+Mississauga,2019,SCA,2,80.00%,86.50%
+Mississauga,2019,CTAS 1,2,80.00%,68.50%
+Muskoka,2019,SCA,2,85.00%,100.00%
+Muskoka,2019,CTAS 1,2,85.00%,98.10%
+Niagara,2019,SCA,2,90.00%,81.85%
+Niagara,2019,CTAS 1,2,90.00%,75.68%
+North Bay,2019,SCA,2,80.00%,92.78%
+North Bay,2019,CTAS 1,2,80.00%,92.13%
+Oshawa,2019,SCA,2,80.00%,86.26%
+Oshawa,2019,CTAS 1,2,80.00%,86.83%
+Ottawa,2019,SCA,2,80.00%,86.30%
+Ottawa,2019,CTAS 1,2,80.00%,82.50%
+Parry Sound,2019,SCA,2,80.00%,100.00%
+Parry Sound,2019,CTAS 1,2,80.00%,89.36%
+Renfrew,2019,SCA,2,80.00%,92.31%
+Renfrew,2019,CTAS 1,2,80.00%,90.79%
+Sault Ste. Marie,2019,SCA,2,90.00%,94.64%
+Sault Ste. Marie,2019,CTAS 1,2,90.00%,91.98%
+Sudbury,2019,SCA,2,80.00%,92.97%
+Sudbury,2019,CTAS 1,2,80.00%,88.39%
+Thunder Bay,2019,SCA,2,80.00%,92.56%
+Thunder Bay,2019,CTAS 1,2,80.00%,83.50%
+Timmins,2019,SCA,2,80.00%,91.80%
+Timmins,2019,CTAS 1,2,80.00%,88.51%
+Toronto,2019,SCA,2,80.00%,72.50%
+Toronto,2019,CTAS 1,2,80.00%,72.40%
+Wallaceburg,2019,SCA,2,80.00%,100.00%
+Wallaceburg,2019,CTAS 1,2,80.00%,85.80%
+Windsor,2019,SCA,2,80.00%,100.00%
+Windsor,2019,CTAS 1,2,80.00%,89.66%
+Cambridge,2018,SCA,2,80.00%,89.01%
+Cambridge,2018,CTAS 1,2,80.00%,85.71%
+Georgian,2018,SCA,2,80.00%,80.80%
+Georgian,2018,CTAS 1,2,80.00%,78.59%
+Hamilton,2018,SCA,2,80.00%,82.29%
+Hamilton,2018,CTAS 1,2,80.00%,76.71%
+Kenora,2018,SCA,2,80.00%,93.65%
+Kenora,2018,CTAS 1,2,80.00%,91.24%
+Kingston,2018,SCA,2,80.00%,92.34%
+Kingston,2018,CTAS 1,2,80.00%,88.52%
+Lindsay,2018,SCA,2,80.00%,83.73%
+Lindsay,2018,CTAS 1,2,80.00%,82.40%
+London,2018,SCA,2,80.00%,88.78%
+London,2018,CTAS 1,2,80.00%,84.21%
+Mississauga,2018,SCA,2,80.00%,67.00%
+Mississauga,2018,CTAS 1,2,80.00%,67.00%
+Muskoka,2018,SCA,2,85.00%,96.22%
+Muskoka,2018,CTAS 1,2,85.00%,96.60%
+Niagara,2018,SCA,2,90.00%,89.50%
+Niagara,2018,CTAS 1,2,90.00%,83.07%
+North Bay,2018,SCA,2,80.00%,91.50%
+North Bay,2018,CTAS 1,2,80.00%,90.50%
+Oshawa,2018,SCA,2,80.00%,91.73%
+Oshawa,2018,CTAS 1,2,80.00%,89.96%
+Ottawa,2018,SCA,2,80.00%,86.00%
+Ottawa,2018,CTAS 1,2,80.00%,84.60%
+Parry Sound,2018,SCA,2,80.00%,92.00%
+Parry Sound,2018,CTAS 1,2,80.00%,90.38%
+Renfrew,2018,SCA,2,80.00%,94.12%
+Renfrew,2018,CTAS 1,2,80.00%,92.74%
+Sault Ste. Marie,2018,SCA,2,90.00%,98.00%
+Sault Ste. Marie,2018,CTAS 1,2,90.00%,95.00%
+Sudbury,2018,SCA,2,80.00%,90.15%
+Sudbury,2018,CTAS 1,2,80.00%,86.70%
+Thunder Bay,2018,SCA,2,80.00%,94.60%
+Thunder Bay,2018,CTAS 1,2,80.00%,88.90%
+Timmins,2018,SCA,2,80.00%,87.50%
+Timmins,2018,CTAS 1,2,80.00%,86.33%
+Toronto,2018,SCA,2,80.00%,72.50%
+Toronto,2018,CTAS 1,2,80.00%,74.40%
+Wallaceburg,2018,SCA,2,80.00%,83.33%
+Wallaceburg,2018,CTAS 1,2,80.00%,90.00%
+Windsor,2018,SCA,2,80.00%,94.59%
+Windsor,2018,CTAS 1,2,80.00%,89.17%
+Cambridge,2017,SCA,2,80.00%,87.42%
+Cambridge,2017,CTAS 1,2,80.00%,82.78%
+Georgian,2017,SCA,2,80.00%,81.99%
+Georgian,2017,CTAS 1,2,80.00%,79.09%
+Hamilton,2017,SCA,2,80.00%,81.37%
+Hamilton,2017,CTAS 1,2,80.00%,76.90%
+Kenora,2017,SCA,2,80.00%,88.14%
+Kenora,2017,CTAS 1,2,80.00%,89.81%
+Kingston,2017,SCA,2,80.00%,82.60%
+Kingston,2017,CTAS 1,2,80.00%,80.18%
+Lindsay,2017,SCA,2,80.00%,87.89%
+Lindsay,2017,CTAS 1,2,80.00%,84.19%
+London ,2017,SCA,2,80.00%,83.08%
+London ,2017,CTAS 1,2,80.00%,80.10%
+Mississauga,2017,SCA,2,80.00%,69.00%
+Mississauga,2017,CTAS 1,2,80.00%,68.00%
+Muskoka,2017,SCA,2,80.00%,97.30%
+Muskoka,2017,CTAS 1,2,80.00%,95.92%
+Niagara,2017,SCA,2,90.00%,89.55%
+Niagara,2017,CTAS 1,2,90.00%,87.84%
+North Bay,2017,SCA,2,80.00%,89.00%
+North Bay,2017,CTAS 1,2,80.00%,91.50%
+Oshawa,2017,SCA,2,80.00%,89.91%
+Oshawa,2017,CTAS 1,2,80.00%,89.82%
+Ottawa,2017,SCA,2,80.00%,81.00%
+Ottawa,2017,CTAS 1,2,80.00%,80.40%
+Parry Sound ,2017,SCA,2,80.00%,100.00%
+Parry Sound ,2017,CTAS 1,2,80.00%,84.00%
+Renfrew,2017,SCA,2,80.00%,87.72%
+Renfrew,2017,CTAS 1,2,80.00%,84.38%
+Sault Ste. Marie,2017,SCA,2,90.00%,94.00%
+Sault Ste. Marie,2017,CTAS 1,2,90.00%,92.00%
+Sudbury,2017,SCA,2,80.00%,93.51%
+Sudbury,2017,CTAS 1,2,80.00%,85.84%
+Thunder Bay,2017,SCA,2,80.00%,90.58%
+Thunder Bay,2017,CTAS 1,2,80.00%,83.38%
+Timmins,2017,SCA,2,80.00%,90.62%
+Timmins,2017,CTAS 1,2,80.00%,83.65%
+Toronto,2017,SCA,2,80.00%,69.30%
+Toronto,2017,CTAS 1,2,80.00%,65.30%
+Wallaceburg,2017,SCA,2,80.00%,100.00%
+Wallaceburg,2017,CTAS 1,2,80.00%,90.23%
+Windsor,2017,SCA,2,80.00%,81.00%
+Windsor,2017,CTAS 1,2,80.00%,87.00%
+Cambridge,2016,SCA,2,80.00%,85.50%
+Cambridge,2016,CTAS 1,2,80.00%,85.90%
+Georgian,2016,SCA,2,80.00%,83.90%
+Georgian,2016,CTAS 1,2,80.00%,84.80%
+Hamilton,2016,SCA,2,80.00%,86.10%
+Hamilton,2016,CTAS 1,2,80.00%,82.90%
+Kenora,2016,SCA,2,80.00%,83.70%
+Kenora,2016,CTAS 1,2,80.00%,82.80%
+Kingston,2016,SCA,2,80.00%,80.50%
+Kingston,2016,CTAS 1,2,80.00%,87.00%
+Lindsay,2016,SCA,2,80.00%,89.30%
+Lindsay,2016,CTAS 1,2,80.00%,86.70%
+London ,2016,SCA,2,80.00%,84.30%
+London ,2016,CTAS 1,2,80.00%,83.80%
+Mississauga,2016,SCA,2,80.00%,80.30%
+Mississauga,2016,CTAS 1,2,80.00%,71.10%
+Muskoka,2016,SCA,2,80.00%,92.00%
+Muskoka,2016,CTAS 1,2,80.00%,94.70%
+Niagara,2016,SCA,2,90.00%,91.00%
+Niagara,2016,CTAS 1,2,90.00%,90.40%
+North Bay,2016,SCA,2,80.00%,83.00%
+North Bay,2016,CTAS 1,2,80.00%,93.00%
+Oshawa,2016,SCA,2,80.00%,93.20%
+Oshawa,2016,CTAS 1,2,80.00%,89.40%
+Ottawa,2016,SCA,2,80.00%,87.50%
+Ottawa,2016,CTAS 1,2,80.00%,84.80%
+Parry Sound ,2016,SCA,2,80.00%,100.00%
+Parry Sound ,2016,CTAS 1,2,80.00%,85.00%
+Renfrew,2016,SCA,2,80.00%,94.60%
+Renfrew,2016,CTAS 1,2,80.00%,93.30%
+Sault Ste. Marie,2016,SCA,2,80.00%,95.70%
+Sault Ste. Marie,2016,CTAS 1,2,80.00%,91.50%
+Sudbury,2016,SCA,2,80.00%,No data available
+Sudbury,2016,CTAS 1,2,80.00%,87.90%
+Thunder Bay,2016,SCA,2,80.00%,94.30%
+Thunder Bay,2016,CTAS 1,2,80.00%,88.60%
+Timmins,2016,SCA,2,80.00%,83.30%
+Timmins,2016,CTAS 1,2,80.00%,85.00%
+Toronto,2016,SCA,2,80.00%,71.90%
+Toronto,2016,CTAS 1,2,80.00%,72.90%
+Wallaceburg,2016,SCA,2,80.00%,100.00%
+Wallaceburg,2016,CTAS 1,2,80.00%,93.36%
+Windsor,2016,SCA,2,80.00%,70.00%
+Windsor,2016,CTAS 1,2,80.00%,76.00%
+Cambridge,2015,SCA,2,80.00%,85.32%
+Cambridge,2015,CTAS 1,2,80.00%,81.75%
+Georgian,2015,SCA,2,80.00%,87.30%
+Georgian,2015,CTAS 1,2,80.00%,85.24%
+Hamilton,2015,SCA,2,80.00%,90.05%
+Hamilton,2015,CTAS 1,2,80.00%,86.27%
+Kenora,2015,SCA,2,80.00%,80.00%
+Kenora,2015,CTAS 1,2,80.00%,94.00%
+Kingston,2015,SCA,2,80.00%,93.06%
+Kingston,2015,CTAS 1,2,80.00%,90.07%
+Lindsay,2015,SCA,2,80.00%,92.72%
+Lindsay,2015,CTAS 1,2,80.00%,89.69%
+London ,2015,SCA,2,80.00%,88.98%
+London ,2015,CTAS 1,2,80.00%,84.41%
+Mississauga,2015,SCA,2,80.00%,83.00%
+Mississauga,2015,CTAS 1,2,80.00%,75.00%
+Muskoka,2015,SCA,2,80.00%,92.50%
+Muskoka,2015,CTAS 1,2,80.00%,90.00%
+Niagara,2015,SCA,2,90.00%,91.40%
+Niagara,2015,CTAS 1,2,90.00%,89.78%
+North Bay,2015,SCA,2,80.00%,95.00%
+North Bay,2015,CTAS 1,2,80.00%,94.00%
+Oshawa,2015,SCA,2,80.00%,94.20%
+Oshawa,2015,CTAS 1,2,80.00%,90.72%
+Ottawa,2015,SCA,2,75.00%,88.70%
+Ottawa,2015,CTAS 1,2,75.00%,88.90%
+Parry Sound ,2015,SCA,2,80.00%,88.89%
+Parry Sound ,2015,CTAS 1,2,80.00%,81.36%
+Renfrew,2015,SCA,2,80.00%,91.59%
+Renfrew,2015,CTAS 1,2,80.00%,95.77%
+Sault Ste. Marie,2015,SCA,2,80.00%,94.50%
+Sault Ste. Marie,2015,CTAS 1,2,80.00%,90.56%
+Sudbury,2015,SCA,2,80.00%,97.56%
+Sudbury,2015,CTAS 1,2,80.00%,92.31%
+Thunder Bay,2015,SCA,2,80.00%,97.54%
+Thunder Bay,2015,CTAS 1,2,80.00%,90.28%
+Timmins,2015,SCA,2,80.00%,100.00%
+Timmins,2015,CTAS 1,2,80.00%,93.22%
+Toronto,2015,SCA,2,80.00%,77.60%
+Toronto,2015,CTAS 1,2,80.00%,75.50%
+Wallaceburg,2015,SCA,2,80.00%,100.00%
+Wallaceburg,2015,CTAS 1,2,80.00%,94.29%
+Windsor,2015,SCA,2,80.00%,94.44%
+Windsor,2015,CTAS 1,2,80.00%,85.88%
+Cambridge,2014,SCA,2,80.00%,89.84%
+Cambridge,2014,CTAS 1,2,80.00%,84.74%
+Georgian,2014,SCA,2,75.00%,89.31%
+Georgian,2014,CTAS 1,2,75.00%,85.95%
+Hamilton,2014,SCA,2,75.00%,90.81%
+Hamilton,2014,CTAS 1,2,75.00%,83.78%
+Kenora,2014,SCA,2,90.00%,86.00%
+Kenora,2014,CTAS 1,2,90.00%,88.00%
+Kingston,2014,SCA,2,80.00%,91.62%
+Kingston,2014,CTAS 1,2,80.00%,88.35%
+Lindsay,2014,SCA,2,80.00%,94.55%
+Lindsay,2014,CTAS 1,2,80.00%,91.15%
+London ,2014,SCA,2,75.00%,87.64%
+London ,2014,CTAS 1,2,80.00%,84.84%
+Mississauga,2014,SCA,2,75.00%,78.00%
+Mississauga,2014,CTAS 1,2,75.00%,84.00%
+Muskoka,2014,SCA,2,85.00%,97.56%
+Muskoka,2014,CTAS 1,2,85.00%,90.48%
+Niagara,2014,SCA,2,90.00%,93.20%
+Niagara,2014,CTAS 1,2,90.00%,89.60%
+North Bay,2014,SCA,2,90.00%,93.00%
+North Bay,2014,CTAS 1,2,90.00%,92.00%
+Oshawa,2014,SCA,2,85.00%,96.04%
+Oshawa,2014,CTAS 1,2,85.00%,94.21%
+Ottawa,2014,SCA,2,75.00%,86.80%
+Ottawa,2014,CTAS 1,2,75.00%,89.10%
+Parry Sound ,2014,SCA,2,85.00%,90.00%
+Parry Sound ,2014,CTAS 1,2,85.00%,79.00%
+Renfrew,2014,SCA,2,85.00%,95.92%
+Renfrew,2014,CTAS 1,2,85.00%,97.22%
+Sault Ste. Marie,2014,SCA,2,90.00%,93.33%
+Sault Ste. Marie,2014,CTAS 1,2,90.00%,93.24%
+Sudbury,2014,SCA,2,85.00%,91.22%
+Sudbury,2014,CTAS 1,2,85.00%,90.12%
+Thunder Bay,2014,SCA,2,90.00%,97.86%
+Thunder Bay,2014,CTAS 1,2,90.00%,94.47%
+Timmins,2014,SCA,2,90.00%,90.00%
+Timmins,2014,CTAS 1,2,90.00%,87.95%
+Toronto,2014,SCA,2,75.00%,76.10%
+Toronto,2014,CTAS 1,2,75.00%,73.10%
+Wallaceburg,2014,SCA,2,60.00%,100.00%
+Wallaceburg,2014,CTAS 1,2,85.00%,95.50%
+Windsor,2014,SCA,2,83.00%,89.00%
+Windsor,2014,CTAS 1,2,83.00%,91.35%
+Cambridge,2013,SCA,2,80.00%,92.10%
+Cambridge,2013,CTAS 1,2,80.00%,87.90%
+Georgian,2013,SCA,2,75.00%,86.00%
+Georgian,2013,CTAS 1,2,75.00%,86.00%
+Hamilton,2013,SCA,2,70.00%,83.70%
+Hamilton,2013,CTAS 1,2,70.00%,75.40%
+Kenora,2013,SCA,2,90.00%,88.00%
+Kenora,2013,CTAS 1,2,90.00%,88.00%
+Kingston,2013,SCA,2,80.00%,90.00%
+Kingston,2013,CTAS 1,2,80.00%,87.00%
+Lindsay,2013,SCA,2,80.00%,91.90%
+Lindsay,2013,CTAS 1,2,80.00%,90.40%
+London ,2013,SCA,2,75.00%,100.00%
+London ,2013,CTAS 1,2,80.00%,84.00%
+Mississauga,2013,SCA,2,75.00%,78.00%
+Mississauga,2013,CTAS 1,2,75.00%,76.00%
+Muskoka,2013,SCA,2,85.00%,90.00%
+Muskoka,2013,CTAS 1,2,85.00%,90.00%
+Niagara,2013,SCA,2,90.00%,95.90%
+Niagara,2013,CTAS 1,2,90.00%,90.70%
+North Bay,2013,SCA,2,90.00%,90.60%
+North Bay,2013,CTAS 1,2,90.00%,90.60%
+Oshawa,2013,SCA,2,85.00%,94.30%
+Oshawa,2013,CTAS 1,2,85.00%,93.80%
+Ottawa,2013,SCA,2,75.00%,79.40%
+Ottawa,2013,CTAS 1,2,75.00%,86.20%
+Parry Sound ,2013,SCA,2,85.00%,88.00%
+Parry Sound ,2013,CTAS 1,2,85.00%,83.00%
+Renfrew,2013,SCA,2,90.00%,90.00%
+Renfrew,2013,CTAS 1,2,80.00%,80.00%
+Sault Ste. Marie,2013,SCA,2,90.00%,100.00%
+Sault Ste. Marie,2013,CTAS 1,2,90.00%,94.00%
+Sudbury,2013,SCA,2,90.00%,100.00%
+Sudbury,2013,CTAS 1,2,90.00%,89.40%
+Thunder Bay,2013,SCA,2,90.00%,96.50%
+Thunder Bay,2013,CTAS 1,2,90.00%,91.80%
+Timmins,2013,SCA,2,90.00%,100.00%
+Timmins,2013,CTAS 1,2,90.00%,78.50%
+Toronto,2013,SCA,2,75.00%,75.30%
+Toronto,2013,CTAS 1,2,75.00%,71.80%
+Wallaceburg,2013,SCA,2,60.00%,96.00%
+Wallaceburg,2013,CTAS 1,2,85.00%,94.80%
+Windsor,2013,SCA,2,82.00%,100.00%
+Windsor,2013,CTAS 1,2,82.00%,93.00%

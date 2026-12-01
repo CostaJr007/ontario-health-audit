@@ -1,0 +1,3751 @@
+Ambulance Service Coverage Area,Reporting Year,Patient Severity ,Response Time Plan (minutes),Planned Response (%),Performance (%)
+Algoma,2023,CTAS 1,8,0.5,TBD
+Algoma,2023,CTAS 2,15,0.7,TBD
+Algoma,2023,CTAS 3,17,0.75,TBD
+Algoma,2023,CTAS 4,20,0.8,TBD
+Algoma,2023,CTAS 5,25,0.85,TBD
+Algoma,2023,SCA,6,0.35,TBD
+Beausoleil First Nation,2023,CTAS 1,8,0.9,TBD
+Beausoleil First Nation,2023,CTAS 2,8,0.9,TBD
+Beausoleil First Nation,2023,CTAS 3,14,0.9,TBD
+Beausoleil First Nation,2023,CTAS 4,18,0.9,TBD
+Beausoleil First Nation,2023,CTAS 5,25,0.9,TBD
+Beausoleil First Nation,2023,SCA,6,0.8,TBD
+Brant,2023,CTAS 1,8,0.65,TBD
+Brant,2023,CTAS 2,15,0.9,TBD
+Brant,2023,CTAS 3,15,0.9,TBD
+Brant,2023,CTAS 4,15,0.9,TBD
+Brant,2023,CTAS 5,15,0.9,TBD
+Brant,2023,SCA,6,0.35,TBD
+Bruce,2023,CTAS 1,8,0.45,TBD
+Bruce,2023,CTAS 2,10,0.5,TBD
+Bruce,2023,CTAS 3,15,0.7,TBD
+Bruce,2023,CTAS 4,20,0.85,TBD
+Bruce,2023,CTAS 5,25,0.9,TBD
+Bruce,2023,SCA,6,0.3,TBD
+Chatham-Kent,2023,CTAS 1,8,0.6,TBD
+Chatham-Kent,2023,CTAS 2,12,0.8,TBD
+Chatham-Kent,2023,CTAS 3,15,0.8,TBD
+Chatham-Kent,2023,CTAS 4,30,0.8,TBD
+Chatham-Kent,2023,CTAS 5,60,0.9,TBD
+Chatham-Kent,2023,SCA,6,0.55,TBD
+Chippewas of Rama First Nation,2023,CTAS 1,8,0.3,TBD
+Chippewas of Rama First Nation,2023,CTAS 2,10,0.3,TBD
+Chippewas of Rama First Nation,2023,CTAS 3,15,0.6,TBD
+Chippewas of Rama First Nation,2023,CTAS 4,20,0.85,TBD
+Chippewas of Rama First Nation,2023,CTAS 5,25,0.9,TBD
+Chippewas of Rama First Nation,2023,SCA,6,0.3,TBD
+Cochrane,2023,CTAS 1,8,0.6,TBD
+Cochrane,2023,CTAS 2,10,0.75,TBD
+Cochrane,2023,CTAS 3,15,0.75,TBD
+Cochrane,2023,CTAS 4,20,0.75,TBD
+Cochrane,2023,CTAS 5,30,0.75,TBD
+Cochrane,2023,SCA,6,0.5,TBD
+Cornwall,2023,CTAS 1,8,0.5,TBD
+Cornwall,2023,CTAS 2,10,0.6,TBD
+Cornwall,2023,CTAS 3,15,0.75,TBD
+Cornwall,2023,CTAS 4,30,0.9,TBD
+Cornwall,2023,CTAS 5,30,0.9,TBD
+Cornwall,2023,SCA,6,0.3,TBD
+Dufferin,2023,CTAS 1,8,0.6,TBD
+Dufferin,2023,CTAS 2,15,0.8,TBD
+Dufferin,2023,CTAS 3,30,0.9,TBD
+Dufferin,2023,CTAS 4,30,0.9,TBD
+Dufferin,2023,CTAS 5,30,0.9,TBD
+Dufferin,2023,SCA,6,0.25,TBD
+Durham,2023,CTAS 1,8,0.75,TBD
+Durham,2023,CTAS 2,10,0.75,TBD
+Durham,2023,CTAS 3,15,0.75,TBD
+Durham,2023,CTAS 4,20,0.75,TBD
+Durham,2023,CTAS 5,25,0.75,TBD
+Durham,2023,SCA,6,0.6,TBD
+Elgin,2023,CTAS 1,8,0.6,TBD
+Elgin,2023,CTAS 2,10,0.75,TBD
+Elgin,2023,CTAS 3,14,0.85,TBD
+Elgin,2023,CTAS 4,20,0.9,TBD
+Elgin,2023,CTAS 5,20,0.9,TBD
+Elgin,2023,SCA,6,0.45,TBD
+Essex,2023,CTAS 1,8,0.75,TBD
+Essex,2023,CTAS 2,10,0.9,TBD
+Essex,2023,CTAS 3,12,0.9,TBD
+Essex,2023,CTAS 4,14,0.9,TBD
+Essex,2023,CTAS 5,14,0.9,TBD
+Essex,2023,SCA,6,0.55,TBD
+Frontenac,2023,CTAS 1,8,0.7,TBD
+Frontenac,2023,CTAS 2,10,0.75,TBD
+Frontenac,2023,CTAS 3,10,0.75,TBD
+Frontenac,2023,CTAS 4,10,0.75,TBD
+Frontenac,2023,CTAS 5,10,0.75,TBD
+Frontenac,2023,SCA,6,0.48,TBD
+Grey,2023,CTAS 1,8,0.6,TBD
+Grey,2023,CTAS 2,15,0.9,TBD
+Grey,2023,CTAS 3,20,0.9,TBD
+Grey,2023,CTAS 4,20,0.9,TBD
+Grey,2023,CTAS 5,20,0.9,TBD
+Grey,2023,SCA,6,0.4,TBD
+Guelph,2023,CTAS 1,8,0.65,TBD
+Guelph,2023,CTAS 2,10,0.75,TBD
+Guelph,2023,CTAS 3,15,0.9,TBD
+Guelph,2023,CTAS 4,15,0.9,TBD
+Guelph,2023,CTAS 5,20,0.9,TBD
+Guelph,2023,SCA,6,0.65,TBD
+Haldimand,2023,CTAS 1,8,0.5,TBD
+Haldimand,2023,CTAS 2,17,0.9,TBD
+Haldimand,2023,CTAS 3,17,0.9,TBD
+Haldimand,2023,CTAS 4,20,0.9,TBD
+Haldimand,2023,CTAS 5,20,0.9,TBD
+Haldimand,2023,SCA,6,0.4,TBD
+Haliburton,2023,CTAS 1,8,0.3,TBD
+Haliburton,2023,CTAS 2,15,0.65,TBD
+Haliburton,2023,CTAS 3,20,0.65,TBD
+Haliburton,2023,CTAS 4,25,0.65,TBD
+Haliburton,2023,CTAS 5,30,0.65,TBD
+Haliburton,2023,SCA,6,0.2,TBD
+Halton,2023,CTAS 1,8,0.75,TBD
+Halton,2023,CTAS 2,10,0.75,TBD
+Halton,2023,CTAS 3,15,0.75,TBD
+Halton,2023,CTAS 4,20,0.75,TBD
+Halton,2023,CTAS 5,25,0.75,TBD
+Halton,2023,SCA,6,0.55,TBD
+Hamilton,2023,CTAS 1,8,0.75,TBD
+Hamilton,2023,CTAS 2,10,0.75,TBD
+Hamilton,2023,CTAS 3,15,0.75,TBD
+Hamilton,2023,CTAS 4,20,0.75,TBD
+Hamilton,2023,CTAS 5,25,0.75,TBD
+Hamilton,2023,SCA,6,0.75,TBD
+Hastings,2023,CTAS 1,8,0.5,TBD
+Hastings,2023,CTAS 2,10,0.65,TBD
+Hastings,2023,CTAS 3,15,0.65,TBD
+Hastings,2023,CTAS 4,20,0.65,TBD
+Hastings,2023,CTAS 5,25,0.65,TBD
+Hastings,2023,SCA,6,0.35,TBD
+Huron,2023,CTAS 1,8,0.4,TBD
+Huron,2023,CTAS 2,17,0.65,TBD
+Huron,2023,CTAS 3,17,0.5,TBD
+Huron,2023,CTAS 4,30,0.65,TBD
+Huron,2023,CTAS 5,30,0.5,TBD
+Huron,2023,SCA,6,0.4,TBD
+Kawartha Lakes,2023,CTAS 1,8,0.5,TBD
+Kawartha Lakes,2023,CTAS 2,10,0.6,TBD
+Kawartha Lakes,2023,CTAS 3,20,0.75,TBD
+Kawartha Lakes,2023,CTAS 4,25,0.75,TBD
+Kawartha Lakes,2023,CTAS 5,30,0.75,TBD
+Kawartha Lakes,2023,SCA,6,0.25,TBD
+Kenora,2023,CTAS 1,8,0.4,TBD
+Kenora,2023,CTAS 2,10,0.65,TBD
+Kenora,2023,CTAS 3,15,0.75,TBD
+Kenora,2023,CTAS 4,20,0.8,TBD
+Kenora,2023,CTAS 5,25,0.85,TBD
+Kenora,2023,SCA,6,0.3,TBD
+Lambton (Urban),2023,CTAS 1,8,0.6,TBD
+Lambton (Urban),2023,CTAS 2,10,0.7,TBD
+Lambton (Urban),2023,CTAS 3,10,0.65,TBD
+Lambton (Urban),2023,CTAS 4,12,0.7,TBD
+Lambton (Urban),2023,CTAS 5,15,0.8,TBD
+Lambton (Urban),2023,SCA,6,0.45,TBD
+Lanark,2023,CTAS 1,8,0.55,TBD
+Lanark,2023,CTAS 2,10,0.55,TBD
+Lanark,2023,CTAS 3,10,0.55,TBD
+Lanark,2023,CTAS 4,10,0.55,TBD
+Lanark,2023,CTAS 5,10,0.55,TBD
+Lanark,2023,SCA,6,0.5,TBD
+Leeds and Grenville,2023,CTAS 1,8,0.45,TBD
+Leeds and Grenville,2023,CTAS 2,10,0.6,TBD
+Leeds and Grenville,2023,CTAS 3,15,0.75,TBD
+Leeds and Grenville,2023,CTAS 4,20,0.9,TBD
+Leeds and Grenville,2023,CTAS 5,30,0.95,TBD
+Leeds and Grenville,2023,SCA,6,0.3,TBD
+Lennox and Addington,2023,CTAS 1,8,0.4,TBD
+Lennox and Addington,2023,CTAS 2,15,0.6,TBD
+Lennox and Addington,2023,CTAS 3,15,0.6,TBD
+Lennox and Addington,2023,CTAS 4,20,0.6,TBD
+Lennox and Addington,2023,CTAS 5,25,0.6,TBD
+Lennox and Addington,2023,SCA,6,0,TBD
+Manitoulin-Sudbury,2023,CTAS 1,8,0.3,TBD
+Manitoulin-Sudbury,2023,CTAS 2,15,0.65,TBD
+Manitoulin-Sudbury,2023,CTAS 3,20,0.75,TBD
+Manitoulin-Sudbury,2023,CTAS 4,25,0.85,TBD
+Manitoulin-Sudbury,2023,CTAS 5,25,0.85,TBD
+Manitoulin-Sudbury,2023,SCA,6,0.3,TBD
+Middlesex,2023,CTAS 1,8,0.7,TBD
+Middlesex,2023,CTAS 2,10,0.75,TBD
+Middlesex,2023,CTAS 3,15,0.8,TBD
+Middlesex,2023,CTAS 4,20,0.9,TBD
+Middlesex,2023,CTAS 5,20,0.9,TBD
+Middlesex,2023,SCA,6,0.6,TBD
+Muskoka,2023,CTAS 1,8,0.45,TBD
+Muskoka,2023,CTAS 2,14,0.75,TBD
+Muskoka,2023,CTAS 3,14,0.75,TBD
+Muskoka,2023,CTAS 4,16,0.75,TBD
+Muskoka,2023,CTAS 5,16,0.75,TBD
+Muskoka,2023,SCA,6,0.25,TBD
+Naotkamegwanning First Nations (Whitefish Bay),2023,CTAS 1,8,0.45,TBD
+Naotkamegwanning First Nations (Whitefish Bay),2023,CTAS 2,12,0.75,TBD
+Naotkamegwanning First Nations (Whitefish Bay),2023,CTAS 3,12,0.75,TBD
+Naotkamegwanning First Nations (Whitefish Bay),2023,CTAS 4,12,0.75,TBD
+Naotkamegwanning First Nations (Whitefish Bay),2023,CTAS 5,12,0.75,TBD
+Naotkamegwanning First Nations (Whitefish Bay),2023,SCA,6,0.45,TBD
+Niagara,2023,CTAS 1,8,0.8,TBD
+Niagara,2023,CTAS 2,11,0.9,TBD
+Niagara,2023,CTAS 3,15,0.9,TBD
+Niagara,2023,CTAS 4,20,0.9,TBD
+Niagara,2023,CTAS 5,30,0.9,TBD
+Niagara,2023,SCA,6,0.55,TBD
+Nipissing,2023,CTAS 1,8,0.72,TBD
+Nipissing,2023,CTAS 2,11,0.72,TBD
+Nipissing,2023,CTAS 3,12,0.72,TBD
+Nipissing,2023,CTAS 4,20,0.9,TBD
+Nipissing,2023,CTAS 5,25,0.9,TBD
+Nipissing,2023,SCA,6,0.42,TBD
+Norfolk,2023,CTAS 1,8,0.5,TBD
+Norfolk,2023,CTAS 2,13,0.8,TBD
+Norfolk,2023,CTAS 3,13,0.8,TBD
+Norfolk,2023,CTAS 4,20,0.9,TBD
+Norfolk,2023,CTAS 5,20,0.9,TBD
+Norfolk,2023,SCA,6,0.4,TBD
+Northumberland,2023,CTAS 1,8,0.55,TBD
+Northumberland,2023,CTAS 2,10,0.65,TBD
+Northumberland,2023,CTAS 3,10,0.65,TBD
+Northumberland,2023,CTAS 4,15,0.65,TBD
+Northumberland,2023,CTAS 5,20,0.65,TBD
+Northumberland,2023,SCA,6,0.4,TBD
+Oneida Nation of the Thames,2023,CTAS 1,8,0.5,TBD
+Oneida Nation of the Thames,2023,CTAS 2,14,0.75,TBD
+Oneida Nation of the Thames,2023,CTAS 3,18,0.75,TBD
+Oneida Nation of the Thames,2023,CTAS 4,18,0.75,TBD
+Oneida Nation of the Thames,2023,CTAS 5,18,0.75,TBD
+Oneida Nation of the Thames,2023,SCA,6,0.5,TBD
+Ottawa,2023,CTAS 1,8,0.75,TBD
+Ottawa,2023,CTAS 2,10,0.75,TBD
+Ottawa,2023,CTAS 3,15,0.75,TBD
+Ottawa,2023,CTAS 4,20,0.75,TBD
+Ottawa,2023,CTAS 5,25,0.75,TBD
+Ottawa,2023,SCA,6,0.65,TBD
+Oxford,2023,CTAS 1,8,0.7,TBD
+Oxford,2023,CTAS 2,10,0.8,TBD
+Oxford,2023,CTAS 3,15,0.9,TBD
+Oxford,2023,CTAS 4,15,0.8,TBD
+Oxford,2023,CTAS 5,15,0.8,TBD
+Oxford,2023,SCA,6,0,TBD
+Parry Sound,2023,CTAS 1,8,0.35,TBD
+Parry Sound,2023,CTAS 2,11,0.5,TBD
+Parry Sound,2023,CTAS 3,12,0.55,TBD
+Parry Sound,2023,CTAS 4,13,0.6,TBD
+Parry Sound,2023,CTAS 5,15,0.75,TBD
+Parry Sound,2023,SCA,6,0.3,TBD
+Peel,2023,CTAS 1,8,0.75,TBD
+Peel,2023,CTAS 2,10,0.8,TBD
+Peel,2023,CTAS 3,13,0.9,TBD
+Peel,2023,CTAS 4,14,0.9,TBD
+Peel,2023,CTAS 5,14,0.9,TBD
+Peel,2023,SCA,6,0.7,TBD
+Perth,2023,CTAS 1,8,0.7,TBD
+Perth,2023,CTAS 2,10,0.75,TBD
+Perth,2023,CTAS 3,14,0.75,TBD
+Perth,2023,CTAS 4,20,0.75,TBD
+Perth,2023,CTAS 5,20,0.75,TBD
+Perth,2023,SCA,6,0.51,TBD
+Peterborough,2023,CTAS 1,8,0.66,TBD
+Peterborough,2023,CTAS 2,10,0.65,TBD
+Peterborough,2023,CTAS 3,10,0.65,TBD
+Peterborough,2023,CTAS 4,10,0.65,TBD
+Peterborough,2023,CTAS 5,10,0.65,TBD
+Peterborough,2023,SCA,6,0.5,TBD
+Prescott and Russell,2023,CTAS 1,8,0.48,TBD
+Prescott and Russell,2023,CTAS 2,16,0.9,TBD
+Prescott and Russell,2023,CTAS 3,16,0.7,TBD
+Prescott and Russell,2023,CTAS 4,16,0.7,TBD
+Prescott and Russell,2023,CTAS 5,16,0.7,TBD
+Prescott and Russell,2023,SCA,6,0.4,TBD
+Prince Edward,2023,CTAS 1,8,0.5,TBD
+Prince Edward,2023,CTAS 2,10,0.65,TBD
+Prince Edward,2023,CTAS 3,15,0.65,TBD
+Prince Edward,2023,CTAS 4,20,0.65,TBD
+Prince Edward,2023,CTAS 5,25,0.65,TBD
+Prince Edward,2023,SCA,6,0.35,TBD
+Rainy River ,2023,CTAS 1,8,0.6,TBD
+Rainy River ,2023,CTAS 2,10,0.65,TBD
+Rainy River ,2023,CTAS 3,15,0.65,TBD
+Rainy River ,2023,CTAS 4,30,0.65,TBD
+Rainy River ,2023,CTAS 5,30,0.75,TBD
+Rainy River ,2023,SCA,6,0.45,TBD
+Renfrew,2023,CTAS 1,8,0.55,TBD
+Renfrew,2023,CTAS 2,10,0.65,TBD
+Renfrew,2023,CTAS 3,10,0.65,TBD
+Renfrew,2023,CTAS 4,10,0.65,TBD
+Renfrew,2023,CTAS 5,20,0.65,TBD
+Renfrew,2023,SCA,6,0.35,TBD
+Sault Ste. Marie,2023,CTAS 1,8,0.75,TBD
+Sault Ste. Marie,2023,CTAS 2,10,0.8,TBD
+Sault Ste. Marie,2023,CTAS 3,15,0.8,TBD
+Sault Ste. Marie,2023,CTAS 4,20,0.8,TBD
+Sault Ste. Marie,2023,CTAS 5,30,0.8,TBD
+Sault Ste. Marie,2023,SCA,6,0.6,TBD
+Simcoe,2023,CTAS 1,8,0.7,TBD
+Simcoe,2023,CTAS 2,10,0.75,TBD
+Simcoe,2023,CTAS 3,15,0.9,TBD
+Simcoe,2023,CTAS 4,20,0.9,TBD
+Simcoe,2023,CTAS 5,25,0.9,TBD
+Simcoe,2023,SCA,6,0.6,TBD
+Six Nations of the Grand River,2023,CTAS 1,8,0.3,TBD
+Six Nations of the Grand River,2023,CTAS 2,13,0.8,TBD
+Six Nations of the Grand River,2023,CTAS 3,15,0.8,TBD
+Six Nations of the Grand River,2023,CTAS 4,15,0.8,TBD
+Six Nations of the Grand River,2023,CTAS 5,15,0.8,TBD
+Six Nations of the Grand River,2023,SCA,6,0.25,TBD
+Sudbury,2023,CTAS 1,8,0.8,TBD
+Sudbury,2023,CTAS 2,10,0.85,TBD
+Sudbury,2023,CTAS 3,15,0.85,TBD
+Sudbury,2023,CTAS 4,15,0.85,TBD
+Sudbury,2023,CTAS 5,15,0.85,TBD
+Sudbury,2023,SCA,6,0.7,TBD
+Thunder Bay (District),2023,CTAS 1,8,0.7,TBD
+Thunder Bay (District),2023,CTAS 2,17,0.9,TBD
+Thunder Bay (District),2023,CTAS 3,18,0.9,TBD
+Thunder Bay (District),2023,CTAS 4,18,0.9,TBD
+Thunder Bay (District),2023,CTAS 5,21,0.9,TBD
+Thunder Bay (District),2023,SCA,6,0.6,TBD
+Timiskaming (Urban),2023,CTAS 1,8,0.5,TBD
+Timiskaming (Urban),2023,CTAS 2,10,0.65,TBD
+Timiskaming (Urban),2023,CTAS 3,12,0.75,TBD
+Timiskaming (Urban),2023,CTAS 4,15,0.8,TBD
+Timiskaming (Urban),2023,CTAS 5,20,0.9,TBD
+Timiskaming (Urban),2023,SCA,6,0.35,TBD
+Toronto,2023,CTAS 1,8,0.75,TBD
+Toronto,2023,CTAS 2,10,0.75,TBD
+Toronto,2023,CTAS 3,15,0.75,TBD
+Toronto,2023,CTAS 4,20,0.75,TBD
+Toronto,2023,CTAS 5,25,0.75,TBD
+Toronto,2023,SCA,6,0.75,TBD
+Waterloo,2023,CTAS 1,8,0.7,TBD
+Waterloo,2023,CTAS 2,10,0.8,TBD
+Waterloo,2023,CTAS 3,11,0.8,TBD
+Waterloo,2023,CTAS 4,12,0.8,TBD
+Waterloo,2023,CTAS 5,12,0.8,TBD
+Waterloo,2023,SCA,6,0.7,TBD
+Weeneebayko Area Health Authority,2023,CTAS 1,8,0.95,TBD
+Weeneebayko Area Health Authority,2023,CTAS 2,10,0.95,TBD
+Weeneebayko Area Health Authority,2023,CTAS 3,10,0.95,TBD
+Weeneebayko Area Health Authority,2023,CTAS 4,10,0.95,TBD
+Weeneebayko Area Health Authority,2023,CTAS 5,10,0.95,TBD
+Weeneebayko Area Health Authority,2023,SCA,6,0.95,TBD
+York Region,2023,CTAS 1,8,0.75,TBD
+York Region,2023,CTAS 2,10,0.8,TBD
+York Region,2023,CTAS 3,15,0.9,TBD
+York Region,2023,CTAS 4,20,0.9,TBD
+York Region,2023,CTAS 5,25,0.9,TBD
+York Region,2023,SCA,6,0.6,TBD
+Algoma,2022,CTAS 1,8,0.5,51.70%
+Algoma,2022,CTAS 2,15,0.7,83.00%
+Algoma,2022,CTAS 3,17,0.75,83.90%
+Algoma,2022,CTAS 4,20,0.8,88.90%
+Algoma,2022,CTAS 5,25,0.85,92.40%
+Algoma,2022,SCA,6,0.35,40.00%
+Beausoleil First Nation,2022,CTAS 1,8,0.5,100.00%
+Beausoleil First Nation,2022,CTAS 2,8,0.65,66.67%
+Beausoleil First Nation,2022,CTAS 3,15,0.75,78.00%
+Beausoleil First Nation,2022,CTAS 4,30,0.75,90.91%
+Beausoleil First Nation,2022,CTAS 5,30,0.75,100.00%
+Beausoleil First Nation,2022,SCA,6,0.5,100.00%
+Brant,2022,CTAS 1,8,0.65,65.00%
+Brant,2022,CTAS 2,15,0.9,95.00%
+Brant,2022,CTAS 3,15,0.9,92.00%
+Brant,2022,CTAS 4,15,0.9,91.00%
+Brant,2022,CTAS 5,15,0.9,92.00%
+Brant,2022,SCA,6,0.35,40.00%
+Bruce,2022,CTAS 1,8,0.45,50.00%
+Bruce,2022,CTAS 2,10,0.5,53.00%
+Bruce,2022,CTAS 3,15,0.7,70.00%
+Bruce,2022,CTAS 4,20,0.85,85.00%
+Bruce,2022,CTAS 5,25,0.9,90.00%
+Bruce,2022,SCA,6,0.3,44.00%
+Chatham-Kent,2022,CTAS 1,8,0.6,72.41%
+Chatham-Kent,2022,CTAS 2,12,0.8,82.81%
+Chatham-Kent,2022,CTAS 3,15,0.8,99.33%
+Chatham-Kent,2022,CTAS 4,30,0.8,99.07%
+Chatham-Kent,2022,CTAS 5,60,0.9,99.82%
+Chatham-Kent,2022,SCA,6,0.55,57.32%
+Chippewas of Rama First Nation,2022,CTAS 1,8,0.3,35.00%
+Chippewas of Rama First Nation,2022,CTAS 2,10,0.3,31.72%
+Chippewas of Rama First Nation,2022,CTAS 3,15,0.6,61.58%
+Chippewas of Rama First Nation,2022,CTAS 4,20,0.85,84.14%
+Chippewas of Rama First Nation,2022,CTAS 5,25,0.9,94.74%
+Chippewas of Rama First Nation,2022,SCA,6,0.3,36.36%
+Cochrane,2022,CTAS 1,8,0.6,74.13%
+Cochrane,2022,CTAS 2,10,0.75,79.37%
+Cochrane,2022,CTAS 3,15,0.75,90.39%
+Cochrane,2022,CTAS 4,20,0.75,95.14%
+Cochrane,2022,CTAS 5,30,0.75,97.48%
+Cochrane,2022,SCA,6,0.5,61.02%
+Cornwall,2022,CTAS 1,8,0.5,55.08%
+Cornwall,2022,CTAS 2,10,0.6,61.54%
+Cornwall,2022,CTAS 3,15,0.75,77.88%
+Cornwall,2022,CTAS 4,30,0.9,94.03%
+Cornwall,2022,CTAS 5,30,0.9,91.15%
+Cornwall,2022,SCA,6,0.3,18.52%
+Dufferin,2022,CTAS 1,8,0.6,65.43%
+Dufferin,2022,CTAS 2,15,0.8,89.28%
+Dufferin,2022,CTAS 3,30,0.9,98.98%
+Dufferin,2022,CTAS 4,30,0.9,98.93%
+Dufferin,2022,CTAS 5,30,0.9,99.74%
+Dufferin,2022,SCA,6,0.25,42.11%
+Durham,2022,CTAS 1,8,0.75,63.66%
+Durham,2022,CTAS 2,10,0.75,71.98%
+Durham,2022,CTAS 3,15,0.75,87.61%
+Durham,2022,CTAS 4,20,0.75,93.53%
+Durham,2022,CTAS 5,25,0.75,96.20%
+Durham,2022,SCA,6,0.6,44.80%
+Elgin,2022,CTAS 1,8,0.6,69.91%
+Elgin,2022,CTAS 2,10,0.75,77.41%
+Elgin,2022,CTAS 3,14,0.85,89.85%
+Elgin,2022,CTAS 4,20,0.9,96.41%
+Elgin,2022,CTAS 5,20,0.9,95.97%
+Elgin,2022,SCA,6,0.45,58.97%
+Essex,2022,CTAS 1,8,0.75,68.92%
+Essex,2022,CTAS 2,10,0.9,76.83%
+Essex,2022,CTAS 3,12,0.9,79.66%
+Essex,2022,CTAS 4,14,0.9,85.57%
+Essex,2022,CTAS 5,14,0.9,82.41%
+Essex,2022,SCA,6,0.55,51.22%
+Frontenac,2022,CTAS 1,8,0.7,66.00%
+Frontenac,2022,CTAS 2,10,0.75,69.00%
+Frontenac,2022,CTAS 3,10,0.75,65.00%
+Frontenac,2022,CTAS 4,10,0.75,61.00%
+Frontenac,2022,CTAS 5,10,0.75,57.00%
+Frontenac,2022,SCA,6,0.48,38.00%
+Grey,2022,CTAS 1,8,0.6,62.23%
+Grey,2022,CTAS 2,15,0.9,87.83%
+Grey,2022,CTAS 3,20,0.9,96.74%
+Grey,2022,CTAS 4,20,0.9,97.27%
+Grey,2022,CTAS 5,20,0.9,96.60%
+Grey,2022,SCA,6,0.4,49.45%
+Guelph,2022,CTAS 1,8,0.65,63.00%
+Guelph,2022,CTAS 2,10,0.75,71.00%
+Guelph,2022,CTAS 3,15,0.9,86.00%
+Guelph,2022,CTAS 4,15,0.9,83.00%
+Guelph,2022,CTAS 5,20,0.9,92.00%
+Guelph,2022,SCA,6,0.65,48.20%
+Haldimand,2022,CTAS 1,8,0.5,40.54%
+Haldimand,2022,CTAS 2,17,0.9,89.46%
+Haldimand,2022,CTAS 3,17,0.9,85.32%
+Haldimand,2022,CTAS 4,20,0.9,91.30%
+Haldimand,2022,CTAS 5,20,0.9,91.92%
+Haldimand,2022,SCA,6,0.4,38.46%
+Haliburton,2022,CTAS 1,8,0.3,30.00%
+Haliburton,2022,CTAS 2,15,0.65,66.00%
+Haliburton,2022,CTAS 3,20,0.65,79.00%
+Haliburton,2022,CTAS 4,25,0.65,92.00%
+Haliburton,2022,CTAS 5,30,0.65,96.00%
+Haliburton,2022,SCA,6,0.2,27.00%
+Halton,2022,CTAS 1,8,0.75,70.00%
+Halton,2022,CTAS 2,10,0.75,77.00%
+Halton,2022,CTAS 3,15,0.75,87.00%
+Halton,2022,CTAS 4,20,0.75,94.00%
+Halton,2022,CTAS 5,25,0.75,96.00%
+Halton,2022,SCA,6,0.55,52.00%
+Hamilton,2022,CTAS 1,8,0.75,78.00%
+Hamilton,2022,CTAS 2,10,0.75,81.00%
+Hamilton,2022,CTAS 3,15,0.75,90.00%
+Hamilton,2022,CTAS 4,20,0.75,98.00%
+Hamilton,2022,CTAS 5,25,0.75,99.00%
+Hamilton,2022,SCA,6,0.75,87.00%
+Hastings,2022,CTAS 1,8,0.5,50.00%
+Hastings,2022,CTAS 2,10,0.65,65.00%
+Hastings,2022,CTAS 3,15,0.65,80.00%
+Hastings,2022,CTAS 4,20,0.65,90.00%
+Hastings,2022,CTAS 5,25,0.65,96.00%
+Hastings,2022,SCA,6,0.35,32.00%
+Huron,2022,CTAS 1,8,0.4,40.85%
+Huron,2022,CTAS 2,17,0.65,86.64%
+Huron,2022,CTAS 3,17,0.5,86.78%
+Huron,2022,CTAS 4,30,0.65,99.39%
+Huron,2022,CTAS 5,30,0.5,99.17%
+Huron,2022,SCA,6,0.4,23.08%
+Kawartha Lakes,2022,CTAS 1,8,0.5,52.59%
+Kawartha Lakes,2022,CTAS 2,10,0.6,62.43%
+Kawartha Lakes,2022,CTAS 3,20,0.75,88.98%
+Kawartha Lakes,2022,CTAS 4,25,0.75,94.02%
+Kawartha Lakes,2022,CTAS 5,30,0.75,96.29%
+Kawartha Lakes,2022,SCA,6,0.25,31.03%
+Kenora,2022,CTAS 1,8,0.4,51.00%
+Kenora,2022,CTAS 2,10,0.65,65.00%
+Kenora,2022,CTAS 3,15,0.75,76.00%
+Kenora,2022,CTAS 4,20,0.8,82.00%
+Kenora,2022,CTAS 5,25,0.85,82.00%
+Kenora,2022,SCA,6,0.3,35.00%
+Lambton (Urban),2022,CTAS 1,8,0.6,75.00%
+Lambton (Urban),2022,CTAS 2,10,0.7,79.00%
+Lambton (Urban),2022,CTAS 3,10,0.65,75.00%
+Lambton (Urban),2022,CTAS 4,12,0.7,83.00%
+Lambton (Urban),2022,CTAS 5,15,0.8,91.00%
+Lambton (Urban),2022,SCA,6,0.45,54.00%
+Lanark,2022,CTAS 1,8,0.55,48.65%
+Lanark,2022,CTAS 2,10,0.55,65.59%
+Lanark,2022,CTAS 3,10,0.55,65.49%
+Lanark,2022,CTAS 4,10,0.55,66.82%
+Lanark,2022,CTAS 5,10,0.55,67.27%
+Lanark,2022,SCA,6,0.5,29.17%
+Leeds and Grenville,2022,CTAS 1,8,0.45,46.00%
+Leeds and Grenville,2022,CTAS 2,10,0.6,61.00%
+Leeds and Grenville,2022,CTAS 3,15,0.75,81.00%
+Leeds and Grenville,2022,CTAS 4,20,0.9,93.00%
+Leeds and Grenville,2022,CTAS 5,30,0.95,99.00%
+Leeds and Grenville,2022,SCA,6,0.3,27.30%
+Lennox and Addington,2022,CTAS 1,8,0.4,39.70%
+Lennox and Addington,2022,CTAS 2,15,0.6,76.00%
+Lennox and Addington,2022,CTAS 3,15,0.6,73.00%
+Lennox and Addington,2022,CTAS 4,20,0.6,82.00%
+Lennox and Addington,2022,CTAS 5,25,0.6,88.00%
+Lennox and Addington,2022,SCA,6,0,21.00%
+Manitoulin-Sudbury,2022,CTAS 1,8,0.3,35.00%
+Manitoulin-Sudbury,2022,CTAS 2,15,0.65,65.00%
+Manitoulin-Sudbury,2022,CTAS 3,20,0.75,77.00%
+Manitoulin-Sudbury,2022,CTAS 4,25,0.85,85.00%
+Manitoulin-Sudbury,2022,CTAS 5,25,0.85,88.00%
+Manitoulin-Sudbury,2022,SCA,6,0.3,24.00%
+Middlesex,2022,CTAS 1,8,0.7,72.54%
+Middlesex,2022,CTAS 2,10,0.75,78.04%
+Middlesex,2022,CTAS 3,15,0.8,89.92%
+Middlesex,2022,CTAS 4,20,0.9,95.86%
+Middlesex,2022,CTAS 5,20,0.9,95.92%
+Middlesex,2022,SCA,6,0.6,65.93%
+Muskoka,2022,CTAS 1,8,0.45,54.00%
+Muskoka,2022,CTAS 2,14,0.75,75.00%
+Muskoka,2022,CTAS 3,14,0.75,76.00%
+Muskoka,2022,CTAS 4,16,0.75,82.00%
+Muskoka,2022,CTAS 5,16,0.75,80.00%
+Muskoka,2022,SCA,6,0.25,32.00%
+Naotkamegwanning First Nations (Whitefish Bay),2022,CTAS 1,8,0.45,75.00%
+Naotkamegwanning First Nations (Whitefish Bay),2022,CTAS 2,12,0.75,82.22%
+Naotkamegwanning First Nations (Whitefish Bay),2022,CTAS 3,12,0.75,80.13%
+Naotkamegwanning First Nations (Whitefish Bay),2022,CTAS 4,12,0.75,78.97%
+Naotkamegwanning First Nations (Whitefish Bay),2022,CTAS 5,12,0.75,78.36%
+Naotkamegwanning First Nations (Whitefish Bay),2022,SCA,6,0.45,0.00%
+Niagara,2022,CTAS 1,8,0.8,69.20%
+Niagara,2022,CTAS 2,15,0.9,86.50%
+Niagara,2022,CTAS 3,30,0.9,81.90%
+Niagara,2022,CTAS 4,60,0.9,90.70%
+Niagara,2022,CTAS 5,12,0.9,97.60%
+Niagara,2022,SCA,6,0.55,48.50%
+Nipissing,2022,CTAS 1,8,0.7,74.92%
+Nipissing,2022,CTAS 2,15,0.9,89.20%
+Nipissing,2022,CTAS 3,15,0.9,89.04%
+Nipissing,2022,CTAS 4,15,0.9,91.61%
+Nipissing,2022,CTAS 5,15,0.9,91.28%
+Nipissing,2022,SCA,6,0.4,53.33%
+Norfolk,2022,CTAS 1,8,0.5,59.70%
+Norfolk,2022,CTAS 2,13,0.85,80.60%
+Norfolk,2022,CTAS 3,13,0.85,81.40%
+Norfolk,2022,CTAS 4,20,0.9,96.20%
+Norfolk,2022,CTAS 5,20,0.9,95.00%
+Norfolk,2022,SCA,6,0.5,44.10%
+Northumberland,2022,CTAS 1,8,0.55,51.98%
+Northumberland,2022,CTAS 2,10,0.65,61.96%
+Northumberland,2022,CTAS 3,10,0.65,60.18%
+Northumberland,2022,CTAS 4,10,0.65,62.53%
+Northumberland,2022,CTAS 5,10,0.65,63.02%
+Northumberland,2022,SCA,6,0.4,32.47%
+Oneida Nation of the Thames,2022,CTAS 1,8,0.5,75.00%
+Oneida Nation of the Thames,2022,CTAS 2,14,0.75,78.38%
+Oneida Nation of the Thames,2022,CTAS 3,18,0.75,84.89%
+Oneida Nation of the Thames,2022,CTAS 4,18,0.75,78.08%
+Oneida Nation of the Thames,2022,CTAS 5,18,0.75,94.12%
+Oneida Nation of the Thames,2022,SCA,6,0.5,100.00%
+Ottawa,2022,CTAS 1,8,0.75,61.80%
+Ottawa,2022,CTAS 2,10,0.75,63.20%
+Ottawa,2022,CTAS 3,15,0.75,76.30%
+Ottawa,2022,CTAS 4,20,0.75,83.40%
+Ottawa,2022,CTAS 5,25,0.75,86.70%
+Ottawa,2022,SCA,6,0.65,48.40%
+Oxford,2022,CTAS 1,8,0.7,74.89%
+Oxford,2022,CTAS 2,10,0.8,80.25%
+Oxford,2022,CTAS 3,15,0.9,91.61%
+Oxford,2022,CTAS 4,15,0.8,89.75%
+Oxford,2022,CTAS 5,15,0.8,90.31%
+Oxford,2022,SCA,6,0,54.55%
+Parry Sound,2022,CTAS 1,8,0.35,42.00%
+Parry Sound,2022,CTAS 2,11,0.5,50.00%
+Parry Sound,2022,CTAS 3,12,0.55,53.00%
+Parry Sound,2022,CTAS 4,13,0.6,63.00%
+Parry Sound,2022,CTAS 5,15,0.75,70.00%
+Parry Sound,2022,SCA,6,0.3,30.00%
+Peel,2022,CTAS 1,8,0.75,62.10%
+Peel,2022,CTAS 2,10,0.8,75.50%
+Peel,2022,CTAS 3,13,0.9,88.10%
+Peel,2022,CTAS 4,14,0.9,89.50%
+Peel,2022,CTAS 5,14,0.9,87.60%
+Peel,2022,SCA,6,0.7,70.00%
+Perth,2022,CTAS 1,8,0.7,72.73%
+Perth,2022,CTAS 2,10,0.75,78.74%
+Perth,2022,CTAS 3,14,0.75,91.63%
+Perth,2022,CTAS 4,20,0.75,97.71%
+Perth,2022,CTAS 5,20,0.75,95.80%
+Perth,2022,SCA,6,0.51,49.09%
+Peterborough,2022,CTAS 1,8,0.66,66.36%
+Peterborough,2022,CTAS 2,10,0.65,71.74%
+Peterborough,2022,CTAS 3,10,0.65,67.27%
+Peterborough,2022,CTAS 4,10,0.65,70.00%
+Peterborough,2022,CTAS 5,10,0.65,72.78%
+Peterborough,2022,SCA,6,0.5,54.68%
+Prescott and Russell,2022,CTAS 1,8,0.48,38.00%
+Prescott and Russell,2022,CTAS 2,16,0.9,78.00%
+Prescott and Russell,2022,CTAS 3,16,0.7,76.00%
+Prescott and Russell,2022,CTAS 4,16,0.7,75.00%
+Prescott and Russell,2022,CTAS 5,16,0.7,69.00%
+Prescott and Russell,2022,SCA,6,0.4,36.00%
+Prince Edward,2022,CTAS 1,8,0.5,40.00%
+Prince Edward,2022,CTAS 2,10,0.65,47.00%
+Prince Edward,2022,CTAS 3,15,0.65,63.00%
+Prince Edward,2022,CTAS 4,20,0.65,83.00%
+Prince Edward,2022,CTAS 5,25,0.65,91.00%
+Prince Edward,2022,SCA,6,0.35,0.00%
+Rainy River ,2022,CTAS 1,8,0.6,64.44%
+Rainy River ,2022,CTAS 2,10,0.65,62.08%
+Rainy River ,2022,CTAS 3,15,0.65,70.81%
+Rainy River ,2022,CTAS 4,30,0.65,80.02%
+Rainy River ,2022,CTAS 5,30,0.65,84.86%
+Rainy River ,2022,SCA,6,0.45,31.58%
+Renfrew,2022,CTAS 1,8,0.55,53.97%
+Renfrew,2022,CTAS 2,10,0.65,56.85%
+Renfrew,2022,CTAS 3,10,0.65,53.98%
+Renfrew,2022,CTAS 4,10,0.65,53.97%
+Renfrew,2022,CTAS 5,20,0.65,60.42%
+Renfrew,2022,SCA,6,0.35,31.48%
+Sault Ste. Marie,2022,CTAS 1,8,0.75,68.97%
+Sault Ste. Marie,2022,CTAS 2,10,0.8,84.77%
+Sault Ste. Marie,2022,CTAS 3,15,0.8,94.95%
+Sault Ste. Marie,2022,CTAS 4,20,0.8,99.53%
+Sault Ste. Marie,2022,CTAS 5,30,0.8,99.56%
+Sault Ste. Marie,2022,SCA,6,0.6,55.32%
+Simcoe,2022,CTAS 1,8,0.7,60.00%
+Simcoe,2022,CTAS 2,10,0.75,69.00%
+Simcoe,2022,CTAS 3,15,0.9,85.00%
+Simcoe,2022,CTAS 4,20,0.9,92.00%
+Simcoe,2022,CTAS 5,25,0.9,96.00%
+Simcoe,2022,SCA,6,0.6,47.00%
+Six Nations of the Grand River,2022,CTAS 1,8,0.3,23.53%
+Six Nations of the Grand River,2022,CTAS 2,13,0.8,83.06%
+Six Nations of the Grand River,2022,CTAS 3,15,0.8,80.92%
+Six Nations of the Grand River,2022,CTAS 4,15,0.8,78.79%
+Six Nations of the Grand River,2022,CTAS 5,15,0.8,80.00%
+Six Nations of the Grand River,2022,SCA,6,0.25,0.00%
+Sudbury,2022,CTAS 1,8,0.8,76.00%
+Sudbury,2022,CTAS 2,10,0.85,82.00%
+Sudbury,2022,CTAS 3,15,0.85,95.00%
+Sudbury,2022,CTAS 4,15,0.85,95.00%
+Sudbury,2022,CTAS 5,15,0.85,96.00%
+Sudbury,2022,SCA,6,0.7,60.00%
+Thunder Bay (District),2022,CTAS 1,8,0.7,63.00%
+Thunder Bay (District),2022,CTAS 2,17,0.9,90.00%
+Thunder Bay (District),2022,CTAS 3,18,0.9,88.00%
+Thunder Bay (District),2022,CTAS 4,18,0.9,89.00%
+Thunder Bay (District),2022,CTAS 5,21,0.9,93.50%
+Thunder Bay (District),2022,SCA,6,0.6,59.00%
+Timiskaming (Urban),2022,CTAS 1,8,0.5,59.60%
+Timiskaming (Urban),2022,CTAS 2,10,0.65,78.20%
+Timiskaming (Urban),2022,CTAS 3,12,0.75,81.70%
+Timiskaming (Urban),2022,CTAS 4,15,0.8,83.40%
+Timiskaming (Urban),2022,CTAS 5,20,0.9,91.30%
+Timiskaming (Urban),2022,SCA,6,0.35,54.00%
+Toronto,2022,CTAS 1,8,0.75,83.30%
+Toronto,2022,CTAS 2,10,0.75,81.90%
+Toronto,2022,CTAS 3,15,0.75,85.20%
+Toronto,2022,CTAS 4,20,0.75,93.00%
+Toronto,2022,CTAS 5,25,0.75,97.90%
+Toronto,2022,SCA,6,0.75,83.50%
+Waterloo,2022,CTAS 1,8,0.7,74.20%
+Waterloo,2022,CTAS 2,10,0.8,81.00%
+Waterloo,2022,CTAS 3,11,0.8,80.60%
+Waterloo,2022,CTAS 4,12,0.8,82.90%
+Waterloo,2022,CTAS 5,12,0.8,80.30%
+Waterloo,2022,SCA,6,0.7,65.20%
+Weeneebayko Area Health Authority,2022,CTAS 1,8,0.95,79.10%
+Weeneebayko Area Health Authority,2022,CTAS 2,10,0.95,83.95%
+Weeneebayko Area Health Authority,2022,CTAS 3,10,0.95,86.56%
+Weeneebayko Area Health Authority,2022,CTAS 4,10,0.95,88.11%
+Weeneebayko Area Health Authority,2022,CTAS 5,10,0.95,83.72%
+Weeneebayko Area Health Authority,2022,SCA,6,0.95,100.00%
+York Region,2022,CTAS 1,8,0.75,74.00%
+York Region,2022,CTAS 2,10,0.8,78.00%
+York Region,2022,CTAS 3,15,0.9,89.00%
+York Region,2022,CTAS 4,20,0.9,93.00%
+York Region,2022,CTAS 5,25,0.9,96.00%
+York Region,2022,SCA,6,0.6,66.00%
+Algoma,2021,CTAS 1,8,0.5,65.15%
+Algoma,2021,CTAS 2,15,0.7,78.69%
+Algoma,2021,CTAS 3,17,0.75,82.82%
+Algoma,2021,CTAS 4,20,0.8,89.70%
+Algoma,2021,CTAS 5,25,0.85,94.26%
+Algoma,2021,SCA,6,0.35,39.53%
+Beausoleil First Nation,2021,CTAS 1,8,0.45,100.00%
+Beausoleil First Nation,2021,CTAS 2,14,0.5,69.00%
+Beausoleil First Nation,2021,CTAS 3,18,0.6,65.00%
+Beausoleil First Nation,2021,CTAS 4,20,0.75,87.00%
+Beausoleil First Nation,2021,CTAS 5,25,0.75,100.00%
+Beausoleil First Nation,2021,SCA,6,0.45,50.00%
+Brant,2021,CTAS 1,8,0.65,66.00%
+Brant,2021,CTAS 2,15,0.9,96.00%
+Brant,2021,CTAS 3,15,0.9,94.00%
+Brant,2021,CTAS 4,15,0.9,93.00%
+Brant,2021,CTAS 5,15,0.9,94.00%
+Brant,2021,SCA,6,0.35,41.00%
+Bruce,2021,CTAS 1,8,0.45,50.00%
+Bruce,2021,CTAS 2,10,0.5,56.00%
+Bruce,2021,CTAS 3,15,0.7,70.00%
+Bruce,2021,CTAS 4,20,0.85,83.00%
+Bruce,2021,CTAS 5,25,0.9,91.00%
+Bruce,2021,SCA,6,0.3,38.00%
+Chatham-Kent,2021,CTAS 1,8,0.6,69.52%
+Chatham-Kent,2021,CTAS 2,12,0.8,85.08%
+Chatham-Kent,2021,CTAS 3,30,0.8,99.79%
+Chatham-Kent,2021,CTAS 4,30,0.8,99.45%
+Chatham-Kent,2021,CTAS 5,60,0.9,99.93%
+Chatham-Kent,2021,SCA,6,0.55,52.78%
+Chippewas of Rama First Nation,2021,CTAS 1,8,0.5,33.00%
+Chippewas of Rama First Nation,2021,CTAS 2,10,0.75,40.00%
+Chippewas of Rama First Nation,2021,CTAS 3,15,0.75,55.00%
+Chippewas of Rama First Nation,2021,CTAS 4,20,0.75,86.00%
+Chippewas of Rama First Nation,2021,CTAS 5,25,0.75,100.00%
+Chippewas of Rama First Nation,2021,SCA,6,0.5,40.00%
+Cochrane,2021,CTAS 1,8,0.6,79.69%
+Cochrane,2021,CTAS 2,10,0.75,79.37%
+Cochrane,2021,CTAS 3,15,0.75,90.96%
+Cochrane,2021,CTAS 4,20,0.75,95.18%
+Cochrane,2021,CTAS 5,30,0.75,98.07%
+Cochrane,2021,SCA,6,0.5,60.94%
+Cornwall,2021,CTAS 1,8,0.5,53.44%
+Cornwall,2021,CTAS 2,10,0.6,58.63%
+Cornwall,2021,CTAS 3,15,0.75,77.25%
+Cornwall,2021,CTAS 4,30,0.9,93.71%
+Cornwall,2021,CTAS 5,30,0.9,93.76%
+Cornwall,2021,SCA,6,0.3,43.40%
+Dufferin,2021,CTAS 1,8,0.6,68.66%
+Dufferin,2021,CTAS 2,15,0.8,90.30%
+Dufferin,2021,CTAS 3,30,0.9,99.30%
+Dufferin,2021,CTAS 4,30,0.9,99.31%
+Dufferin,2021,CTAS 5,30,0.9,99.30%
+Dufferin,2021,SCA,6,0.25,50.00%
+Durham,2021,CTAS 1,8,0.75,74.78%
+Durham,2021,CTAS 2,10,0.75,81.44%
+Durham,2021,CTAS 3,15,0.75,93.09%
+Durham,2021,CTAS 4,20,0.75,97.07%
+Durham,2021,CTAS 5,25,0.75,98.14%
+Durham,2021,SCA,6,0.6,54.60%
+Elgin,2021,CTAS 1,8,0.6,65.57%
+Elgin,2021,CTAS 2,10,0.75,80.38%
+Elgin,2021,CTAS 3,14,0.85,91.03%
+Elgin,2021,CTAS 4,20,0.9,97.02%
+Elgin,2021,CTAS 5,20,0.9,96.98%
+Elgin,2021,SCA,6,0.45,46.45%
+Essex,2021,CTAS 1,8,0.75,68.00%
+Essex,2021,CTAS 2,10,0.9,79.00%
+Essex,2021,CTAS 3,12,0.9,83.00%
+Essex,2021,CTAS 4,14,0.9,87.00%
+Essex,2021,CTAS 5,14,0.9,85.00%
+Essex,2021,SCA,6,0.55,48.00%
+Frontenac,2021,CTAS 1,8,0.7,70.17%
+Frontenac,2021,CTAS 2,10,0.75,78.17%
+Frontenac,2021,CTAS 3,10,0.75,75.39%
+Frontenac,2021,CTAS 4,10,0.75,73.95%
+Frontenac,2021,CTAS 5,10,0.75,70.33%
+Frontenac,2021,SCA,6,0.48,47.22%
+Grey,2021,CTAS 1,8,0.6,60.82%
+Grey,2021,CTAS 2,15,0.9,88.77%
+Grey,2021,CTAS 3,20,0.9,97.58%
+Grey,2021,CTAS 4,20,0.9,95.83%
+Grey,2021,CTAS 5,20,0.9,94.48%
+Grey,2021,SCA,6,0.4,50.57%
+Guelph,2021,CTAS 1,8,0.65,65.00%
+Guelph,2021,CTAS 2,10,0.75,76.00%
+Guelph,2021,CTAS 3,15,0.9,89.00%
+Guelph,2021,CTAS 4,15,0.9,87.00%
+Guelph,2021,CTAS 5,20,0.9,94.00%
+Guelph,2021,SCA,6,0.65,52.00%
+Haldimand,2021,CTAS 1,8,0.5,46.88%
+Haldimand,2021,CTAS 2,17,0.9,90.00%
+Haldimand,2021,CTAS 3,17,0.9,85.67%
+Haldimand,2021,CTAS 4,20,0.9,91.57%
+Haldimand,2021,CTAS 5,20,0.9,90.43%
+Haldimand,2021,SCA,6,0.4,33.33%
+Haliburton,2021,CTAS 1,8,0.3,36.00%
+Haliburton,2021,CTAS 2,15,0.65,71.00%
+Haliburton,2021,CTAS 3,20,0.65,80.00%
+Haliburton,2021,CTAS 4,25,0.65,85.00%
+Haliburton,2021,CTAS 5,30,0.65,96.00%
+Haliburton,2021,SCA,6,0.2,29.00%
+Halton,2021,CTAS 1,8,0.75,72.20%
+Halton,2021,CTAS 2,10,0.75,80.00%
+Halton,2021,CTAS 3,15,0.75,88.90%
+Halton,2021,CTAS 4,20,0.75,94.70%
+Halton,2021,CTAS 5,25,0.75,97.20%
+Halton,2021,SCA,6,0.55,51.80%
+Hamilton,2021,CTAS 1,8,0.75,75.00%
+Hamilton,2021,CTAS 2,10,0.75,84.00%
+Hamilton,2021,CTAS 3,15,0.75,92.00%
+Hamilton,2021,CTAS 4,20,0.75,97.00%
+Hamilton,2021,CTAS 5,25,0.75,99.00%
+Hamilton,2021,SCA,6,0.75,82.00%
+Hastings,2021,CTAS 1,8,0.5,59.00%
+Hastings,2021,CTAS 2,10,0.65,69.00%
+Hastings,2021,CTAS 3,15,0.65,83.00%
+Hastings,2021,CTAS 4,20,0.65,92.00%
+Hastings,2021,CTAS 5,25,0.65,98.00%
+Hastings,2021,SCA,6,0.35,37.00%
+Huron,2021,CTAS 1,8,0.4,49.40%
+Huron,2021,CTAS 2,17,0.65,88.48%
+Huron,2021,CTAS 3,17,0.5,86.70%
+Huron,2021,CTAS 4,30,0.65,99.36%
+Huron,2021,CTAS 5,30,0.5,99.47%
+Huron,2021,SCA,6,0.4,22.58%
+Kawartha Lakes,2021,CTAS 1,8,0.5,53.90%
+Kawartha Lakes,2021,CTAS 2,10,0.6,65.90%
+Kawartha Lakes,2021,CTAS 3,20,0.75,91.11%
+Kawartha Lakes,2021,CTAS 4,25,0.75,95.21%
+Kawartha Lakes,2021,CTAS 5,30,0.75,99.02%
+Kawartha Lakes,2021,SCA,6,0.25,26.23%
+Kenora,2021,CTAS 1,8,0.4,43.40%
+Kenora,2021,CTAS 2,10,0.65,64.50%
+Kenora,2021,CTAS 3,15,0.75,76.30%
+Kenora,2021,CTAS 4,20,0.8,82.90%
+Kenora,2021,CTAS 5,25,0.85,80.20%
+Kenora,2021,SCA,6,0.3,26.00%
+Lambton (Urban),2021,CTAS 1,8,0.6,77.60%
+Lambton (Urban),2021,CTAS 2,10,0.7,80.72%
+Lambton (Urban),2021,CTAS 3,10,0.65,75.99%
+Lambton (Urban),2021,CTAS 4,12,0.7,82.87%
+Lambton (Urban),2021,CTAS 5,15,0.8,92.45%
+Lambton (Urban),2021,SCA,6,0.45,54.39%
+Lanark,2021,CTAS 1,8,0.55,44.20%
+Lanark,2021,CTAS 2,10,0.55,67.30%
+Lanark,2021,CTAS 3,10,0.55,69.00%
+Lanark,2021,CTAS 4,10,0.55,70.40%
+Lanark,2021,CTAS 5,10,0.55,67.20%
+Lanark,2021,SCA,6,0.5,30.00%
+Leeds and Grenville,2021,CTAS 1,8,0.45,55.40%
+Leeds and Grenville,2021,CTAS 2,10,0.6,64.00%
+Leeds and Grenville,2021,CTAS 3,15,0.75,82.90%
+Leeds and Grenville,2021,CTAS 4,20,0.9,94.20%
+Leeds and Grenville,2021,CTAS 5,30,0.95,98.90%
+Leeds and Grenville,2021,SCA,6,0.3,37.10%
+Lennox and Addington,2021,CTAS 1,8,0.5,41.67%
+Lennox and Addington,2021,CTAS 2,10,0.6,53.07%
+Lennox and Addington,2021,CTAS 3,15,0.6,77.92%
+Lennox and Addington,2021,CTAS 4,20,0.6,86.03%
+Lennox and Addington,2021,CTAS 5,25,0.6,89.28%
+Lennox and Addington,2021,SCA,6,0,25.00%
+Manitoulin-Sudbury,2021,CTAS 1,8,0.3,28.00%
+Manitoulin-Sudbury,2021,CTAS 2,15,0.65,62.00%
+Manitoulin-Sudbury,2021,CTAS 3,20,0.75,90.00%
+Manitoulin-Sudbury,2021,CTAS 4,25,0.85,83.00%
+Manitoulin-Sudbury,2021,CTAS 5,25,0.85,83.00%
+Manitoulin-Sudbury,2021,SCA,6,0.3,27.00%
+Middlesex,2021,CTAS 1,8,0.75,77.66%
+Middlesex,2021,CTAS 2,8,0.75,67.23%
+Middlesex,2021,CTAS 3,10,0.75,74.73%
+Middlesex,2021,CTAS 4,12,0.75,80.74%
+Middlesex,2021,CTAS 5,12,0.75,81.23%
+Middlesex,2021,SCA,6,0.75,66.42%
+Muskoka,2021,CTAS 1,8,0.45,66.34%
+Muskoka,2021,CTAS 2,14,0.75,77.42%
+Muskoka,2021,CTAS 3,14,0.75,76.74%
+Muskoka,2021,CTAS 4,16,0.75,82.25%
+Muskoka,2021,CTAS 5,16,0.75,84.75%
+Muskoka,2021,SCA,6,0.25,47.50%
+Naotkamegwanning First Nations (Whitefish Bay),2021,CTAS 1,8,0.45,80.00%
+Naotkamegwanning First Nations (Whitefish Bay),2021,CTAS 2,12,0.75,65.85%
+Naotkamegwanning First Nations (Whitefish Bay),2021,CTAS 3,12,0.75,79.00%
+Naotkamegwanning First Nations (Whitefish Bay),2021,CTAS 4,12,0.75,86.00%
+Naotkamegwanning First Nations (Whitefish Bay),2021,CTAS 5,12,0.75,84.00%
+Naotkamegwanning First Nations (Whitefish Bay),2021,SCA,6,0.45,100.00%
+Niagara,2021,CTAS 1,8,0.8,70.81%
+Niagara,2021,CTAS 2,15,0.9,88.56%
+Niagara,2021,CTAS 3,30,0.9,84.45%
+Niagara,2021,CTAS 4,60,0.9,93.28%
+Niagara,2021,CTAS 5,12,0.9,98.97%
+Niagara,2021,SCA,6,0.55,54.86%
+Nipissing,2021,CTAS 1,8,0.7,70.20%
+Nipissing,2021,CTAS 2,15,0.9,90.37%
+Nipissing,2021,CTAS 3,15,0.9,90.98%
+Nipissing,2021,CTAS 4,15,0.9,91.97%
+Nipissing,2021,CTAS 5,15,0.9,91.88%
+Nipissing,2021,SCA,6,0.4,43.90%
+Norfolk,2021,CTAS 1,8,0.5,57.14%
+Norfolk,2021,CTAS 2,13,0.85,84.55%
+Norfolk,2021,CTAS 3,13,0.85,85.59%
+Norfolk,2021,CTAS 4,20,0.9,96.04%
+Norfolk,2021,CTAS 5,20,0.9,96.88%
+Norfolk,2021,SCA,6,0.5,40.32%
+Northumberland,2021,CTAS 1,8,0.55,53.23%
+Northumberland,2021,CTAS 2,10,0.65,66.91%
+Northumberland,2021,CTAS 3,10,0.65,66.44%
+Northumberland,2021,CTAS 4,10,0.65,69.00%
+Northumberland,2021,CTAS 5,10,0.65,64.97%
+Northumberland,2021,SCA,6,0.45,42.23%
+Oneida Nation of the Thames,2021,CTAS 1,8,0.5,60.00%
+Oneida Nation of the Thames,2021,CTAS 2,14,0.75,79.23%
+Oneida Nation of the Thames,2021,CTAS 3,18,0.75,87.62%
+Oneida Nation of the Thames,2021,CTAS 4,18,0.75,89.52%
+Oneida Nation of the Thames,2021,CTAS 5,18,0.75,82.35%
+Oneida Nation of the Thames,2021,SCA,6,0.5,0.00%
+Ottawa,2021,CTAS 1,8,0.75,66.80%
+Ottawa,2021,CTAS 2,10,0.75,71.20%
+Ottawa,2021,CTAS 3,15,0.75,85.90%
+Ottawa,2021,CTAS 4,20,0.75,92.10%
+Ottawa,2021,CTAS 5,25,0.75,94.70%
+Ottawa,2021,SCA,6,0.65,63.80%
+Oxford,2021,CTAS 1,8,0.7,75.42%
+Oxford,2021,CTAS 2,10,0.8,81.30%
+Oxford,2021,CTAS 3,15,0.9,94.90%
+Oxford,2021,CTAS 4,15,0.8,93.72%
+Oxford,2021,CTAS 5,15,0.8,91.88%
+Oxford,2021,SCA,6,0,48.10%
+Parry Sound,2021,CTAS 1,8,0.35,37.00%
+Parry Sound,2021,CTAS 2,11,0.5,50.00%
+Parry Sound,2021,CTAS 3,12,0.55,57.00%
+Parry Sound,2021,CTAS 4,13,0.6,66.00%
+Parry Sound,2021,CTAS 5,15,0.75,73.00%
+Parry Sound,2021,SCA,6,0.3,30.00%
+Peel,2021,CTAS 1,8,0.75,67.80%
+Peel,2021,CTAS 2,10,0.8,80.70%
+Peel,2021,CTAS 3,13,0.9,90.50%
+Peel,2021,CTAS 4,14,0.9,93.00%
+Peel,2021,CTAS 5,14,0.9,91.70%
+Peel,2021,SCA,6,0.7,72.00%
+Perth,2021,CTAS 1,8,0.7,66.67%
+Perth,2021,CTAS 2,16,0.75,79.70%
+Perth,2021,CTAS 3,16,0.75,91.28%
+Perth,2021,CTAS 4,16,0.75,98.15%
+Perth,2021,CTAS 5,30,0.75,97.58%
+Perth,2021,SCA,6,0.51,41.67%
+Peterborough,2021,CTAS 1,8,0.66,72.28%
+Peterborough,2021,CTAS 2,10,0.65,73.76%
+Peterborough,2021,CTAS 3,10,0.65,72.65%
+Peterborough,2021,CTAS 4,10,0.65,74.46%
+Peterborough,2021,CTAS 5,10,0.65,78.97%
+Peterborough,2021,SCA,6,0.5,59.23%
+Prescott and Russell,2021,CTAS 1,8,0.48,51.00%
+Prescott and Russell,2021,CTAS 2,16,0.9,86.00%
+Prescott and Russell,2021,CTAS 3,16,0.7,83.00%
+Prescott and Russell,2021,CTAS 4,16,0.7,81.00%
+Prescott and Russell,2021,CTAS 5,16,0.7,79.00%
+Prescott and Russell,2021,SCA,6,0.4,39.00%
+Prince Edward,2021,CTAS 1,8,0.5,41.00%
+Prince Edward,2021,CTAS 2,10,0.65,48.00%
+Prince Edward,2021,CTAS 3,15,0.65,73.00%
+Prince Edward,2021,CTAS 4,20,0.65,89.00%
+Prince Edward,2021,CTAS 5,25,0.65,94.00%
+Prince Edward,2021,SCA,6,0.35,40.00%
+Rainy River ,2021,CTAS 1,8,0.6,62.16%
+Rainy River ,2021,CTAS 2,10,0.65,60.60%
+Rainy River ,2021,CTAS 3,15,0.65,68.85%
+Rainy River ,2021,CTAS 4,30,0.65,82.42%
+Rainy River ,2021,CTAS 5,30,0.75,79.42%
+Rainy River ,2021,SCA,6,0.45,50.00%
+Renfrew,2021,CTAS 1,8,0.55,67.00%
+Renfrew,2021,CTAS 2,10,0.65,62.00%
+Renfrew,2021,CTAS 3,10,0.65,61.00%
+Renfrew,2021,CTAS 4,10,0.65,65.00%
+Renfrew,2021,CTAS 5,20,0.65,63.00%
+Renfrew,2021,SCA,6,0.35,46.00%
+Sault Ste. Marie,2021,CTAS 1,8,0.75,74.52%
+Sault Ste. Marie,2021,CTAS 2,10,0.8,84.77%
+Sault Ste. Marie,2021,CTAS 3,15,0.8,95.06%
+Sault Ste. Marie,2021,CTAS 4,20,0.8,99.40%
+Sault Ste. Marie,2021,CTAS 5,30,0.8,99.21%
+Sault Ste. Marie,2021,SCA,6,0.6,55.77%
+Simcoe,2021,CTAS 1,8,0.6,65.00%
+Simcoe,2021,CTAS 2,10,0.7,72.00%
+Simcoe,2021,CTAS 3,15,0.85,87.00%
+Simcoe,2021,CTAS 4,20,0.9,93.00%
+Simcoe,2021,CTAS 5,25,0.9,96.00%
+Simcoe,2021,SCA,6,0.55,57.00%
+Six Nations of the Grand River,2021,CTAS 1,8,0.3,46.15%
+Six Nations of the Grand River,2021,CTAS 2,13,0.8,74.93%
+Six Nations of the Grand River,2021,CTAS 3,15,0.8,82.60%
+Six Nations of the Grand River,2021,CTAS 4,15,0.8,82.54%
+Six Nations of the Grand River,2021,CTAS 5,15,0.8,100.00%
+Six Nations of the Grand River,2021,SCA,6,0.25,25.00%
+Sudbury,2021,CTAS 1,8,0.8,81.00%
+Sudbury,2021,CTAS 2,10,0.85,85.00%
+Sudbury,2021,CTAS 3,15,0.85,96.00%
+Sudbury,2021,CTAS 4,15,0.85,97.00%
+Sudbury,2021,CTAS 5,15,0.85,98.00%
+Sudbury,2021,SCA,6,0.7,63.00%
+Thunder Bay (District),2021,CTAS 1,8,0.7,69.00%
+Thunder Bay (District),2021,CTAS 2,17,0.9,91.00%
+Thunder Bay (District),2021,CTAS 3,18,0.9,90.00%
+Thunder Bay (District),2021,CTAS 4,18,0.9,91.00%
+Thunder Bay (District),2021,CTAS 5,21,0.9,94.00%
+Thunder Bay (District),2021,SCA,6,0.6,57.00%
+Timiskaming (Urban),2021,CTAS 1,8,0.5,56.00%
+Timiskaming (Urban),2021,CTAS 2,10,0.65,71.00%
+Timiskaming (Urban),2021,CTAS 3,12,0.75,78.00%
+Timiskaming (Urban),2021,CTAS 4,15,0.8,86.00%
+Timiskaming (Urban),2021,CTAS 5,20,0.9,92.00%
+Timiskaming (Urban),2021,SCA,6,0.35,56.00%
+Toronto,2021,CTAS 1,8,0.75,85.50%
+Toronto,2021,CTAS 2,10,0.75,82.80%
+Toronto,2021,CTAS 3,15,0.75,86.30%
+Toronto,2021,CTAS 4,20,0.75,94.30%
+Toronto,2021,CTAS 5,25,0.75,98.80%
+Toronto,2021,SCA,6,0.75,82.20%
+Waterloo,2021,CTAS 1,8,0.7,78.90%
+Waterloo,2021,CTAS 2,10,0.8,83.00%
+Waterloo,2021,CTAS 3,11,0.8,84.10%
+Waterloo,2021,CTAS 4,12,0.8,86.30%
+Waterloo,2021,CTAS 5,12,0.8,83.60%
+Waterloo,2021,SCA,6,0.7,65.40%
+Weeneebayko Area Health Authority,2021,CTAS 1,8,0.95,78.38%
+Weeneebayko Area Health Authority,2021,CTAS 2,10,0.95,85.31%
+Weeneebayko Area Health Authority,2021,CTAS 3,10,0.95,85.87%
+Weeneebayko Area Health Authority,2021,CTAS 4,10,0.95,86.78%
+Weeneebayko Area Health Authority,2021,CTAS 5,10,0.95,88.98%
+Weeneebayko Area Health Authority,2021,SCA,6,0.95,71.43%
+York Region,2021,CTAS 1,8,0.75,75.00%
+York Region,2021,CTAS 2,10,0.8,80.00%
+York Region,2021,CTAS 3,15,0.9,89.00%
+York Region,2021,CTAS 4,20,0.9,91.00%
+York Region,2021,CTAS 5,25,0.9,94.00%
+York Region,2021,SCA,6,0.6,61.00%
+Algoma,2020,SCA,6,0.35,35.29%
+Algoma,2020,CTAS 1,8,0.5,53.85%
+Algoma,2020,CTAS 2,15,0.7,79.88%
+Algoma,2020,CTAS 3,17,0.75,87.67%
+Algoma,2020,CTAS 4,20,0.8,90.55%
+Algoma,2020,CTAS 5,25,0.85,96.25%
+Beausoleil First Nation,2020,SCA,6,0.9,0.00%
+Beausoleil First Nation,2020,CTAS 1,8,0.9,25.00%
+Beausoleil First Nation,2020,CTAS 2,8,0.7,70.00%
+Beausoleil First Nation,2020,CTAS 3,15,0.75,75.00%
+Beausoleil First Nation,2020,CTAS 4,30,0.85,83.00%
+Beausoleil First Nation,2020,CTAS 5,30,0.9,95.00%
+Brant,2020,SCA,6,0.35,52.00%
+Brant,2020,CTAS 1,8,0.65,73.00%
+Brant,2020,CTAS 2,15,0.9,96.00%
+Brant,2020,CTAS 3,15,0.9,95.00%
+Brant,2020,CTAS 4,15,0.9,94.00%
+Brant,2020,CTAS 5,15,0.9,95.00%
+Bruce,2020,SCA,6,0.3,32.76%
+Bruce,2020,CTAS 1,8,0.45,42.26%
+Bruce,2020,CTAS 2,10,0.5,49.19%
+Bruce,2020,CTAS 3,15,0.7,69.61%
+Bruce,2020,CTAS 4,20,0.85,82.11%
+Bruce,2020,CTAS 5,25,0.9,91.07%
+Chatham-Kent,2020,SCA,6,0.55,50.60%
+Chatham-Kent,2020,CTAS 1,8,0.6,73.80%
+Chatham-Kent,2020,CTAS 2,12,0.8,83.84%
+Chatham-Kent,2020,CTAS 3,30,0.8,99.88%
+Chatham-Kent,2020,CTAS 4,30,0.8,99.57%
+Chatham-Kent,2020,CTAS 5,60,0.9,99.76%
+Chippewas of Rama First Nation,2020,SCA,6,0.5,50.00%
+Chippewas of Rama First Nation,2020,CTAS 1,8,0.5,20.00%
+Chippewas of Rama First Nation,2020,CTAS 2,10,0.75,35.00%
+Chippewas of Rama First Nation,2020,CTAS 3,15,0.75,75.00%
+Chippewas of Rama First Nation,2020,CTAS 4,20,0.75,85.00%
+Chippewas of Rama First Nation,2020,CTAS 5,25,0.75,98.00%
+Cochrane,2020,SCA,6,0.5,52.44%
+Cochrane,2020,CTAS 1,8,0.6,71.88%
+Cochrane,2020,CTAS 2,10,0.75,81.23%
+Cochrane,2020,CTAS 3,15,0.75,88.46%
+Cochrane,2020,CTAS 4,20,0.75,92.81%
+Cochrane,2020,CTAS 5,30,0.75,95.05%
+Cornwall,2020,SCA,6,0.3,43.00%
+Cornwall,2020,CTAS 1,8,0.5,54.00%
+Cornwall,2020,CTAS 2,10,0.6,64.00%
+Cornwall,2020,CTAS 3,15,0.75,80.00%
+Cornwall,2020,CTAS 4,30,0.9,95.00%
+Cornwall,2020,CTAS 5,30,0.9,92.00%
+Dufferin,2020,SCA,6,0.25,50.00%
+Dufferin,2020,CTAS 1,8,0.6,64.79%
+Dufferin,2020,CTAS 2,15,0.8,90.35%
+Dufferin,2020,CTAS 3,30,0.9,99.15%
+Dufferin,2020,CTAS 4,30,0.9,99.08%
+Dufferin,2020,CTAS 5,30,0.9,99.47%
+Durham,2020,SCA,6,0.6,62.97%
+Durham,2020,CTAS 1,8,0.75,79.07%
+Durham,2020,CTAS 2,10,0.75,87.90%
+Durham,2020,CTAS 3,15,0.75,95.10%
+Durham,2020,CTAS 4,20,0.75,98.34%
+Durham,2020,CTAS 5,25,0.75,99.18%
+Elgin,2020,SCA,6,0.45,62.90%
+Elgin,2020,CTAS 1,8,0.6,71.26%
+Elgin,2020,CTAS 2,10,0.75,78.95%
+Elgin,2020,CTAS 3,14,0.95,89.78%
+Elgin,2020,CTAS 4,20,0.9,96.23%
+Elgin,2020,CTAS 5,20,0.9,96.50%
+Essex,2020,SCA,6,0.55,53.19%
+Essex,2020,CTAS 1,8,0.75,74.89%
+Essex,2020,CTAS 2,10,0.9,82.58%
+Essex,2020,CTAS 3,12,0.9,84.99%
+Essex,2020,CTAS 4,14,0.9,89.61%
+Essex,2020,CTAS 5,14,0.9,88.22%
+Frontenac,2020,SCA,6,0.48,58.68%
+Frontenac,2020,CTAS 1,8,0.7,69.10%
+Frontenac,2020,CTAS 2,10,0.75,78.97%
+Frontenac,2020,CTAS 3,10,0.75,77.02%
+Frontenac,2020,CTAS 4,10,0.75,75.37%
+Frontenac,2020,CTAS 5,10,0.75,71.86%
+Grey,2020,SCA,6,0.4,43.59%
+Grey,2020,CTAS 1,8,0.6,61.49%
+Grey,2020,CTAS 2,15,0.9,90.34%
+Grey,2020,CTAS 3,20,0.9,97.01%
+Grey,2020,CTAS 4,20,0.9,97.62%
+Grey,2020,CTAS 5,20,0.9,95.65%
+Guelph,2020,SCA,6,0.65,52.00%
+Guelph,2020,CTAS 1,8,0.65,68.00%
+Guelph,2020,CTAS 2,10,0.75,73.00%
+Guelph,2020,CTAS 3,15,0.9,90.00%
+Guelph,2020,CTAS 4,15,0.9,88.00%
+Guelph,2020,CTAS 5,20,0.9,93.00%
+Haldimand,2020,SCA,6,0.4,35.29%
+Haldimand,2020,CTAS 1,8,0.5,54.41%
+Haldimand,2020,CTAS 2,17,0.9,88.88%
+Haldimand,2020,CTAS 3,17,0.9,86.10%
+Haldimand,2020,CTAS 4,20,0.9,91.83%
+Haldimand,2020,CTAS 5,20,0.9,92.98%
+Haliburton,2020,SCA,6,0.2,23.00%
+Haliburton,2020,CTAS 1,8,0.3,21.00%
+Haliburton,2020,CTAS 2,15,0.65,64.00%
+Haliburton,2020,CTAS 3,20,0.65,80.00%
+Haliburton,2020,CTAS 4,25,0.65,88.00%
+Haliburton,2020,CTAS 5,30,0.65,96.00%
+Halton,2020,SCA,6,0.55,52.00%
+Halton,2020,CTAS 1,8,0.75,72.00%
+Halton,2020,CTAS 2,10,0.75,84.00%
+Halton,2020,CTAS 3,15,0.75,91.00%
+Halton,2020,CTAS 4,20,0.75,94.00%
+Halton,2020,CTAS 5,25,0.75,97.00%
+Hamilton,2020,SCA,6,0.75,88.00%
+Hamilton,2020,CTAS 1,8,0.75,81.00%
+Hamilton,2020,CTAS 2,10,0.75,86.00%
+Hamilton,2020,CTAS 3,15,0.75,92.00%
+Hamilton,2020,CTAS 4,20,0.75,98.00%
+Hamilton,2020,CTAS 5,25,0.75,99.00%
+Hastings,2020,SCA,6,0.35,39.00%
+Hastings,2020,CTAS 1,8,0.5,58.00%
+Hastings,2020,CTAS 2,10,0.65,69.00%
+Hastings,2020,CTAS 3,15,0.65,84.00%
+Hastings,2020,CTAS 4,20,0.65,93.00%
+Hastings,2020,CTAS 5,25,0.65,97.00%
+Huron,2020,SCA,6,0.4,36.36%
+Huron,2020,CTAS 1,8,0.4,50.72%
+Huron,2020,CTAS 2,17,0.65,90.37%
+Huron,2020,CTAS 3,17,0.5,87.76%
+Huron,2020,CTAS 4,30,0.65,98.82%
+Huron,2020,CTAS 5,30,0.5,100.00%
+Kawartha Lakes,2020,SCA,6,0.25,44.64%
+Kawartha Lakes,2020,CTAS 1,8,0.5,55.66%
+Kawartha Lakes,2020,CTAS 2,10,0.6,67.17%
+Kawartha Lakes,2020,CTAS 3,20,0.75,91.46%
+Kawartha Lakes,2020,CTAS 4,25,0.75,95.20%
+Kawartha Lakes,2020,CTAS 5,30,0.75,98.22%
+Kenora,2020,SCA,6,0.3,31.11%
+Kenora,2020,CTAS 1,8,0.4,46.75%
+Kenora,2020,CTAS 2,10,0.65,61.08%
+Kenora,2020,CTAS 3,15,0.75,73.82%
+Kenora,2020,CTAS 4,20,0.8,81.79%
+Kenora,2020,CTAS 5,25,0.85,82.83%
+Lambton (Urban),2020,SCA,6,0.45,58.89%
+Lambton (Urban),2020,CTAS 1,8,0.6,77.69%
+Lambton (Urban),2020,CTAS 2,10,0.7,82.63%
+Lambton (Urban),2020,CTAS 3,10,0.65,76.68%
+Lambton (Urban),2020,CTAS 4,12,0.7,85.95%
+Lambton (Urban),2020,CTAS 5,15,0.8,93.65%
+Lanark,2020,SCA,6,0.5,34.80%
+Lanark,2020,CTAS 1,8,0.55,62.30%
+Lanark,2020,CTAS 2,10,0.55,70.90%
+Lanark,2020,CTAS 3,10,0.55,71.20%
+Lanark,2020,CTAS 4,10,0.55,69.00%
+Lanark,2020,CTAS 5,10,0.55,68.10%
+Leeds and Grenville,2020,SCA,6,0.3,35.40%
+Leeds and Grenville,2020,CTAS 1,8,0.45,52.40%
+Leeds and Grenville,2020,CTAS 2,10,0.6,63.90%
+Leeds and Grenville,2020,CTAS 3,15,0.75,84.70%
+Leeds and Grenville,2020,CTAS 4,20,0.9,94.10%
+Leeds and Grenville,2020,CTAS 5,30,0.9,99.80%
+Lennox and Addington,2020,SCA,6,0,25.00%
+Lennox and Addington,2020,CTAS 1,8,0.5,45.07%
+Lennox and Addington,2020,CTAS 2,10,0.6,57.41%
+Lennox and Addington,2020,CTAS 3,15,0.6,78.86%
+Lennox and Addington,2020,CTAS 4,20,0.6,87.09%
+Lennox and Addington,2020,CTAS 5,25,0.6,90.93%
+Manitoulin-Sudbury,2020,SCA,6,0.3,38.54%
+Manitoulin-Sudbury,2020,CTAS 1,8,0.3,34.60%
+Manitoulin-Sudbury,2020,CTAS 2,15,0.65,68.27%
+Manitoulin-Sudbury,2020,CTAS 3,20,0.75,82.85%
+Manitoulin-Sudbury,2020,CTAS 4,25,0.85,90.01%
+Manitoulin-Sudbury,2020,CTAS 5,25,0.85,90.77%
+Middlesex,2020,SCA,6,0.75,66.30%
+Middlesex,2020,CTAS 1,8,0.75,77.61%
+Middlesex,2020,CTAS 2,8,0.75,69.18%
+Middlesex,2020,CTAS 3,10,0.75,77.19%
+Middlesex,2020,CTAS 4,12,0.75,83.02%
+Middlesex,2020,CTAS 5,12,0.75,83.91%
+Muskoka,2020,SCA,6,0.25,37.50%
+Muskoka,2020,CTAS 1,8,0.45,57.89%
+Muskoka,2020,CTAS 2,14,0.75,74.83%
+Muskoka,2020,CTAS 3,14,0.75,80.01%
+Muskoka,2020,CTAS 4,16,0.75,83.83%
+Muskoka,2020,CTAS 5,16,0.75,84.96%
+Naotkamegwanning First Nations (Whitefish Bay),2020,SCA,6,0.45,50.00%
+Naotkamegwanning First Nations (Whitefish Bay),2020,CTAS 1,8,0.45,33.33%
+Naotkamegwanning First Nations (Whitefish Bay),2020,CTAS 2,12,0.7,75.76%
+Naotkamegwanning First Nations (Whitefish Bay),2020,CTAS 3,12,0.7,79.38%
+Naotkamegwanning First Nations (Whitefish Bay),2020,CTAS 4,12,0.7,83.88%
+Naotkamegwanning First Nations (Whitefish Bay),2020,CTAS 5,12,0.7,83.59%
+Niagara,2020,SCA,6,0.55,55.10%
+Niagara,2020,CTAS 1,8,0.8,71.01%
+Niagara,2020,CTAS 2,15,0.9,90.25%
+Niagara,2020,CTAS 3,30,0.9,88.97%
+Niagara,2020,CTAS 4,60,0.9,96.11%
+Niagara,2020,CTAS 5,0,0.9,99.75%
+Nipissing,2020,SCA,6,0.4,53.30%
+Nipissing,2020,CTAS 1,8,0.7,70.87%
+Nipissing,2020,CTAS 2,16,0.9,90.54%
+Nipissing,2020,CTAS 3,16,0.9,90.32%
+Nipissing,2020,CTAS 4,16,0.9,92.55%
+Nipissing,2020,CTAS 5,16,0.9,93.13%
+Norfolk,2020,SCA,6,0.5,40.48%
+Norfolk,2020,CTAS 1,8,0.5,57.41%
+Norfolk,2020,CTAS 2,13,0.85,84.20%
+Norfolk,2020,CTAS 3,13,0.85,82.70%
+Norfolk,2020,CTAS 4,20,0.9,95.97%
+Norfolk,2020,CTAS 5,20,0.9,94.27%
+Northumberland,2020,SCA,6,0.45,43.61%
+Northumberland,2020,CTAS 1,8,0.55,60.87%
+Northumberland,2020,CTAS 2,10,0.65,66.68%
+Northumberland,2020,CTAS 3,10,0.65,65.58%
+Northumberland,2020,CTAS 4,10,0.65,70.58%
+Northumberland,2020,CTAS 5,10,0.65,68.97%
+Oneida Nation of the Thames,2020,SCA,6,0.5,100.00%
+Oneida Nation of the Thames,2020,CTAS 1,8,0.5,100.00%
+Oneida Nation of the Thames,2020,CTAS 2,14,0.75,98.40%
+Oneida Nation of the Thames,2020,CTAS 3,18,0.75,95.07%
+Oneida Nation of the Thames,2020,CTAS 4,18,0.75,91.51%
+Oneida Nation of the Thames,2020,CTAS 5,18,0.75,100.00%
+Ottawa,2020,SCA,6,0,77.30%
+Ottawa,2020,CTAS 1,8,0.7,75.70%
+Ottawa,2020,CTAS 2,10,0.8,76.60%
+Ottawa,2020,CTAS 3,15,0.9,89.10%
+Ottawa,2020,CTAS 4,15,0.8,94.40%
+Ottawa,2020,CTAS 5,15,0.8,96.60%
+Oxford,2020,SCA,6,0.65,52.38%
+Oxford,2020,CTAS 1,8,0.75,76.61%
+Oxford,2020,CTAS 2,10,0.75,84.26%
+Oxford,2020,CTAS 3,15,0.75,94.97%
+Oxford,2020,CTAS 4,20,0.75,94.15%
+Oxford,2020,CTAS 5,25,0.75,95.52%
+Parry Sound,2020,SCA,6,0.3,26.00%
+Parry Sound,2020,CTAS 1,8,0.35,38.00%
+Parry Sound,2020,CTAS 2,11,0.5,52.00%
+Parry Sound,2020,CTAS 3,12,0.55,54.00%
+Parry Sound,2020,CTAS 4,13,0.6,66.00%
+Parry Sound,2020,CTAS 5,15,0.75,73.00%
+Peel,2020,SCA,6,0.7,70.00%
+Peel,2020,CTAS 1,8,0.75,69.20%
+Peel,2020,CTAS 2,10,0.8,87.00%
+Peel,2020,CTAS 3,13,0.9,95.10%
+Peel,2020,CTAS 4,14,0.9,95.70%
+Peel,2020,CTAS 5,14,0.9,95.80%
+Perth,2020,SCA,6,0.51,56.60%
+Perth,2020,CTAS 1,8,0.7,71.93%
+Perth,2020,CTAS 2,16,0.75,94.67%
+Perth,2020,CTAS 3,16,0.75,95.91%
+Perth,2020,CTAS 4,16,0.75,93.93%
+Perth,2020,CTAS 5,30,0.75,100.00%
+Peterborough,2020,SCA,6,0.5,60.00%
+Peterborough,2020,CTAS 1,8,0.66,73.67%
+Peterborough,2020,CTAS 2,10,0.65,75.82%
+Peterborough,2020,CTAS 3,10,0.65,74.51%
+Peterborough,2020,CTAS 4,10,0.65,77.26%
+Peterborough,2020,CTAS 5,10,0.65,77.96%
+Prescott and Russell,2020,SCA,6,0.4,42.00%
+Prescott and Russell,2020,CTAS 1,8,0.48,55.00%
+Prescott and Russell,2020,CTAS 2,16,0.9,87.00%
+Prescott and Russell,2020,CTAS 3,16,0.9,85.00%
+Prescott and Russell,2020,CTAS 4,16,0.9,85.00%
+Prescott and Russell,2020,CTAS 5,16,0.9,82.00%
+Prince Edward,2020,SCA,6,0.35,33.00%
+Prince Edward,2020,CTAS 1,8,0.5,35.00%
+Prince Edward,2020,CTAS 2,10,0.65,52.00%
+Prince Edward,2020,CTAS 3,15,0.65,72.00%
+Prince Edward,2020,CTAS 4,20,0.65,88.00%
+Prince Edward,2020,CTAS 5,25,0.65,89.00%
+Rainy River ,2020,SCA,6,0.45,37.50%
+Rainy River ,2020,CTAS 1,8,0.6,70.00%
+Rainy River ,2020,CTAS 2,10,0.65,61.94%
+Rainy River ,2020,CTAS 3,15,0.65,71.46%
+Rainy River ,2020,CTAS 4,30,0.65,83.78%
+Rainy River ,2020,CTAS 5,30,0.75,83.90%
+Renfrew,2020,SCA,6,0.35,38.80%
+Renfrew,2020,CTAS 1,8,0.55,56.17%
+Renfrew,2020,CTAS 2,10,0.65,62.07%
+Renfrew,2020,CTAS 3,10,0.65,61.24%
+Renfrew,2020,CTAS 4,10,0.65,61.01%
+Renfrew,2020,CTAS 5,20,0.65,85.34%
+Sault Ste. Marie,2020,SCA,6,0.6,50.02%
+Sault Ste. Marie,2020,CTAS 1,8,0.75,75.87%
+Sault Ste. Marie,2020,CTAS 2,10,0.8,85.22%
+Sault Ste. Marie,2020,CTAS 3,15,0.8,95.23%
+Sault Ste. Marie,2020,CTAS 4,20,0.8,97.48%
+Sault Ste. Marie,2020,CTAS 5,30,0.8,99.74%
+Simcoe,2020,SCA,6,0.55,61.00%
+Simcoe,2020,CTAS 1,8,0.6,65.00%
+Simcoe,2020,CTAS 2,10,0.7,74.00%
+Simcoe,2020,CTAS 3,15,0.85,87.00%
+Simcoe,2020,CTAS 4,20,0.9,93.00%
+Simcoe,2020,CTAS 5,25,0.9,97.00%
+Six Nations of the Grand River,2020,SCA,6,0.25,0.00%
+Six Nations of the Grand River,2020,CTAS 1,8,0.3,41.94%
+Six Nations of the Grand River,2020,CTAS 2,13,0.8,77.95%
+Six Nations of the Grand River,2020,CTAS 3,15,0.8,86.61%
+Six Nations of the Grand River,2020,CTAS 4,15,0.8,91.54%
+Six Nations of the Grand River,2020,CTAS 5,15,0.8,92.31%
+Sudbury,2020,SCA,6,0.7,60.00%
+Sudbury,2020,CTAS 1,8,0.8,80.00%
+Sudbury,2020,CTAS 2,10,0.85,86.00%
+Sudbury,2020,CTAS 3,15,0.85,96.00%
+Sudbury,2020,CTAS 4,15,0.85,97.00%
+Sudbury,2020,CTAS 5,15,0.85,97.00%
+Thunder Bay (District),2020,SCA,6,0.6,61.50%
+Thunder Bay (District),2020,CTAS 1,8,0.7,70.80%
+Thunder Bay (District),2020,CTAS 2,17,0.9,90.35%
+Thunder Bay (District),2020,CTAS 3,18,0.9,91.30%
+Thunder Bay (District),2020,CTAS 4,18,0.9,92.75%
+Thunder Bay (District),2020,CTAS 5,21,0.9,95.70%
+Timiskaming (Urban),2020,SCA,6,0.35,52.00%
+Timiskaming (Urban),2020,CTAS 1,8,0.5,52.00%
+Timiskaming (Urban),2020,CTAS 2,10,0.65,71.00%
+Timiskaming (Urban),2020,CTAS 3,12,0.75,78.00%
+Timiskaming (Urban),2020,CTAS 4,15,0.8,86.00%
+Timiskaming (Urban),2020,CTAS 5,20,0.9,93.00%
+Toronto,2020,SCA,6,0.75,83.50%
+Toronto,2020,CTAS 1,8,0.75,88.30%
+Toronto,2020,CTAS 2,10,0.75,85.80%
+Toronto,2020,CTAS 3,15,0.75,87.70%
+Toronto,2020,CTAS 4,20,0.75,95.40%
+Toronto,2020,CTAS 5,25,0.75,98.50%
+Waterloo,2020,SCA,6,0.5,68.80%
+Waterloo,2020,CTAS 1,8,0.7,75.00%
+Waterloo,2020,CTAS 2,10,0.8,83.20%
+Waterloo,2020,CTAS 3,11,0.8,82.90%
+Waterloo,2020,CTAS 4,12,0.8,85.00%
+Waterloo,2020,CTAS 5,12,0.8,81.70%
+Weeneebayko Area Health Authority,2020,SCA,6,0.95,25.00%
+Weeneebayko Area Health Authority,2020,CTAS 1,8,0.95,81.82%
+Weeneebayko Area Health Authority,2020,CTAS 2,10,0.95,91.40%
+Weeneebayko Area Health Authority,2020,CTAS 3,10,0.95,88.13%
+Weeneebayko Area Health Authority,2020,CTAS 4,10,0.95,91.94%
+Weeneebayko Area Health Authority,2020,CTAS 5,10,0.95,88.89%
+York Region,2020,SCA,6,0.6,66.00%
+York Region,2020,CTAS 1,8,0.75,76.00%
+York Region,2020,CTAS 2,10,0.8,82.00%
+York Region,2020,CTAS 3,15,0.9,90.00%
+York Region,2020,CTAS 4,20,0.9,94.00%
+York Region,2020,CTAS 5,25,0.9,96.00%
+Algoma,2019,SCA,6,0.35,55.00%
+Algoma,2019,CTAS 1,8,0.5,68.89%
+Algoma,2019,CTAS 2,15,0.7,79.55%
+Algoma,2019,CTAS 3,17,0.75,81.23%
+Algoma,2019,CTAS 4,20,0.8,90.27%
+Algoma,2019,CTAS 5,25,0.85,92.13%
+Beausoleil First Nation,2019,SCA,6,0.9,95.00%
+Beausoleil First Nation,2019,CTAS 1,8,0.9,93.00%
+Beausoleil First Nation,2019,CTAS 2,8,0.7,77.00%
+Beausoleil First Nation,2019,CTAS 3,15,0.75,78.00%
+Beausoleil First Nation,2019,CTAS 4,30,0.85,91.00%
+Beausoleil First Nation,2019,CTAS 5,30,0.9,95.00%
+Brant,2019,SCA,6,0.35,50.00%
+Brant,2019,CTAS 1,8,0.65,78.00%
+Brant,2019,CTAS 2,15,0.9,96.00%
+Brant,2019,CTAS 3,15,0.9,94.00%
+Brant,2019,CTAS 4,15,0.9,93.00%
+Brant,2019,CTAS 5,15,0.9,93.00%
+Bruce,2019,SCA,6,0.3,32.00%
+Bruce,2019,CTAS 1,8,0.45,43.00%
+Bruce,2019,CTAS 2,10,0.5,55.00%
+Bruce,2019,CTAS 3,15,0.7,71.00%
+Bruce,2019,CTAS 4,20,0.85,87.00%
+Bruce,2019,CTAS 5,25,0.9,93.00%
+Chatham-Kent,2019,SCA,6,0.55,65.52%
+Chatham-Kent,2019,CTAS 1,8,0.6,76.98%
+Chatham-Kent,2019,CTAS 2,12,0.8,86.12%
+Chatham-Kent,2019,CTAS 3,30,0.8,99.81%
+Chatham-Kent,2019,CTAS 4,30,0.8,100.00%
+Chatham-Kent,2019,CTAS 5,60,0.9,100.00%
+Chippewas of Rama First Nation,2019,SCA,6,0.5,100.00%
+Chippewas of Rama First Nation,2019,CTAS 1,8,0.5,100.00%
+Chippewas of Rama First Nation,2019,CTAS 2,10,0.75,83.00%
+Chippewas of Rama First Nation,2019,CTAS 3,15,0.75,89.00%
+Chippewas of Rama First Nation,2019,CTAS 4,20,0.75,93.00%
+Chippewas of Rama First Nation,2019,CTAS 5,25,0.75,100.00%
+Cochrane,2019,SCA,6,0.5,55.29%
+Cochrane,2019,CTAS 1,8,0.6,74.55%
+Cochrane,2019,CTAS 2,10,0.75,82.61%
+Cochrane,2019,CTAS 3,15,0.75,88.98%
+Cochrane,2019,CTAS 4,20,0.75,92.92%
+Cochrane,2019,CTAS 5,30,0.75,98.31%
+Cornwall,2019,SCA,6,0.55,45.00%
+Cornwall,2019,CTAS 1,8,0.68,55.00%
+Cornwall,2019,CTAS 2,10,0.65,63.00%
+Cornwall,2019,CTAS 3,10,0.65,59.00%
+Cornwall,2019,CTAS 4,10,0.65,56.00%
+Cornwall,2019,CTAS 5,10,0.65,53.00%
+Dufferin,2019,SCA,6,0.25,57.14%
+Dufferin,2019,CTAS 1,8,0.6,79.27%
+Dufferin,2019,CTAS 2,15,0.9,92.90%
+Dufferin,2019,CTAS 3,30,0.9,99.53%
+Dufferin,2019,CTAS 4,30,0.9,100.00%
+Dufferin,2019,CTAS 5,30,0.9,98.48%
+Durham,2019,SCA,6,0.6,57.73%
+Durham,2019,CTAS 1,8,0.75,81.48%
+Durham,2019,CTAS 2,10,0.75,85.60%
+Durham,2019,CTAS 3,15,0.75,94.33%
+Durham,2019,CTAS 4,20,0.75,97.47%
+Durham,2019,CTAS 5,25,0.75,98.84%
+Elgin,2019,SCA,6,0.45,65.40%
+Elgin,2019,CTAS 1,8,0.6,68.85%
+Elgin,2019,CTAS 2,10,0.75,80.40%
+Elgin,2019,CTAS 3,14,0.85,90.39%
+Elgin,2019,CTAS 4,20,0.9,96.88%
+Elgin,2019,CTAS 5,20,0.9,97.77%
+Essex,2019,SCA,6,0.55,59.81%
+Essex,2019,CTAS 1,8,0.75,76.81%
+Essex,2019,CTAS 2,10,0.9,85.12%
+Essex,2019,CTAS 3,12,0.9,86.33%
+Essex,2019,CTAS 4,14,0.9,90.63%
+Essex,2019,CTAS 5,14,0.9,89.13%
+Frontenac,2019,SCA,6,0.48,53.10%
+Frontenac,2019,CTAS 1,8,0.7,73.40%
+Frontenac,2019,CTAS 2,10,0.75,81.36%
+Frontenac,2019,CTAS 3,10,0.75,78.46%
+Frontenac,2019,CTAS 4,10,0.75,76.95%
+Frontenac,2019,CTAS 5,10,0.75,75.34%
+Grey,2019,SCA,6,0.4,57.81%
+Grey,2019,CTAS 1,8,0.6,72.60%
+Grey,2019,CTAS 2,15,0.9,88.71%
+Grey,2019,CTAS 3,20,0.9,97.16%
+Grey,2019,CTAS 4,20,0.9,97.30%
+Grey,2019,CTAS 5,20,0.9,96.34%
+Guelph,2019,SCA,6,0.65,51.00%
+Guelph,2019,CTAS 1,8,0.65,68.00%
+Guelph,2019,CTAS 2,10,0.75,76.00%
+Guelph,2019,CTAS 3,15,0.9,89.00%
+Guelph,2019,CTAS 4,15,0.9,87.00%
+Guelph,2019,CTAS 5,20,0.9,92.00%
+Haldimand,2019,SCA,6,0.4,64.52%
+Haldimand,2019,CTAS 1,8,0.5,69.35%
+Haldimand,2019,CTAS 2,17,0.9,91.41%
+Haldimand,2019,CTAS 3,17,0.9,89.87%
+Haldimand,2019,CTAS 4,20,0.9,94.26%
+Haldimand,2019,CTAS 5,20,0.9,94.83%
+Haliburton,2019,SCA,6,0.2,26.00%
+Haliburton,2019,CTAS 1,8,0.3,32.00%
+Haliburton,2019,CTAS 2,15,0.65,71.00%
+Haliburton,2019,CTAS 3,20,0.65,81.00%
+Haliburton,2019,CTAS 4,25,0.65,93.00%
+Haliburton,2019,CTAS 5,30,0.65,97.00%
+Halton,2019,SCA,6,0.55,67.00%
+Halton,2019,CTAS 1,8,0.75,76.00%
+Halton,2019,CTAS 2,10,0.75,84.00%
+Halton,2019,CTAS 3,15,0.75,90.00%
+Halton,2019,CTAS 4,20,0.75,94.00%
+Halton,2019,CTAS 5,25,0.75,97.00%
+Hamilton,2019,SCA,6,0.75,86.00%
+Hamilton,2019,CTAS 1,8,0.75,83.00%
+Hamilton,2019,CTAS 2,10,0.75,86.00%
+Hamilton,2019,CTAS 3,15,0.75,91.00%
+Hamilton,2019,CTAS 4,20,0.75,96.00%
+Hamilton,2019,CTAS 5,25,0.75,97.00%
+Hastings,2019,SCA,6,0.35,39.00%
+Hastings,2019,CTAS 1,8,0.5,60.00%
+Hastings,2019,CTAS 2,10,0.65,68.00%
+Hastings,2019,CTAS 3,15,0.65,84.00%
+Hastings,2019,CTAS 4,20,0.65,92.00%
+Hastings,2019,CTAS 5,25,0.65,96.00%
+Huron,2019,SCA,6,0.4,29.41%
+Huron,2019,CTAS 1,8,0.4,46.00%
+Huron,2019,CTAS 2,17,0.65,88.34%
+Huron,2019,CTAS 3,17,0.5,89.38%
+Huron,2019,CTAS 4,30,0.65,99.26%
+Huron,2019,CTAS 5,30,0.5,100.00%
+Kawartha Lakes,2019,SCA,6,0.25,41.82%
+Kawartha Lakes,2019,CTAS 1,8,0.5,54.78%
+Kawartha Lakes,2019,CTAS 2,10,0.6,70.67%
+Kawartha Lakes,2019,CTAS 3,20,0.75,92.36%
+Kawartha Lakes,2019,CTAS 4,25,0.75,96.47%
+Kawartha Lakes,2019,CTAS 5,30,0.75,98.11%
+Kenora,2019,SCA,6,0.3,20.70%
+Kenora,2019,CTAS 1,8,0.4,49.40%
+Kenora,2019,CTAS 2,10,0.65,66.80%
+Kenora,2019,CTAS 3,15,0.75,77.60%
+Kenora,2019,CTAS 4,20,0.8,85.70%
+Kenora,2019,CTAS 5,25,0.85,86.30%
+Lambton (Urban),2019,SCA,6,0.45,60.50%
+Lambton (Urban),2019,CTAS 1,8,0.6,76.80%
+Lambton (Urban),2019,CTAS 2,10,0.7,84.30%
+Lambton (Urban),2019,CTAS 3,10,0.65,80.20%
+Lambton (Urban),2019,CTAS 4,12,0.7,87.50%
+Lambton (Urban),2019,CTAS 5,15,0.8,93.10%
+Lanark,2019,SCA,6,0.5,46.43%
+Lanark,2019,CTAS 1,8,0.55,60.00%
+Lanark,2019,CTAS 2,10,0.55,67.72%
+Lanark,2019,CTAS 3,10,0.55,70.53%
+Lanark,2019,CTAS 4,10,0.55,74.29%
+Lanark,2019,CTAS 5,10,0.55,70.18%
+Leeds and Grenville,2019,SCA,6,0.3,33.30%
+Leeds and Grenville,2019,CTAS 1,8,0.45,48.70%
+Leeds and Grenville,2019,CTAS 2,10,0.6,62.90%
+Leeds and Grenville,2019,CTAS 3,15,0.65,82.30%
+Leeds and Grenville,2019,CTAS 4,20,0.65,93.40%
+Leeds and Grenville,2019,CTAS 5,30,0.65,98.30%
+Lennox and Addington,2019,SCA,6,,22.58%
+Lennox and Addington,2019,CTAS 1,8,0.5,46.58%
+Lennox and Addington,2019,CTAS 2,10,0.6,55.79%
+Lennox and Addington,2019,CTAS 3,15,0.6,77.25%
+Lennox and Addington,2019,CTAS 4,20,0.6,88.49%
+Lennox and Addington,2019,CTAS 5,25,0.6,91.71%
+Manitoulin-Sudbury,2019,SCA,6,0.3,38.50%
+Manitoulin-Sudbury,2019,CTAS 1,8,0.3,30.50%
+Manitoulin-Sudbury,2019,CTAS 2,15,0.65,72.70%
+Manitoulin-Sudbury,2019,CTAS 3,20,0.8,78.00%
+Manitoulin-Sudbury,2019,CTAS 4,25,0.85,85.60%
+Manitoulin-Sudbury,2019,CTAS 5,25,0.85,86.30%
+Middlesex,2019,SCA,6,0.75,75.31%
+Middlesex,2019,CTAS 1,8,0.75,80.22%
+Middlesex,2019,CTAS 2,8,0.75,69.86%
+Middlesex,2019,CTAS 3,10,0.75,76.90%
+Middlesex,2019,CTAS 4,12,0.75,82.31%
+Middlesex,2019,CTAS 5,12,0.75,81.46%
+Muskoka,2019,SCA,6,0.25,42.20%
+Muskoka,2019,CTAS 1,8,0.45,60.25%
+Muskoka,2019,CTAS 2,14,0.75,75.02%
+Muskoka,2019,CTAS 3,14,0.75,79.19%
+Muskoka,2019,CTAS 4,16,0.75,84.92%
+Muskoka,2019,CTAS 5,16,0.75,83.68%
+Naotkamegwanning First Nations (Whitefish Bay),2019,SCA,6,0.45,
+Naotkamegwanning First Nations (Whitefish Bay),2019,CTAS 1,8,0.45,100.00%
+Naotkamegwanning First Nations (Whitefish Bay),2019,CTAS 2,12,0.6,74.42%
+Naotkamegwanning First Nations (Whitefish Bay),2019,CTAS 3,12,0.6,79.56%
+Naotkamegwanning First Nations (Whitefish Bay),2019,CTAS 4,12,0.6,86.15%
+Naotkamegwanning First Nations (Whitefish Bay),2019,CTAS 5,12,0.6,86.30%
+Niagara,2019,SCA,6,0.55,58.74%
+Niagara,2019,CTAS 1,8,0.8,72.59%
+Niagara,2019,CTAS 2,11,0.9,91.22%
+Niagara,2019,CTAS 3,15,0.9,92.41%
+Niagara,2019,CTAS 4,20,0.9,97.78%
+Niagara,2019,CTAS 5,30,0.9,99.68%
+Nipissing,2019,SCA,6,0.3,39.13%
+Nipissing,2019,CTAS 1,8,0.3,69.19%
+Nipissing,2019,CTAS 2,16,0.8,88.62%
+Nipissing,2019,CTAS 3,16,0.8,88.27%
+Nipissing,2019,CTAS 4,16,0.8,89.51%
+Nipissing,2019,CTAS 5,16,0.8,90.98%
+Norfolk,2019,SCA,6,0.5,33.33%
+Norfolk,2019,CTAS 1,8,0.5,64.49%
+Norfolk,2019,CTAS 2,13,0.85,85.86%
+Norfolk,2019,CTAS 3,13,0.85,84.91%
+Norfolk,2019,CTAS 4,20,0.9,96.78%
+Norfolk,2019,CTAS 5,20,0.9,97.65%
+Northumberland,2019,SCA,6,0.45,47.83%
+Northumberland,2019,CTAS 1,8,0.55,60.34%
+Northumberland,2019,CTAS 2,10,0.65,67.41%
+Northumberland,2019,CTAS 3,10,0.65,66.11%
+Northumberland,2019,CTAS 4,10,0.65,69.03%
+Northumberland,2019,CTAS 5,10,0.65,66.81%
+Oneida Nation of the Thames,2019,SCA,6,0.5,70.00%
+Oneida Nation of the Thames,2019,CTAS 1,8,0.5,65.00%
+Oneida Nation of the Thames,2019,CTAS 2,14,0.75,80.00%
+Oneida Nation of the Thames,2019,CTAS 3,18,0.75,85.00%
+Oneida Nation of the Thames,2019,CTAS 4,18,0.75,95.00%
+Oneida Nation of the Thames,2019,CTAS 5,18,0.75,95.00%
+Ottawa,2019,SCA,6,0.65,76.10%
+Ottawa,2019,CTAS 1,8,0.75,75.10%
+Ottawa,2019,CTAS 2,10,0.75,77.20%
+Ottawa,2019,CTAS 3,15,0.75,88.90%
+Ottawa,2019,CTAS 4,20,0.75,93.50%
+Ottawa,2019,CTAS 5,25,0.75,96.50%
+Oxford,2019,SCA,6,,53.33%
+Oxford,2019,CTAS 1,8,0.7,81.05%
+Oxford,2019,CTAS 2,10,0.8,83.54%
+Oxford,2019,CTAS 3,15,0.9,93.72%
+Oxford,2019,CTAS 4,15,0.8,93.10%
+Oxford,2019,CTAS 5,15,0.8,94.59%
+Parry Sound,2019,SCA,6,0.3,28.00%
+Parry Sound,2019,CTAS 1,8,0.35,30.00%
+Parry Sound,2019,CTAS 2,11,0.5,51.00%
+Parry Sound,2019,CTAS 3,12,0.55,57.00%
+Parry Sound,2019,CTAS 4,13,0.6,62.00%
+Parry Sound,2019,CTAS 5,15,0.75,74.00%
+Peel,2019,SCA,6,0.7,72.00%
+Peel,2019,CTAS 1,8,0.75,76.80%
+Peel,2019,CTAS 2,10,0.9,86.60%
+Peel,2019,CTAS 3,13,0.9,94.60%
+Peel,2019,CTAS 4,14,0.9,95.30%
+Peel,2019,CTAS 5,14,0.9,93.90%
+Perth,2019,SCA,6,0.51,38.89%
+Perth,2019,CTAS 1,8,0.7,73.68%
+Perth,2019,CTAS 2,16,0.75,94.56%
+Perth,2019,CTAS 3,16,0.75,93.28%
+Perth,2019,CTAS 4,16,0.75,93.44%
+Perth,2019,CTAS 5,30,0.75,99.71%
+Peterborough,2019,SCA,6,0.5,59.10%
+Peterborough,2019,CTAS 1,8,0.66,69.80%
+Peterborough,2019,CTAS 2,10,0.65,74.50%
+Peterborough,2019,CTAS 3,10,0.65,73.10%
+Peterborough,2019,CTAS 4,10,0.65,75.30%
+Peterborough,2019,CTAS 5,10,0.65,74.90%
+Prescott and Russell,2019,SCA,6,0.4,42.00%
+Prescott and Russell,2019,CTAS 1,8,0.48,42.00%
+Prescott and Russell,2019,CTAS 2,16,0.9,86.00%
+Prescott and Russell,2019,CTAS 3,16,0.9,86.00%
+Prescott and Russell,2019,CTAS 4,16,0.9,84.00%
+Prescott and Russell,2019,CTAS 5,16,0.9,84.00%
+Prince Edward,2019,SCA,6,0.35,44.00%
+Prince Edward,2019,CTAS 1,8,0.5,34.00%
+Prince Edward,2019,CTAS 2,10,0.65,46.00%
+Prince Edward,2019,CTAS 3,15,0.65,66.00%
+Prince Edward,2019,CTAS 4,20,0.65,85.00%
+Prince Edward,2019,CTAS 5,25,0.65,92.00%
+Rainy River ,2019,SCA,6,0.45,57.69%
+Rainy River ,2019,CTAS 1,8,0.6,69.44%
+Rainy River ,2019,CTAS 2,10,0.65,69.49%
+Rainy River ,2019,CTAS 3,15,0.65,76.17%
+Rainy River ,2019,CTAS 4,30,0.65,88.21%
+Rainy River ,2019,CTAS 5,30,0.75,85.71%
+Renfrew,2019,SCA,6,0.35,36.99%
+Renfrew,2019,CTAS 1,8,0.55,59.33%
+Renfrew,2019,CTAS 2,10,0.65,62.70%
+Renfrew,2019,CTAS 3,10,0.65,60.87%
+Renfrew,2019,CTAS 4,10,0.65,62.87%
+Renfrew,2019,CTAS 5,10,0.65,87.17%
+Sault Ste. Marie,2019,SCA,6,0.6,65.30%
+Sault Ste. Marie,2019,CTAS 1,8,0.75,80.80%
+Sault Ste. Marie,2019,CTAS 2,10,0.8,84.80%
+Sault Ste. Marie,2019,CTAS 3,15,0.8,94.60%
+Sault Ste. Marie,2019,CTAS 4,20,0.8,97.90%
+Sault Ste. Marie,2019,CTAS 5,30,0.8,99.40%
+Simcoe,2019,SCA,6,0.55,56.00%
+Simcoe,2019,CTAS 1,8,0.6,68.00%
+Simcoe,2019,CTAS 2,10,0.7,74.00%
+Simcoe,2019,CTAS 3,15,0.85,88.00%
+Simcoe,2019,CTAS 4,20,0.9,93.00%
+Simcoe,2019,CTAS 5,25,0.9,97.00%
+Six Nations of the Grand River,2019,SCA,6,0.25,41.60%
+Six Nations of the Grand River,2019,CTAS 1,8,0.4,40.00%
+Six Nations of the Grand River,2019,CTAS 2,13,0.8,90.35%
+Six Nations of the Grand River,2019,CTAS 3,15,0.8,93.88%
+Six Nations of the Grand River,2019,CTAS 4,15,0.8,93.39%
+Six Nations of the Grand River,2019,CTAS 5,15,0.8,93.10%
+Sudbury,2019,SCA,6,0.7,58.00%
+Sudbury,2019,CTAS 1,8,0.8,76.00%
+Sudbury,2019,CTAS 2,10,0.85,88.00%
+Sudbury,2019,CTAS 3,15,0.85,97.00%
+Sudbury,2019,CTAS 4,15,0.85,97.00%
+Sudbury,2019,CTAS 5,15,0.85,98.00%
+Thunder Bay (District),2019,SCA,6,0.6,56.80%
+Thunder Bay (District),2019,CTAS 1,8,0.7,66.88%
+Thunder Bay (District),2019,CTAS 2,17,0.9,93.24%
+Thunder Bay (District),2019,CTAS 3,18,0.9,92.91%
+Thunder Bay (District),2019,CTAS 4,18,0.9,94.34%
+Thunder Bay (District),2019,CTAS 5,21,0.9,96.30%
+Timiskaming (Urban),2019,SCA,6,0.35,43.00%
+Timiskaming (Urban),2019,CTAS 1,8,0.5,56.60%
+Timiskaming (Urban),2019,CTAS 2,10,0.65,70.90%
+Timiskaming (Urban),2019,CTAS 3,12,0.75,78.26%
+Timiskaming (Urban),2019,CTAS 4,15,0.8,83.69%
+Timiskaming (Urban),2019,CTAS 5,20,0.9,90.06%
+Toronto,2019,SCA,6,0.75,85.10%
+Toronto,2019,CTAS 1,8,0.75,81.60%
+Toronto,2019,CTAS 2,10,0.75,75.70%
+Toronto,2019,CTAS 3,15,0.75,84.60%
+Toronto,2019,CTAS 4,20,0.75,92.70%
+Toronto,2019,CTAS 5,25,0.75,97.90%
+Waterloo,2019,SCA,6,0.5,74.70%
+Waterloo,2019,CTAS 1,8,0.7,78.00%
+Waterloo,2019,CTAS 2,10,0.8,81.50%
+Waterloo,2019,CTAS 3,11,0.8,82.90%
+Waterloo,2019,CTAS 4,12,0.8,84.90%
+Waterloo,2019,CTAS 5,12,0.8,81.80%
+Weeneebayko Area Health Authority,2019,SCA,6,0.95,66.70%
+Weeneebayko Area Health Authority,2019,CTAS 1,8,0.95,92.31%
+Weeneebayko Area Health Authority,2019,CTAS 2,10,0.95,94.75%
+Weeneebayko Area Health Authority,2019,CTAS 3,10,0.95,91.75%
+Weeneebayko Area Health Authority,2019,CTAS 4,10,0.95,88.54%
+Weeneebayko Area Health Authority,2019,CTAS 5,10,0.95,94.74%
+York Region,2019,SCA,6,0.6,65.60%
+York Region,2019,CTAS 1,8,0.75,76.40%
+York Region,2019,CTAS 2,10,0.8,83.10%
+York Region,2019,CTAS 3,15,0.9,90.10%
+York Region,2019,CTAS 4,20,0.9,93.30%
+York Region,2019,CTAS 5,25,0.9,95.40%
+Algoma,2018,SCA,6,0.35,56.00%
+Algoma,2018,CTAS 1,8,0.5,62.75%
+Algoma,2018,CTAS 2,15,0.7,79.70%
+Algoma,2018,CTAS 3,17,0.75,82.97%
+Algoma,2018,CTAS 4,20,0.8,90.69%
+Algoma,2018,CTAS 5,25,0.85,95.47%
+Beausoleil First Nation,2018,SCA,6,0.9,No data available
+Beausoleil First Nation,2018,CTAS 1,8,0.9,100.00%
+Beausoleil First Nation,2018,CTAS 2,8,0.75,76.71%
+Beausoleil First Nation,2018,CTAS 3,15,0.75,77.69%
+Beausoleil First Nation,2018,CTAS 4,30,0.85,93.62%
+Beausoleil First Nation,2018,CTAS 5,30,0.9,92.86%
+Brant,2018,SCA,6,0.35,56.00%
+Brant,2018,CTAS 1,8,0.65,74.00%
+Brant,2018,CTAS 2,15,0.9,96.00%
+Brant,2018,CTAS 3,15,0.9,95.00%
+Brant,2018,CTAS 4,15,0.9,92.00%
+Brant,2018,CTAS 5,15,0.9,93.00%
+Bruce,2018,SCA,6,0.3,43.00%
+Bruce,2018,CTAS 1,8,0.45,51.00%
+Bruce,2018,CTAS 2,10,0.5,54.00%
+Bruce,2018,CTAS 3,15,0.7,71.00%
+Bruce,2018,CTAS 4,20,0.85,84.00%
+Bruce,2018,CTAS 5,25,0.9,93.00%
+Chatham-Kent,2018,SCA,6,0.55,51.32%
+Chatham-Kent,2018,CTAS 1,8,0.6,67.16%
+Chatham-Kent,2018,CTAS 2,12,0.8,82.08%
+Chatham-Kent,2018,CTAS 3,30,0.8,99.61%
+Chatham-Kent,2018,CTAS 4,30,0.8,99.79%
+Chatham-Kent,2018,CTAS 5,60,0.9,100.00%
+Chippewas of Rama First Nation,2018,SCA,6,0.5,80.00%
+Chippewas of Rama First Nation,2018,CTAS 1,8,0.5,83.00%
+Chippewas of Rama First Nation,2018,CTAS 2,10,0.7,89.00%
+Chippewas of Rama First Nation,2018,CTAS 3,15,0.75,92.00%
+Chippewas of Rama First Nation,2018,CTAS 4,20,0.75,97.00%
+Chippewas of Rama First Nation,2018,CTAS 5,25,0.75,100.00%
+Cochrane,2018,SCA,6,0.5,56.90%
+Cochrane,2018,CTAS 1,8,0.6,71.63%
+Cochrane,2018,CTAS 2,10,0.75,83.26%
+Cochrane,2018,CTAS 3,15,0.75,88.18%
+Cochrane,2018,CTAS 4,20,0.75,94.30%
+Cochrane,2018,CTAS 5,30,0.75,97.51%
+Cornwall,2018,SCA,6,0.55,44.00%
+Cornwall,2018,CTAS 1,8,0.68,53.00%
+Cornwall,2018,CTAS 2,10,0.65,68.00%
+Cornwall,2018,CTAS 3,10,0.65,65.00%
+Cornwall,2018,CTAS 4,10,0.65,65.00%
+Cornwall,2018,CTAS 5,10,0.65,58.00%
+Dufferin,2018,SCA,6,0.25,61.90%
+Dufferin,2018,CTAS 1,8,0.6,79.03%
+Dufferin,2018,CTAS 2,15,0.9,91.35%
+Dufferin,2018,CTAS 3,30,0.9,99.59%
+Dufferin,2018,CTAS 4,30,0.9,100.00%
+Dufferin,2018,CTAS 5,30,0.9,99.53%
+Durham,2018,SCA,6,0.6,63.41%
+Durham,2018,CTAS 1,8,0.75,81.82%
+Durham,2018,CTAS 2,10,0.75,87.70%
+Durham,2018,CTAS 3,15,0.75,94.83%
+Durham,2018,CTAS 4,20,0.75,97.93%
+Durham,2018,CTAS 5,25,0.75,98.98%
+Elgin,2018,SCA,6,0.45,57.75%
+Elgin,2018,CTAS 1,8,0.6,67.50%
+Elgin,2018,CTAS 2,10,0.75,81.39%
+Elgin,2018,CTAS 3,14,0.85,90.65%
+Elgin,2018,CTAS 4,20,0.9,96.41%
+Elgin,2018,CTAS 5,20,0.9,96.43%
+Essex,2018,SCA,6,0.55,63.14%
+Essex,2018,CTAS 1,8,0.75,80.23%
+Essex,2018,CTAS 2,10,0.9,85.72%
+Essex,2018,CTAS 3,12,0.9,86.83%
+Essex,2018,CTAS 4,14,0.9,90.06%
+Essex,2018,CTAS 5,14,0.9,90.11%
+Frontenac,2018,SCA,6,0.48,50.00%
+Frontenac,2018,CTAS 1,8,0.68,69.96%
+Frontenac,2018,CTAS 2,10,0.65,80.70%
+Frontenac,2018,CTAS 3,10,0.65,78.66%
+Frontenac,2018,CTAS 4,10,0.65,77.01%
+Frontenac,2018,CTAS 5,10,0.65,73.76%
+Grey,2018,SCA,6,0.4,38.24%
+Grey,2018,CTAS 1,8,0.6,61.21%
+Grey,2018,CTAS 2,15,0.9,89.39%
+Grey,2018,CTAS 3,20,0.9,96.87%
+Grey,2018,CTAS 4,20,0.9,96.90%
+Grey,2018,CTAS 5,20,0.9,97.16%
+Guelph,2018,SCA,6,0.65,55.00%
+Guelph,2018,CTAS 1,8,0.65,67.00%
+Guelph,2018,CTAS 2,10,0.75,75.00%
+Guelph,2018,CTAS 3,15,0.9,89.00%
+Guelph,2018,CTAS 4,15,0.9,94.00%
+Guelph,2018,CTAS 5,20,0.9,95.00%
+Haldimand,2018,SCA,6,0.4,44.83%
+Haldimand,2018,CTAS 1,8,0.5,59.15%
+Haldimand,2018,CTAS 2,17,0.9,89.00%
+Haldimand,2018,CTAS 3,17,0.9,89.39%
+Haldimand,2018,CTAS 4,20,0.9,94.29%
+Haldimand,2018,CTAS 5,20,0.9,91.78%
+Haliburton,2018,SCA,6,0.2,19.00%
+Haliburton,2018,CTAS 1,8,0.3,37.00%
+Haliburton,2018,CTAS 2,15,0.65,68.00%
+Haliburton,2018,CTAS 3,20,0.65,80.00%
+Haliburton,2018,CTAS 4,25,0.65,91.00%
+Haliburton,2018,CTAS 5,30,0.65,98.00%
+Halton,2018,SCA,6,0.55,71.00%
+Halton,2018,CTAS 1,8,0.75,73.00%
+Halton,2018,CTAS 2,10,0.75,83.00%
+Halton,2018,CTAS 3,15,0.75,91.00%
+Halton,2018,CTAS 4,20,0.75,95.00%
+Halton,2018,CTAS 5,25,0.75,96.00%
+Hamilton,2018,SCA,6,0.75,88.00%
+Hamilton,2018,CTAS 1,8,0.75,82.00%
+Hamilton,2018,CTAS 2,10,0.75,86.00%
+Hamilton,2018,CTAS 3,15,0.75,93.00%
+Hamilton,2018,CTAS 4,20,0.75,97.00%
+Hamilton,2018,CTAS 5,25,0.75,99.00%
+Hastings,2018,SCA,6,0.35,43.00%
+Hastings,2018,CTAS 1,8,0.5,59.00%
+Hastings,2018,CTAS 2,10,0.65,70.00%
+Hastings,2018,CTAS 3,15,0.65,86.00%
+Hastings,2018,CTAS 4,20,0.65,94.00%
+Hastings,2018,CTAS 5,25,0.65,96.00%
+Huron,2018,SCA,6,0.4,31.25%
+Huron,2018,CTAS 1,8,0.4,43.64%
+Huron,2018,CTAS 2,17,0.65,91.07%
+Huron,2018,CTAS 3,17,0.5,89.81%
+Huron,2018,CTAS 4,30,0.65,100.00%
+Huron,2018,CTAS 5,30,0.5,100.00%
+Kawartha Lakes,2018,SCA,6,0.25,44.00%
+Kawartha Lakes,2018,CTAS 1,8,0.5,59.00%
+Kawartha Lakes,2018,CTAS 2,10,0.6,69.00%
+Kawartha Lakes,2018,CTAS 3,20,0.75,92.00%
+Kawartha Lakes,2018,CTAS 4,25,0.75,96.00%
+Kawartha Lakes,2018,CTAS 5,30,0.75,98.00%
+Kenora,2018,SCA,6,0.3,35.30%
+Kenora,2018,CTAS 1,8,0.4,49.00%
+Kenora,2018,CTAS 2,10,0.65,63.80%
+Kenora,2018,CTAS 3,15,0.75,76.90%
+Kenora,2018,CTAS 4,20,0.8,84.80%
+Kenora,2018,CTAS 5,25,0.85,86.40%
+Lambton (Urban),2018,SCA,6,0.45,60.00%
+Lambton (Urban),2018,CTAS 1,8,0.6,77.00%
+Lambton (Urban),2018,CTAS 2,10,0.7,84.00%
+Lambton (Urban),2018,CTAS 3,10,0.65,80.00%
+Lambton (Urban),2018,CTAS 4,12,0.7,87.00%
+Lambton (Urban),2018,CTAS 5,15,0.8,93.00%
+Lanark,2018,SCA,6,0.5,46.00%
+Lanark,2018,CTAS 1,8,0.55,56.60%
+Lanark,2018,CTAS 2,10,0.55,63.00%
+Lanark,2018,CTAS 3,10,0.55,73.30%
+Lanark,2018,CTAS 4,10,0.55,77.00%
+Lanark,2018,CTAS 5,10,0.55,73.30%
+Leeds and Grenville,2018,SCA,6,0.3,35.23%
+Leeds and Grenville,2018,CTAS 1,8,0.45,51.48%
+Leeds and Grenville,2018,CTAS 2,10,0.6,64.95%
+Leeds and Grenville,2018,CTAS 3,15,0.65,80.50%
+Leeds and Grenville,2018,CTAS 4,20,0.65,92.03%
+Leeds and Grenville,2018,CTAS 5,30,0.65,98.66%
+Lennox and Addington,2018,SCA,6,,31.58%
+Lennox and Addington,2018,CTAS 1,8,0.5,43.28%
+Lennox and Addington,2018,CTAS 2,10,0.6,53.59%
+Lennox and Addington,2018,CTAS 3,15,0.6,77.44%
+Lennox and Addington,2018,CTAS 4,20,0.6,87.88%
+Lennox and Addington,2018,CTAS 5,25,0.6,93.05%
+Manitoulin-Sudbury,2018,SCA,6,0.25,41.60%
+Manitoulin-Sudbury,2018,CTAS 1,8,0.3,33.33%
+Manitoulin-Sudbury,2018,CTAS 2,15,0.65,66.20%
+Manitoulin-Sudbury,2018,CTAS 3,20,0.8,82.84%
+Manitoulin-Sudbury,2018,CTAS 4,25,0.85,85.60%
+Manitoulin-Sudbury,2018,CTAS 5,25,0.85,86.40%
+Middlesex,2018,SCA,6,0.75,74.76%
+Middlesex,2018,CTAS 1,8,0.75,80.17%
+Middlesex,2018,CTAS 2,8,0.75,70.71%
+Middlesex,2018,CTAS 3,10,0.75,76.96%
+Middlesex,2018,CTAS 4,12,0.75,82.90%
+Middlesex,2018,CTAS 5,12,0.75,81.21%
+Muskoka,2018,SCA,6,0.25,30.90%
+Muskoka,2018,CTAS 1,8,0.45,52.10%
+Muskoka,2018,CTAS 2,14,0.75,81.20%
+Muskoka,2018,CTAS 3,14,0.75,78.00%
+Muskoka,2018,CTAS 4,16,0.75,85.60%
+Muskoka,2018,CTAS 5,16,0.75,86.40%
+Naotkamegwanning First Nations (Whitefish Bay),2018,SCA,6,0.45,100.00%
+Naotkamegwanning First Nations (Whitefish Bay),2018,CTAS 1,8,0.45,100.00%
+Naotkamegwanning First Nations (Whitefish Bay),2018,CTAS 2,12,0.6,59.18%
+Naotkamegwanning First Nations (Whitefish Bay),2018,CTAS 3,12,0.6,83.59%
+Naotkamegwanning First Nations (Whitefish Bay),2018,CTAS 4,12,0.6,84.62%
+Naotkamegwanning First Nations (Whitefish Bay),2018,CTAS 5,12,0.6,85.48%
+Niagara,2018,SCA,6,0.55,59.04%
+Niagara,2018,CTAS 1,8,0.8,76.17%
+Niagara,2018,CTAS 2,11,0.9,81.76%
+Niagara,2018,CTAS 3,15,0.9,82.79%
+Niagara,2018,CTAS 4,20,0.9,89.43%
+Niagara,2018,CTAS 5,30,0.9,98.80%
+Nipissing,2018,SCA,6,0.4,36.07%
+Nipissing,2018,CTAS 1,8,0.7,61.05%
+Nipissing,2018,CTAS 2,,0.9,87.89%
+Nipissing,2018,CTAS 3,,0.9,86.76%
+Nipissing,2018,CTAS 4,,0.9,89.54%
+Nipissing,2018,CTAS 5,,0.9,89.84%
+Norfolk,2018,SCA,6,0.5,40.00%
+Norfolk,2018,CTAS 1,8,0.5,56.00%
+Norfolk,2018,CTAS 2,13,0.85,86.48%
+Norfolk,2018,CTAS 3,13,0.85,84.76%
+Norfolk,2018,CTAS 4,20,0.9,97.27%
+Norfolk,2018,CTAS 5,30,0.9,99.74%
+Northumberland,2018,SCA,6,0.45,24.53%
+Northumberland,2018,CTAS 1,8,0.55,53.29%
+Northumberland,2018,CTAS 2,10,0.65,62.06%
+Northumberland,2018,CTAS 3,10,0.65,63.64%
+Northumberland,2018,CTAS 4,10,0.65,68.42%
+Northumberland,2018,CTAS 5,10,0.65,68.11%
+Oneida Nation of the Thames,2018,SCA,6,0.5,69.30%
+Oneida Nation of the Thames,2018,CTAS 1,8,0.5,89.70%
+Oneida Nation of the Thames,2018,CTAS 2,14,0.8,92.80%
+Oneida Nation of the Thames,2018,CTAS 3,18,0.8,96.10%
+Oneida Nation of the Thames,2018,CTAS 4,18,0.8,95.50%
+Oneida Nation of the Thames,2018,CTAS 5,18,0.8,97.80%
+Ottawa,2018,SCA,6,0.65,73.20%
+Ottawa,2018,CTAS 1,8,0.75,78.00%
+Ottawa,2018,CTAS 2,10,0.75,80.30%
+Ottawa,2018,CTAS 3,15,0.75,91.50%
+Ottawa,2018,CTAS 4,20,0.75,94.80%
+Ottawa,2018,CTAS 5,25,0.75,96.60%
+Oxford,2018,SCA,6,,61.84%
+Oxford,2018,CTAS 1,8,0.7,75.60%
+Oxford,2018,CTAS 2,10,0.8,82.81%
+Oxford,2018,CTAS 3,15,0.9,92.83%
+Oxford,2018,CTAS 4,15,0.8,92.63%
+Oxford,2018,CTAS 5,15,0.8,91.30%
+Parry Sound,2018,SCA,6,0.35,14.00%
+Parry Sound,2018,CTAS 1,8,0.35,28.00%
+Parry Sound,2018,CTAS 2,11,0.5,56.00%
+Parry Sound,2018,CTAS 3,12,0.55,54.00%
+Parry Sound,2018,CTAS 4,13,0.6,65.00%
+Parry Sound,2018,CTAS 5,15,0.75,73.00%
+Peel,2018,SCA,6,0.7,87.00%
+Peel,2018,CTAS 1,8,0.75,70.10%
+Peel,2018,CTAS 2,10,0.9,83.50%
+Peel,2018,CTAS 3,13,0.9,93.70%
+Peel,2018,CTAS 4,14,0.9,94.70%
+Peel,2018,CTAS 5,14,0.9,93.60%
+Perth,2018,SCA,6,0.51,52.00%
+Perth,2018,CTAS 1,8,0.7,68.18%
+Perth,2018,CTAS 2,16,0.75,94.65%
+Perth,2018,CTAS 3,16,0.75,93.24%
+Perth,2018,CTAS 4,16,0.75,91.56%
+Perth,2018,CTAS 5,30,0.75,100.00%
+Peterborough,2018,SCA,6,0.5,67.72%
+Peterborough,2018,CTAS 1,8,0.66,72.12%
+Peterborough,2018,CTAS 2,10,0.65,76.74%
+Peterborough,2018,CTAS 3,10,0.65,73.97%
+Peterborough,2018,CTAS 4,10,0.65,75.55%
+Peterborough,2018,CTAS 5,10,0.65,74.76%
+Prescott and Russell,2018,SCA,6,0.4,37.00%
+Prescott and Russell,2018,CTAS 1,8,0.48,46.00%
+Prescott and Russell,2018,CTAS 2,16,0.9,88.00%
+Prescott and Russell,2018,CTAS 3,16,0.9,87.00%
+Prescott and Russell,2018,CTAS 4,16,0.9,86.00%
+Prescott and Russell,2018,CTAS 5,16,0.9,85.00%
+Prince Edward,2018,SCA,6,0.35,36.00%
+Prince Edward,2018,CTAS 1,8,0.5,44.00%
+Prince Edward,2018,CTAS 2,10,0.65,60.00%
+Prince Edward,2018,CTAS 3,15,0.65,74.00%
+Prince Edward,2018,CTAS 4,20,0.65,89.00%
+Prince Edward,2018,CTAS 5,25,0.65,92.00%
+Rainy River ,2018,SCA,6,0.45,40.00%
+Rainy River ,2018,CTAS 1,8,0.6,61.70%
+Rainy River ,2018,CTAS 2,10,0.65,70.02%
+Rainy River ,2018,CTAS 3,15,0.65,79.04%
+Rainy River ,2018,CTAS 4,30,0.65,85.61%
+Rainy River ,2018,CTAS 5,30,0.75,88.61%
+Renfrew,2018,SCA,6,0.35,40.65%
+Renfrew,2018,CTAS 1,8,0.55,62.48%
+Renfrew,2018,CTAS 2,10,0.65,62.59%
+Renfrew,2018,CTAS 3,10,0.65,65.13%
+Renfrew,2018,CTAS 4,10,0.65,65.28%
+Renfrew,2018,CTAS 5,10,0.65,62.61%
+Sault Ste. Marie,2018,SCA,6,0.6,75.00%
+Sault Ste. Marie,2018,CTAS 1,8,0.75,82.50%
+Sault Ste. Marie,2018,CTAS 2,10,0.8,85.50%
+Sault Ste. Marie,2018,CTAS 3,15,0.8,94.90%
+Sault Ste. Marie,2018,CTAS 4,20,0.8,97.90%
+Sault Ste. Marie,2018,CTAS 5,30,0.8,99.60%
+Simcoe,2018,SCA,6,0.5,63.00%
+Simcoe,2018,CTAS 1,8,0.5,68.40%
+Simcoe,2018,CTAS 2,10,0.7,73.60%
+Simcoe,2018,CTAS 3,15,0.85,88.50%
+Simcoe,2018,CTAS 4,20,0.9,94.00%
+Simcoe,2018,CTAS 5,25,0.9,97.10%
+Six Nations of the Grand River,2018,SCA,6,0.25,50.00%
+Six Nations of the Grand River,2018,CTAS 1,8,0.3,40.00%
+Six Nations of the Grand River,2018,CTAS 2,13,0.8,87.62%
+Six Nations of the Grand River,2018,CTAS 3,15,0.8,90.10%
+Six Nations of the Grand River,2018,CTAS 4,15,0.8,90.32%
+Six Nations of the Grand River,2018,CTAS 5,15,0.8,94.05%
+Sudbury,2018,SCA,6,0.7,70.00%
+Sudbury,2018,CTAS 1,8,0.8,79.00%
+Sudbury,2018,CTAS 2,10,0.85,86.00%
+Sudbury,2018,CTAS 3,15,0.85,96.00%
+Sudbury,2018,CTAS 4,15,0.85,97.00%
+Sudbury,2018,CTAS 5,15,0.85,98.00%
+Thunder Bay (District),2018,SCA,6,0.6,62.20%
+Thunder Bay (District),2018,CTAS 1,8,0.7,76.39%
+Thunder Bay (District),2018,CTAS 2,17,0.9,93.86%
+Thunder Bay (District),2018,CTAS 3,18,0.9,94.93%
+Thunder Bay (District),2018,CTAS 4,18,0.9,93.35%
+Thunder Bay (District),2018,CTAS 5,21,0.9,93.52%
+Timiskaming (Urban),2018,SCA,6,0.35,43.00%
+Timiskaming (Urban),2018,CTAS 1,8,0.5,58.33%
+Timiskaming (Urban),2018,CTAS 2,10,0.65,73.04%
+Timiskaming (Urban),2018,CTAS 3,12,0.75,80.24%
+Timiskaming (Urban),2018,CTAS 4,15,0.8,84.69%
+Timiskaming (Urban),2018,CTAS 5,20,0.9,90.12%
+Toronto,2018,SCA,6,0.75,86.00%
+Toronto,2018,CTAS 1,8,0.75,82.30%
+Toronto,2018,CTAS 2,10,0.75,88.40%
+Toronto,2018,CTAS 3,15,0.75,88.30%
+Toronto,2018,CTAS 4,20,0.75,94.40%
+Toronto,2018,CTAS 5,25,0.75,98.10%
+Waterloo,2018,SCA,6,0.5,51.70%
+Waterloo,2018,CTAS 1,8,0.7,72.20%
+Waterloo,2018,CTAS 2,10,0.8,81.70%
+Waterloo,2018,CTAS 3,11,0.8,81.90%
+Waterloo,2018,CTAS 4,12,0.8,83.40%
+Waterloo,2018,CTAS 5,12,0.8,80.40%
+Weeneebayko Area Health Authority,2018,SCA,6,0.95,75.00%
+Weeneebayko Area Health Authority,2018,CTAS 1,8,0.95,88.24%
+Weeneebayko Area Health Authority,2018,CTAS 2,10,0.95,91.27%
+Weeneebayko Area Health Authority,2018,CTAS 3,10,0.95,89.25%
+Weeneebayko Area Health Authority,2018,CTAS 4,10,0.95,87.85%
+Weeneebayko Area Health Authority,2018,CTAS 5,10,0.95,90.85%
+York Region,2018,SCA,6,0.6,63.00%
+York Region,2018,CTAS 1,8,0.75,76.00%
+York Region,2018,CTAS 2,10,0.8,84.00%
+York Region,2018,CTAS 3,15,0.9,92.00%
+York Region,2018,CTAS 4,20,0.9,95.00%
+York Region,2018,CTAS 5,25,0.9,98.00%
+Algoma,2017,SCA,6,0.35,32.14%
+Algoma,2017,CTAS 1,8,0.5,71.19%
+Algoma,2017,CTAS 2,15,0.7,80.63%
+Algoma,2017,CTAS 3,17,0.75,77.32%
+Algoma,2017,CTAS 4,20,0.8,90.25%
+Algoma,2017,CTAS 5,25,0.85,93.30%
+Beausoleil First Nation,2017,SCA,6,0.9,No data available
+Beausoleil First Nation,2017,CTAS 1,8,0.9,100.00%
+Beausoleil First Nation,2017,CTAS 2,8,0.75,68.83%
+Beausoleil First Nation,2017,CTAS 3,15,0.75,81.87%
+Beausoleil First Nation,2017,CTAS 4,30,0.85,83.33%
+Beausoleil First Nation,2017,CTAS 5,30,0.9,88.24%
+Brant,2017,SCA,6,0.35,36.00%
+Brant,2017,CTAS 1,8,0.65,69.00%
+Brant,2017,CTAS 2,15,0.9,95.00%
+Brant,2017,CTAS 3,15,0.9,94.00%
+Brant,2017,CTAS 4,15,0.9,93.00%
+Brant,2017,CTAS 5,15,0.9,93.00%
+Bruce,2017,SCA,6,0.3,27.91%
+Bruce,2017,CTAS 1,8,0.45,41.98%
+Bruce,2017,CTAS 2,10,0.5,53.63%
+Bruce,2017,CTAS 3,15,0.7,70.61%
+Bruce,2017,CTAS 4,20,0.85,86.70%
+Bruce,2017,CTAS 5,25,0.9,92.41%
+Chatham-Kent,2017,SCA,6,0.55,47.35%
+Chatham-Kent,2017,CTAS 1,8,0.6,66.49%
+Chatham-Kent,2017,CTAS 2,12,0.8,82.39%
+Chatham-Kent,2017,CTAS 3,30,0.8,99.65%
+Chatham-Kent,2017,CTAS 4,30,0.9,99.46%
+Chatham-Kent,2017,CTAS 5,60,0.9,99.95%
+Chippewas of Rama First Nation,2017,SCA,6,0.5,50.00%
+Chippewas of Rama First Nation,2017,CTAS 1,8,0.5,75.00%
+Chippewas of Rama First Nation,2017,CTAS 2,10,0.7,91.67%
+Chippewas of Rama First Nation,2017,CTAS 3,15,0.75,93.90%
+Chippewas of Rama First Nation,2017,CTAS 4,20,0.75,100.00%
+Chippewas of Rama First Nation,2017,CTAS 5,25,0.75,100.00%
+Cochrane,2017,SCA,6,0.5,58.06%
+Cochrane,2017,CTAS 1,8,0.6,71.65%
+Cochrane,2017,CTAS 2,10,0.75,79.42%
+Cochrane,2017,CTAS 3,15,0.75,91.25%
+Cochrane,2017,CTAS 4,20,0.75,93.90%
+Cochrane,2017,CTAS 5,30,0.75,97.27%
+Cornwall,2017,SCA,6,0.55,46.00%
+Cornwall,2017,CTAS 1,8,0.68,59.00%
+Cornwall,2017,CTAS 2,10,0.65,71.00%
+Cornwall,2017,CTAS 3,10,0.65,67.00%
+Cornwall,2017,CTAS 4,10,0.65,66.00%
+Cornwall,2017,CTAS 5,10,0.65,73.00%
+Dufferin,2017,SCA,6,0.25,56.00%
+Dufferin,2017,CTAS 1,8,0.6,78.18%
+Dufferin,2017,CTAS 2,15,0.9,91.37%
+Dufferin,2017,CTAS 3,30,0.9,99.19%
+Dufferin,2017,CTAS 4,30,0.9,99.62%
+Dufferin,2017,CTAS 5,30,0.9,98.64%
+Durham,2017,SCA,6,0.6,64.12%
+Durham,2017,CTAS 1,8,0.75,84.13%
+Durham,2017,CTAS 2,10,0.75,88.67%
+Durham,2017,CTAS 3,15,0.75,95.18%
+Durham,2017,CTAS 4,20,0.75,98.39%
+Durham,2017,CTAS 5,25,0.75,99.02%
+Elgin,2017,SCA,6,0.45,54.00%
+Elgin,2017,CTAS 1,8,0.6,67.00%
+Elgin,2017,CTAS 2,10,0.75,80.00%
+Elgin,2017,CTAS 3,14,0.85,91.00%
+Elgin,2017,CTAS 4,20,0.9,98.00%
+Elgin,2017,CTAS 5,20,0.9,98.00%
+Essex,2017,SCA,6,0.55,59.00%
+Essex,2017,CTAS 1,8,0.75,75.00%
+Essex,2017,CTAS 2,10,0.9,84.00%
+Essex,2017,CTAS 3,12,0.9,87.00%
+Essex,2017,CTAS 4,14,0.9,91.00%
+Essex,2017,CTAS 5,14,0.9,90.00%
+Frontenac,2017,SCA,6,0.48,41.24%
+Frontenac,2017,CTAS 1,8,0.68,71.88%
+Frontenac,2017,CTAS 2,10,0.65,80.72%
+Frontenac,2017,CTAS 3,10,0.65,80.15%
+Frontenac,2017,CTAS 4,10,0.65,80.08%
+Frontenac,2017,CTAS 5,10,0.65,77.76%
+Grey,2017,SCA,6,0.4,38.33%
+Grey,2017,CTAS 1,8,0.6,68.42%
+Grey,2017,CTAS 2,15,0.9,88.87%
+Grey,2017,CTAS 3,20,0.9,96.64%
+Grey,2017,CTAS 4,20,0.9,96.35%
+Grey,2017,CTAS 5,20,0.9,94.58%
+Guelph,2017,SCA,6,0.65,62.19%
+Guelph,2017,CTAS 1,8,0.65,66.67%
+Guelph,2017,CTAS 2,10,0.75,77.30%
+Guelph,2017,CTAS 3,15,0.9,90.49%
+Guelph,2017,CTAS 4,15,0.9,89.51%
+Guelph,2017,CTAS 5,20,0.9,95.67%
+Haldimand,2017,SCA,6,0.4,41.09%
+Haldimand,2017,CTAS 1,8,0.5,56.10%
+Haldimand,2017,CTAS 2,17,0.9,91.04%
+Haldimand,2017,CTAS 3,17,0.9,90.22%
+Haldimand,2017,CTAS 4,20,0.9,93.11%
+Haldimand,2017,CTAS 5,20,0.9,93.84%
+Haliburton,2017,SCA,6,0.2,31.00%
+Haliburton,2017,CTAS 1,8,0.3,38.00%
+Haliburton,2017,CTAS 2,15,0.65,67.00%
+Haliburton,2017,CTAS 3,20,0.65,79.00%
+Haliburton,2017,CTAS 4,25,0.65,92.00%
+Haliburton,2017,CTAS 5,30,0.65,96.00%
+Halton,2017,SCA,6,0.55,66.00%
+Halton,2017,CTAS 1,8,0.75,72.00%
+Halton,2017,CTAS 2,10,0.75,84.00%
+Halton,2017,CTAS 3,15,0.75,93.00%
+Halton,2017,CTAS 4,20,0.75,96.00%
+Halton,2017,CTAS 5,25,0.75,99.00%
+Hamilton,2017,SCA,6,0.75,88.00%
+Hamilton,2017,CTAS 1,8,0.75,79.00%
+Hamilton,2017,CTAS 2,10,0.75,86.00%
+Hamilton,2017,CTAS 3,15,0.75,92.00%
+Hamilton,2017,CTAS 4,20,0.75,97.00%
+Hamilton,2017,CTAS 5,25,0.75,99.00%
+Hastings,2017,SCA,6,0.4,43.00%
+Hastings,2017,CTAS 1,8,0.4,59.00%
+Hastings,2017,CTAS 2,17,0.65,70.00%
+Hastings,2017,CTAS 3,17,0.5,86.00%
+Hastings,2017,CTAS 4,30,0.65,94.00%
+Hastings,2017,CTAS 5,30,0.5,96.00%
+Huron,2017,SCA,6,0.4,40.00%
+Huron,2017,CTAS 1,8,0.4,47.62%
+Huron,2017,CTAS 2,17,0.65,91.61%
+Huron,2017,CTAS 3,17,0.5,88.88%
+Huron,2017,CTAS 4,30,0.65,99.29%
+Huron,2017,CTAS 5,30,0.5,100.00%
+Kawartha Lakes,2017,SCA,6,0.25,61.70%
+Kawartha Lakes,2017,CTAS 1,8,0.5,70.80%
+Kawartha Lakes,2017,CTAS 2,10,0.6,70.78%
+Kawartha Lakes,2017,CTAS 3,20,0.75,91.58%
+Kawartha Lakes,2017,CTAS 4,25,0.75,95.63%
+Kawartha Lakes,2017,CTAS 5,30,0.75,98.65%
+Kenora,2017,SCA,6,0.3,27.30%
+Kenora,2017,CTAS 1,8,0.4,53.70%
+Kenora,2017,CTAS 2,15,0.7,74.60%
+Kenora,2017,CTAS 3,15,0.75,75.90%
+Kenora,2017,CTAS 4,20,0.75,82.90%
+Kenora,2017,CTAS 5,25,0.75,83.80%
+Lambton (Urban),2017,SCA,6,0.45,56.41%
+Lambton (Urban),2017,CTAS 1,8,0.6,81.00%
+Lambton (Urban),2017,CTAS 2,10,0.7,83.50%
+Lambton (Urban),2017,CTAS 3,10,0.65,80.70%
+Lambton (Urban),2017,CTAS 4,12,0.7,88.40%
+Lambton (Urban),2017,CTAS 5,15,0.8,92.00%
+Lanark,2017,SCA,6,0.5,46.65%
+Lanark,2017,CTAS 1,8,0.55,57.74%
+Lanark,2017,CTAS 2,10,0.55,71.35%
+Lanark,2017,CTAS 3,10,0.55,71.71%
+Lanark,2017,CTAS 4,10,0.55,75.07%
+Lanark,2017,CTAS 5,10,0.55,73.02%
+Leeds and Grenville,2017,SCA,6,0.3,41.00%
+Leeds and Grenville,2017,CTAS 1,8,0.45,60.00%
+Leeds and Grenville,2017,CTAS 2,10,0.6,62.00%
+Leeds and Grenville,2017,CTAS 3,15,0.65,79.00%
+Leeds and Grenville,2017,CTAS 4,20,0.65,92.00%
+Leeds and Grenville,2017,CTAS 5,30,0.65,99.00%
+Lennox and Addington,2017,SCA,6,,41.38%
+Lennox and Addington,2017,CTAS 1,8,0.5,52.23%
+Lennox and Addington,2017,CTAS 2,10,0.6,52.33%
+Lennox and Addington,2017,CTAS 3,15,0.6,75.69%
+Lennox and Addington,2017,CTAS 4,20,0.6,84.32%
+Lennox and Addington,2017,CTAS 5,25,0.6,85.94%
+Manitoulin-Sudbury,2017,SCA,6,0.25,37.90%
+Manitoulin-Sudbury,2017,CTAS 1,8,0.3,30.50%
+Manitoulin-Sudbury,2017,CTAS 2,15,0.65,66.20%
+Manitoulin-Sudbury,2017,CTAS 3,20,0.75,83.70%
+Manitoulin-Sudbury,2017,CTAS 4,25,0.85,91.40%
+Manitoulin-Sudbury,2017,CTAS 5,25,0.85,86.70%
+Middlesex,2017,SCA,6,0.75,74.85%
+Middlesex,2017,CTAS 1,8,0.75,81.22%
+Middlesex,2017,CTAS 2,8,0.75,71.34%
+Middlesex,2017,CTAS 3,10,0.75,78.18%
+Middlesex,2017,CTAS 4,12,0.75,84.00%
+Middlesex,2017,CTAS 5,12,0.75,82.78%
+Muskoka,2017,SCA,6,0.25,31.58%
+Muskoka,2017,CTAS 1,8,0.45,63.16%
+Muskoka,2017,CTAS 2,14,0.75,80.13%
+Muskoka,2017,CTAS 3,14,0.75,79.24%
+Muskoka,2017,CTAS 4,16,0.75,83.25%
+Muskoka,2017,CTAS 5,16,0.75,85.88%
+Naotkamegwanning First Nations (Whitefish Bay),2017,SCA,6,0.45,50.00%
+Naotkamegwanning First Nations (Whitefish Bay),2017,CTAS 1,8,0.45,75.00%
+Naotkamegwanning First Nations (Whitefish Bay),2017,CTAS 2,12,0.6,71.00%
+Naotkamegwanning First Nations (Whitefish Bay),2017,CTAS 3,12,0.6,79.00%
+Naotkamegwanning First Nations (Whitefish Bay),2017,CTAS 4,12,0.6,79.00%
+Naotkamegwanning First Nations (Whitefish Bay),2017,CTAS 5,12,0.6,85.00%
+Niagara,2017,SCA,6,0.55,60.64%
+Niagara,2017,CTAS 1,8,0.8,76.92%
+Niagara,2017,CTAS 2,11,0.9,82.46%
+Niagara,2017,CTAS 3,15,0.9,85.42%
+Niagara,2017,CTAS 4,20,0.9,91.95%
+Niagara,2017,CTAS 5,30,0.9,98.98%
+Nipissing,2017,SCA,6,0.4,37.70%
+Nipissing,2017,CTAS 1,8,0.7,63.95%
+Nipissing,2017,CTAS 2,,0.9,88.93%
+Nipissing,2017,CTAS 3,,0.9,88.01%
+Nipissing,2017,CTAS 4,,0.9,90.08%
+Nipissing,2017,CTAS 5,,0.9,91.92%
+Norfolk,2017,SCA,6,0.5,29.41%
+Norfolk,2017,CTAS 1,8,0.5,67.96%
+Norfolk,2017,CTAS 2,13,0.85,85.54%
+Norfolk,2017,CTAS 3,13,0.85,83.82%
+Norfolk,2017,CTAS 4,20,0.9,96.90%
+Norfolk,2017,CTAS 5,30,0.9,99.72%
+Northumberland,2017,SCA,6,0.45,27.80%
+Northumberland,2017,CTAS 1,8,0.55,51.00%
+Northumberland,2017,CTAS 2,10,0.65,62.73%
+Northumberland,2017,CTAS 3,10,0.65,65.11%
+Northumberland,2017,CTAS 4,10,0.65,66.44%
+Northumberland,2017,CTAS 5,10,0.65,60.55%
+Oneida Nation of the Thames,2017,SCA,6,0.5,80.00%
+Oneida Nation of the Thames,2017,CTAS 1,8,0.5,45.00%
+Oneida Nation of the Thames,2017,CTAS 2,14,0.8,93.00%
+Oneida Nation of the Thames,2017,CTAS 3,18,0.8,95.00%
+Oneida Nation of the Thames,2017,CTAS 4,18,0.8,99.00%
+Oneida Nation of the Thames,2017,CTAS 5,18,0.8,100.00%
+Ottawa,2017,SCA,6,0.65,68.20%
+Ottawa,2017,CTAS 1,8,0.75,77.30%
+Ottawa,2017,CTAS 2,10,0.75,79.60%
+Ottawa,2017,CTAS 3,15,0.75,91.20%
+Ottawa,2017,CTAS 4,20,0.75,94.80%
+Ottawa,2017,CTAS 5,25,0.75,97.10%
+Oxford,2017,SCA,6,,40.00%
+Oxford,2017,CTAS 1,8,0.7,75.50%
+Oxford,2017,CTAS 2,10,0.8,81.00%
+Oxford,2017,CTAS 3,15,0.9,92.70%
+Oxford,2017,CTAS 4,15,0.8,90.70%
+Oxford,2017,CTAS 5,15,0.8,91.70%
+Parry Sound,2017,SCA,6,0.35,28.00%
+Parry Sound,2017,CTAS 1,8,0.35,36.00%
+Parry Sound,2017,CTAS 2,11,0.5,55.00%
+Parry Sound,2017,CTAS 3,12,0.55,58.00%
+Parry Sound,2017,CTAS 4,13,0.6,65.00%
+Parry Sound,2017,CTAS 5,15,0.75,71.00%
+Peel,2017,SCA,6,0.7,66.00%
+Peel,2017,CTAS 1,8,0.75,68.00%
+Peel,2017,CTAS 2,10,0.9,84.00%
+Peel,2017,CTAS 3,13,0.9,94.00%
+Peel,2017,CTAS 4,14,0.9,95.00%
+Peel,2017,CTAS 5,14,0.9,95.00%
+Perth,2017,SCA,6,0.51,65.22%
+Perth,2017,CTAS 1,8,0.7,70.30%
+Perth,2017,CTAS 2,16,0.75,94.34%
+Perth,2017,CTAS 3,16,0.75,93.94%
+Perth,2017,CTAS 4,16,0.75,92.41%
+Perth,2017,CTAS 5,30,0.75,100.00%
+Peterborough,2017,SCA,6,0.5,70.75%
+Peterborough,2017,CTAS 1,8,0.66,77.55%
+Peterborough,2017,CTAS 2,10,0.65,77.35%
+Peterborough,2017,CTAS 3,10,0.65,74.50%
+Peterborough,2017,CTAS 4,10,0.65,75.49%
+Peterborough,2017,CTAS 5,10,0.65,76.22%
+Prescott and Russell,2017,SCA,6,0.4,27.00%
+Prescott and Russell,2017,CTAS 1,8,0.48,56.00%
+Prescott and Russell,2017,CTAS 2,,0.9,91.00%
+Prescott and Russell,2017,CTAS 3,,0.9,89.00%
+Prescott and Russell,2017,CTAS 4,,0.9,86.00%
+Prescott and Russell,2017,CTAS 5,,0.9,87.00%
+Prince Edward,2017,SCA,6,0.35,38.00%
+Prince Edward,2017,CTAS 1,8,0.5,65.00%
+Prince Edward,2017,CTAS 2,10,0.65,55.00%
+Prince Edward,2017,CTAS 3,15,0.65,73.00%
+Prince Edward,2017,CTAS 4,20,0.65,85.00%
+Prince Edward,2017,CTAS 5,25,0.65,93.00%
+Rainy River ,2017,SCA,6,0.45,22.22%
+Rainy River ,2017,CTAS 1,8,0.6,62.50%
+Rainy River ,2017,CTAS 2,10,0.65,70.83%
+Rainy River ,2017,CTAS 3,15,0.65,76.94%
+Rainy River ,2017,CTAS 4,30,0.65,85.79%
+Rainy River ,2017,CTAS 5,30,0.75,87.76%
+Renfrew,2017,SCA,6,0.35,43.00%
+Renfrew,2017,CTAS 1,8,0.55,56.00%
+Renfrew,2017,CTAS 2,10,0.65,67.00%
+Renfrew,2017,CTAS 3,10,0.65,65.00%
+Renfrew,2017,CTAS 4,10,0.65,68.00%
+Renfrew,2017,CTAS 5,10,0.65,68.00%
+Sault Ste. Marie,2017,SCA,6,0.6,64.00%
+Sault Ste. Marie,2017,CTAS 1,8,0.75,78.00%
+Sault Ste. Marie,2017,CTAS 2,10,0.8,88.00%
+Sault Ste. Marie,2017,CTAS 3,10,0.8,83.00%
+Sault Ste. Marie,2017,CTAS 4,15,0.9,97.00%
+Sault Ste. Marie,2017,CTAS 5,15,0.9,96.00%
+Simcoe,2017,SCA,6,0.5,55.00%
+Simcoe,2017,CTAS 1,8,0.5,68.30%
+Simcoe,2017,CTAS 2,10,0.7,74.50%
+Simcoe,2017,CTAS 3,15,0.85,89.60%
+Simcoe,2017,CTAS 4,20,0.9,94.20%
+Simcoe,2017,CTAS 5,25,0.9,96.30%
+Six Nations of the Grand River,2017,SCA,6,0.25,No data available
+Six Nations of the Grand River,2017,CTAS 1,8,0.5,40.91%
+Six Nations of the Grand River,2017,CTAS 2,13,0.8,86.89%
+Six Nations of the Grand River,2017,CTAS 3,15,0.8,89.46%
+Six Nations of the Grand River,2017,CTAS 4,15,0.8,83.33%
+Six Nations of the Grand River,2017,CTAS 5,15,0.8,92.42%
+Sudbury,2017,SCA,6,0.7,73.00%
+Sudbury,2017,CTAS 1,8,0.8,80.00%
+Sudbury,2017,CTAS 2,10,0.85,88.00%
+Sudbury,2017,CTAS 3,15,0.85,97.00%
+Sudbury,2017,CTAS 4,15,0.85,97.00%
+Sudbury,2017,CTAS 5,15,0.85,97.00%
+Thunder Bay (District),2017,SCA,6,0.6,65.00%
+Thunder Bay (District),2017,CTAS 1,8,0.7,73.00%
+Thunder Bay (District),2017,CTAS 2,17,0.9,92.00%
+Thunder Bay (District),2017,CTAS 3,18,0.9,93.00%
+Thunder Bay (District),2017,CTAS 4,18,0.9,94.50%
+Thunder Bay (District),2017,CTAS 5,21,0.9,96.00%
+Timiskaming (Urban),2017,SCA,6,0.35,39.00%
+Timiskaming (Urban),2017,CTAS 1,8,0.5,55.00%
+Timiskaming (Urban),2017,CTAS 2,10,0.65,72.00%
+Timiskaming (Urban),2017,CTAS 3,12,0.75,78.00%
+Timiskaming (Urban),2017,CTAS 4,15,0.8,86.00%
+Timiskaming (Urban),2017,CTAS 5,20,0.9,93.00%
+Toronto,2017,SCA,6,0.75,85.50%
+Toronto,2017,CTAS 1,8,0.75,81.40%
+Toronto,2017,CTAS 2,10,0.75,88.20%
+Toronto,2017,CTAS 3,15,0.75,87.50%
+Toronto,2017,CTAS 4,20,0.75,94.00%
+Toronto,2017,CTAS 5,25,0.75,97.60%
+Waterloo,2017,SCA,6,0.5,44.00%
+Waterloo,2017,CTAS 1,8,0.7,74.00%
+Waterloo,2017,CTAS 2,10,0.8,82.00%
+Waterloo,2017,CTAS 3,11,0.8,81.00%
+Waterloo,2017,CTAS 4,12,0.8,83.00%
+Waterloo,2017,CTAS 5,12,0.8,80.00%
+Weeneebayko Area Health Authority,2017,SCA,6,0.95,45.00%
+Weeneebayko Area Health Authority,2017,CTAS 1,8,0.95,87.50%
+Weeneebayko Area Health Authority,2017,CTAS 2,10,0.95,91.67%
+Weeneebayko Area Health Authority,2017,CTAS 3,10,0.95,89.49%
+Weeneebayko Area Health Authority,2017,CTAS 4,10,0.95,91.58%
+Weeneebayko Area Health Authority,2017,CTAS 5,10,0.95,92.59%
+York Region,2017,SCA,6,0.6,66.00%
+York Region,2017,CTAS 1,8,0.75,78.00%
+York Region,2017,CTAS 2,10,0.8,85.00%
+York Region,2017,CTAS 3,15,0.9,92.00%
+York Region,2017,CTAS 4,20,0.9,96.00%
+York Region,2017,CTAS 5,25,0.9,98.00%
+Algoma,2016,SCA,6,0.35,54.60%
+Algoma,2016,CTAS 1,8,0.5,63.20%
+Algoma,2016,CTAS 2,15,0.7,79.30%
+Algoma,2016,CTAS 3,17,0.75,83.80%
+Algoma,2016,CTAS 4,20,0.8,91.70%
+Algoma,2016,CTAS 5,25,0.85,92.70%
+Beausoleil First Nation,2016,SCA,6,0.9,No data available
+Beausoleil First Nation,2016,CTAS 1,8,0.9,No data available
+Beausoleil First Nation,2016,CTAS 2,8,0.75,77.50%
+Beausoleil First Nation,2016,CTAS 3,15,0.75,83.60%
+Beausoleil First Nation,2016,CTAS 4,30,0.85,92.70%
+Beausoleil First Nation,2016,CTAS 5,30,0.9,100.00%
+Brant,2016,SCA,6,0.35,39.00%
+Brant,2016,CTAS 1,8,0.65,67.00%
+Brant,2016,CTAS 2,15,0.9,96.00%
+Brant,2016,CTAS 3,15,0.9,94.00%
+Brant,2016,CTAS 4,15,0.9,93.00%
+Brant,2016,CTAS 5,15,0.9,92.00%
+Bruce,2016,SCA,6,0.35,26.10%
+Bruce,2016,CTAS 1,8,0.5,38.70%
+Bruce,2016,CTAS 2,10,0.55,53.70%
+Bruce,2016,CTAS 3,15,0.7,70.90%
+Bruce,2016,CTAS 4,20,0.85,86.70%
+Bruce,2016,CTAS 5,25,0.9,92.90%
+Chatham-Kent,2016,SCA,6,0.45,48.00%
+Chatham-Kent,2016,CTAS 1,8,0.6,66.00%
+Chatham-Kent,2016,CTAS 2,12,0.8,81.00%
+Chatham-Kent,2016,CTAS 3,15,0.9,77.00%
+Chatham-Kent,2016,CTAS 4,30,0.95,99.00%
+Chatham-Kent,2016,CTAS 5,30,0.95,99.00%
+Chippewas of Rama First Nation,2016,SCA,6,0.5,100.00%
+Chippewas of Rama First Nation,2016,CTAS 1,8,0.5,100.00%
+Chippewas of Rama First Nation,2016,CTAS 2,10,0.75,84.60%
+Chippewas of Rama First Nation,2016,CTAS 3,15,0.75,97.30%
+Chippewas of Rama First Nation,2016,CTAS 4,20,0.8,97.30%
+Chippewas of Rama First Nation,2016,CTAS 5,25,0.85,100.00%
+Cochrane,2016,SCA,6,0.5,47.00%
+Cochrane,2016,CTAS 1,8,0.6,68.90%
+Cochrane,2016,CTAS 2,10,0.75,80.00%
+Cochrane,2016,CTAS 3,15,0.75,86.40%
+Cochrane,2016,CTAS 4,20,0.75,74.00%
+Cochrane,2016,CTAS 5,30,0.75,71.90%
+Cornwall,2016,SCA,6,0.55,53.00%
+Cornwall,2016,CTAS 1,8,0.68,59.00%
+Cornwall,2016,CTAS 2,10,0.65,67.00%
+Cornwall,2016,CTAS 3,10,0.65,65.00%
+Cornwall,2016,CTAS 4,10,0.65,63.00%
+Cornwall,2016,CTAS 5,10,0.65,66.00%
+Dufferin,2016,SCA,6,0.25,36.80%
+Dufferin,2016,CTAS 1,8,0.6,60.00%
+Dufferin,2016,CTAS 2,15,0.9,93.40%
+Dufferin,2016,CTAS 3,30,0.9,99.60%
+Dufferin,2016,CTAS 4,30,0.9,99.60%
+Dufferin,2016,CTAS 5,30,0.9,98.50%
+Durham,2016,SCA,6,0.6,64.00%
+Durham,2016,CTAS 1,8,0.75,77.20%
+Durham,2016,CTAS 2,10,0.75,88.40%
+Durham,2016,CTAS 3,15,0.75,95.10%
+Durham,2016,CTAS 4,20,0.75,98.60%
+Durham,2016,CTAS 5,25,0.75,99.20%
+Elgin,2016,SCA,6,0.45,68.00%
+Elgin,2016,CTAS 1,8,0.6,69.00%
+Elgin,2016,CTAS 2,10,0.75,79.00%
+Elgin,2016,CTAS 3,14,0.85,94.00%
+Elgin,2016,CTAS 4,20,0.9,98.00%
+Elgin,2016,CTAS 5,20,0.9,97.00%
+Essex,2016,SCA,6,0.55,62.10%
+Essex,2016,CTAS 1,8,0.75,77.70%
+Essex,2016,CTAS 2,10,0.9,83.50%
+Essex,2016,CTAS 3,12,0.9,86.30%
+Essex,2016,CTAS 4,14,0.9,90.60%
+Essex,2016,CTAS 5,14,0.9,89.50%
+Frontenac,2016,SCA,6,0.48,48.70%
+Frontenac,2016,CTAS 1,8,0.68,73.70%
+Frontenac,2016,CTAS 2,10,0.65,80.30%
+Frontenac,2016,CTAS 3,10,0.65,79.80%
+Frontenac,2016,CTAS 4,10,0.65,78.70%
+Frontenac,2016,CTAS 5,10,0.65,76.10%
+Grey,2016,SCA,6,0.4,42.10%
+Grey,2016,CTAS 1,8,0.6,63.20%
+Grey,2016,CTAS 2,15,0.9,89.50%
+Grey,2016,CTAS 3,30,0.9,97.90%
+Grey,2016,CTAS 4,30,0.9,97.50%
+Grey,2016,CTAS 5,30,0.9,97.50%
+Guelph,2016,SCA,6,0.65,65.51%
+Guelph,2016,CTAS 1,8,0.65,68.87%
+Guelph,2016,CTAS 2,10,0.75,76.48%
+Guelph,2016,CTAS 3,15,0.9,90.22%
+Guelph,2016,CTAS 4,15,0.9,88.92%
+Guelph,2016,CTAS 5,20,0.9,94.20%
+Haldimand,2016,SCA,6,0.4,43.50%
+Haldimand,2016,CTAS 1,8,0.5,55.40%
+Haldimand,2016,CTAS 2,17,0.9,92.60%
+Haldimand,2016,CTAS 3,17,0.9,89.80%
+Haldimand,2016,CTAS 4,20,0.9,95.10%
+Haldimand,2016,CTAS 5,20,0.9,97.40%
+Haliburton,2016,SCA,6,0.2,30.00%
+Haliburton,2016,CTAS 1,8,0.3,41.00%
+Haliburton,2016,CTAS 2,15,0.65,65.00%
+Haliburton,2016,CTAS 3,15,0.65,64.00%
+Haliburton,2016,CTAS 4,15,0.65,74.00%
+Haliburton,2016,CTAS 5,15,0.65,62.00%
+Halton,2016,SCA,6,0.55,68.00%
+Halton,2016,CTAS 1,8,0.75,75.00%
+Halton,2016,CTAS 2,10,0.75,86.00%
+Halton,2016,CTAS 3,15,0.75,94.00%
+Halton,2016,CTAS 4,20,0.75,97.00%
+Halton,2016,CTAS 5,25,0.75,99.00%
+Hamilton,2016,SCA,6,0.75,79.00%
+Hamilton,2016,CTAS 1,8,0.75,78.00%
+Hamilton,2016,CTAS 2,10,0.75,82.00%
+Hamilton,2016,CTAS 3,15,0.75,90.00%
+Hamilton,2016,CTAS 4,20,0.75,94.00%
+Hamilton,2016,CTAS 5,25,0.75,97.00%
+Hastings,2016,SCA,6,0.35,39.00%
+Hastings,2016,CTAS 1,8,0.5,60.00%
+Hastings,2016,CTAS 2,10,0.65,69.00%
+Hastings,2016,CTAS 3,15,0.65,84.00%
+Hastings,2016,CTAS 4,20,0.65,93.00%
+Hastings,2016,CTAS 5,25,0.65,96.00%
+Huron,2016,SCA,6,0.4,20.70%
+Huron,2016,CTAS 1,8,0.4,40.00%
+Huron,2016,CTAS 2,17,0.65,90.90%
+Huron,2016,CTAS 3,17,0.5,87.10%
+Huron,2016,CTAS 4,30,0.65,99.40%
+Huron,2016,CTAS 5,30,0.5,100.00%
+Kawartha Lakes,2016,SCA,6,0.25,41.00%
+Kawartha Lakes,2016,CTAS 1,8,0.5,59.00%
+Kawartha Lakes,2016,CTAS 2,10,0.6,68.00%
+Kawartha Lakes,2016,CTAS 3,20,0.75,92.00%
+Kawartha Lakes,2016,CTAS 4,25,0.75,97.00%
+Kawartha Lakes,2016,CTAS 5,30,0.75,99.00%
+Kenora,2016,SCA,6,0.3,27.50%
+Kenora,2016,CTAS 1,8,0.4,40.70%
+Kenora,2016,CTAS 2,15,0.7,75.40%
+Kenora,2016,CTAS 3,15,0.75,74.10%
+Kenora,2016,CTAS 4,20,0.75,82.90%
+Kenora,2016,CTAS 5,25,0.75,86.80%
+Lambton (Rural),2016,SCA,6,0.45,54.20%
+Lambton (Rural),2016,CTAS 1,8,0.6,71.50%
+Lambton (Rural),2016,CTAS 2,10,0.7,84.00%
+Lambton (Rural),2016,CTAS 3,10,0.65,80.80%
+Lambton (Rural),2016,CTAS 4,12,0.7,86.70%
+Lambton (Rural),2016,CTAS 5,15,0.8,91.80%
+Lambton (Urban),2016,SCA,6,0.6,54.20%
+Lambton (Urban),2016,CTAS 1,8,0.85,71.50%
+Lambton (Urban),2016,CTAS 2,10,0.9,84.00%
+Lambton (Urban),2016,CTAS 3,10,0.85,80.80%
+Lambton (Urban),2016,CTAS 4,12,0.85,86.70%
+Lambton (Urban),2016,CTAS 5,15,0.85,91.80%
+Lanark,2016,SCA,6,0.5,49.60%
+Lanark,2016,CTAS 1,8,0.55,65.60%
+Lanark,2016,CTAS 2,10,0.55,78.10%
+Lanark,2016,CTAS 3,10,0.55,73.70%
+Lanark,2016,CTAS 4,10,0.55,73.20%
+Lanark,2016,CTAS 5,10,0.55,75.60%
+Leeds and Grenville,2016,SCA,6,0.3,25.60%
+Leeds and Grenville,2016,CTAS 1,8,0.45,39.30%
+Leeds and Grenville,2016,CTAS 2,10,0.6,57.00%
+Leeds and Grenville,2016,CTAS 3,15,0.65,77.80%
+Leeds and Grenville,2016,CTAS 4,20,0.65,91.70%
+Leeds and Grenville,2016,CTAS 5,30,0.65,98.70%
+Lennox and Addington,2016,SCA,6,,38.70%
+Lennox and Addington,2016,CTAS 1,8,0.5,39.70%
+Lennox and Addington,2016,CTAS 2,10,0.6,54.40%
+Lennox and Addington,2016,CTAS 3,15,0.6,73.00%
+Lennox and Addington,2016,CTAS 4,20,0.6,88.00%
+Lennox and Addington,2016,CTAS 5,25,0.6,95.00%
+Manitoulin-Sudbury,2016,SCA,6,0.25,25.00%
+Manitoulin-Sudbury,2016,CTAS 1,8,0.3,29.50%
+Manitoulin-Sudbury,2016,CTAS 2,15,0.65,66.40%
+Manitoulin-Sudbury,2016,CTAS 3,20,0.75,82.30%
+Manitoulin-Sudbury,2016,CTAS 4,25,0.85,89.50%
+Manitoulin-Sudbury,2016,CTAS 5,25,0.85,90.60%
+Middlesex,2016,SCA,6,0.75,71.90%
+Middlesex,2016,CTAS 1,8,0.75,79.10%
+Middlesex,2016,CTAS 2,8,0.75,72.80%
+Middlesex,2016,CTAS 3,10,0.75,79.40%
+Middlesex,2016,CTAS 4,12,0.75,85.70%
+Middlesex,2016,CTAS 5,12,0.75,84.00%
+Muskoka,2016,SCA,6,0.25,29.20%
+Muskoka,2016,CTAS 1,8,0.45,61.90%
+Muskoka,2016,CTAS 2,14,0.75,75.80%
+Muskoka,2016,CTAS 3,14,0.75,78.90%
+Muskoka,2016,CTAS 4,16,0.75,85.60%
+Muskoka,2016,CTAS 5,16,0.75,86.60%
+Naotkamegwanning First Nations (Whitefish Bay),2016,SCA,6,0.45,33.30%
+Naotkamegwanning First Nations (Whitefish Bay),2016,CTAS 1,8,0.45,41.70%
+Naotkamegwanning First Nations (Whitefish Bay),2016,CTAS 2,12,0.6,72.80%
+Naotkamegwanning First Nations (Whitefish Bay),2016,CTAS 3,12,0.6,78.50%
+Naotkamegwanning First Nations (Whitefish Bay),2016,CTAS 4,12,0.6,81.70%
+Naotkamegwanning First Nations (Whitefish Bay),2016,CTAS 5,12,0.6,82.10%
+Niagara,2016,SCA,6,0.55,53.10%
+Niagara,2016,CTAS 1,8,0.8,75.50%
+Niagara,2016,CTAS 2,11,0.9,83.60%
+Niagara,2016,CTAS 3,15,0.9,88.70%
+Niagara,2016,CTAS 4,20,0.9,95.30%
+Niagara,2016,CTAS 5,30,0.9,99.30%
+Nipissing,2016,SCA,6,0.4,34.00%
+Nipissing,2016,CTAS 1,8,0.7,72.20%
+Nipissing,2016,CTAS 2,,0.9,88.30%
+Nipissing,2016,CTAS 3,,0.9,88.60%
+Nipissing,2016,CTAS 4,,0.9,90.70%
+Nipissing,2016,CTAS 5,,0.9,91.40%
+Norfolk,2016,SCA,6,0.5,62.50%
+Norfolk,2016,CTAS 1,8,0.5,76.60%
+Norfolk,2016,CTAS 2,13,0.85,89.60%
+Norfolk,2016,CTAS 3,13,0.85,86.90%
+Norfolk,2016,CTAS 4,20,0.9,96.70%
+Norfolk,2016,CTAS 5,30,0.9,100.00%
+Northumberland,2016,SCA,6,0.45,40.00%
+Northumberland,2016,CTAS 1,8,0.55,52.00%
+Northumberland,2016,CTAS 2,10,0.65,60.40%
+Northumberland,2016,CTAS 3,10,0.65,65.10%
+Northumberland,2016,CTAS 4,10,0.65,69.50%
+Northumberland,2016,CTAS 5,10,0.65,65.70%
+Oneida Nation of the Thames,2016,SCA,6,0.5,100.00%
+Oneida Nation of the Thames,2016,CTAS 1,8,0.5,80.00%
+Oneida Nation of the Thames,2016,CTAS 2,14,0.8,97.00%
+Oneida Nation of the Thames,2016,CTAS 3,18,0.8,93.00%
+Oneida Nation of the Thames,2016,CTAS 4,18,0.8,98.00%
+Oneida Nation of the Thames,2016,CTAS 5,18,0.8,99.00%
+Ottawa,2016,SCA,6,0.65,69.30%
+Ottawa,2016,CTAS 1,8,0.75,73.20%
+Ottawa,2016,CTAS 2,10,0.75,78.60%
+Ottawa,2016,CTAS 3,15,0.75,90.90%
+Ottawa,2016,CTAS 4,20,0.75,95.60%
+Ottawa,2016,CTAS 5,25,0.75,97.50%
+Oxford,2016,SCA,6,,51.60%
+Oxford,2016,CTAS 1,8,0.7,76.70%
+Oxford,2016,CTAS 2,10,0.8,81.90%
+Oxford,2016,CTAS 3,15,0.9,93.10%
+Oxford,2016,CTAS 4,15,0.8,92.40%
+Oxford,2016,CTAS 5,15,0.8,91.30%
+Parry Sound,2016,SCA,6,0.35,43.00%
+Parry Sound,2016,CTAS 1,8,0.35,34.00%
+Parry Sound,2016,CTAS 2,11,0.5,54.00%
+Parry Sound,2016,CTAS 3,12,0.55,57.00%
+Parry Sound,2016,CTAS 4,13,0.6,63.00%
+Parry Sound,2016,CTAS 5,15,0.75,70.00%
+Peel,2016,SCA,6,0.7,71.00%
+Peel,2016,CTAS 1,8,0.75,76.00%
+Peel,2016,CTAS 2,10,0.9,89.00%
+Peel,2016,CTAS 3,13,0.9,97.00%
+Peel,2016,CTAS 4,14,0.9,97.00%
+Peel,2016,CTAS 5,14,0.9,97.00%
+Perth,2016,SCA,6,0.51,51.00%
+Perth,2016,CTAS 1,8,0.7,61.00%
+Perth,2016,CTAS 2,16,0.75,93.00%
+Perth,2016,CTAS 3,16,0.75,92.00%
+Perth,2016,CTAS 4,16,0.75,93.00%
+Perth,2016,CTAS 5,30,0.75,100.00%
+Peterborough,2016,SCA,6,0.5,59.60%
+Peterborough,2016,CTAS 1,8,0.66,71.30%
+Peterborough,2016,CTAS 2,10,0.65,76.10%
+Peterborough,2016,CTAS 3,10,0.65,72.50%
+Peterborough,2016,CTAS 4,10,0.65,70.20%
+Peterborough,2016,CTAS 5,10,0.65,68.20%
+Prescott and Russell,2016,SCA,6,0.3,37.00%
+Prescott and Russell,2016,CTAS 1,8,0.45,52.00%
+Prescott and Russell,2016,CTAS 2,15,0.9,92.00%
+Prescott and Russell,2016,CTAS 3,15,0.9,89.00%
+Prescott and Russell,2016,CTAS 4,15,0.9,86.00%
+Prescott and Russell,2016,CTAS 5,15,0.9,89.00%
+Prince Edward,2016,SCA,6,0.35,39.00%
+Prince Edward,2016,CTAS 1,8,0.5,60.00%
+Prince Edward,2016,CTAS 2,10,0.65,69.00%
+Prince Edward,2016,CTAS 3,15,0.65,84.00%
+Prince Edward,2016,CTAS 4,20,0.65,93.00%
+Prince Edward,2016,CTAS 5,25,0.65,96.00%
+Rainy River ,2016,SCA,6,0.45,30.80%
+Rainy River ,2016,CTAS 1,8,0.6,63.00%
+Rainy River ,2016,CTAS 2,10,0.65,74.50%
+Rainy River ,2016,CTAS 3,15,0.65,77.20%
+Rainy River ,2016,CTAS 4,30,0.65,88.90%
+Rainy River ,2016,CTAS 5,30,0.75,89.20%
+Renfrew,2016,SCA,6,0.35,43.00%
+Renfrew,2016,CTAS 1,8,0.55,60.00%
+Renfrew,2016,CTAS 2,10,0.65,67.00%
+Renfrew,2016,CTAS 3,10,0.65,71.00%
+Renfrew,2016,CTAS 4,10,0.65,75.00%
+Renfrew,2016,CTAS 5,10,0.65,68.00%
+Sault Ste. Marie,2016,SCA,6,0.6,74.00%
+Sault Ste. Marie,2016,CTAS 1,8,0.8,70.00%
+Sault Ste. Marie,2016,CTAS 2,10,0.8,88.00%
+Sault Ste. Marie,2016,CTAS 3,10,0.8,84.00%
+Sault Ste. Marie,2016,CTAS 4,15,0.9,97.00%
+Sault Ste. Marie,2016,CTAS 5,15,0.9,97.00%
+Simcoe,2016,SCA,6,0.5,55.00%
+Simcoe,2016,CTAS 1,8,0.5,72.50%
+Simcoe,2016,CTAS 2,10,0.7,79.40%
+Simcoe,2016,CTAS 3,15,0.85,91.20%
+Simcoe,2016,CTAS 4,20,0.9,96.00%
+Simcoe,2016,CTAS 5,25,0.9,98.50%
+Six Nations of the Grand River,2016,SCA,6,0.25,No data available
+Six Nations of the Grand River,2016,CTAS 1,8,0.5,40.00%
+Six Nations of the Grand River,2016,CTAS 2,13,0.8,91.60%
+Six Nations of the Grand River,2016,CTAS 3,15,0.8,97.10%
+Six Nations of the Grand River,2016,CTAS 4,15,0.8,96.80%
+Six Nations of the Grand River,2016,CTAS 5,15,0.8,96.40%
+Sudbury,2016,SCA,6,0.7,70.00%
+Sudbury,2016,CTAS 1,8,0.8,78.00%
+Sudbury,2016,CTAS 2,10,0.85,85.00%
+Sudbury,2016,CTAS 3,15,0.85,97.00%
+Sudbury,2016,CTAS 4,15,0.85,98.00%
+Sudbury,2016,CTAS 5,15,0.85,98.00%
+Thunder Bay (District),2016,SCA,6,0.6,67.00%
+Thunder Bay (District),2016,CTAS 1,8,0.7,76.00%
+Thunder Bay (District),2016,CTAS 2,17,0.9,93.00%
+Thunder Bay (District),2016,CTAS 3,18,0.9,94.00%
+Thunder Bay (District),2016,CTAS 4,18,0.9,95.00%
+Thunder Bay (District),2016,CTAS 5,21,0.9,95.00%
+Timiskaming (Urban),2016,SCA,6,0.35,40.00%
+Timiskaming (Urban),2016,CTAS 1,8,0.5,52.00%
+Timiskaming (Urban),2016,CTAS 2,10,0.65,66.00%
+Timiskaming (Urban),2016,CTAS 3,12,0.75,77.00%
+Timiskaming (Urban),2016,CTAS 4,15,0.8,84.00%
+Timiskaming (Urban),2016,CTAS 5,20,0.9,91.00%
+Toronto,2016,SCA,6,0.75,87.50%
+Toronto,2016,CTAS 1,8,0.75,78.90%
+Toronto,2016,CTAS 2,10,0.75,92.70%
+Toronto,2016,CTAS 3,15,0.75,87.10%
+Toronto,2016,CTAS 4,20,0.75,94.20%
+Toronto,2016,CTAS 5,25,0.75,98.10%
+Waterloo,2016,SCA,6,0.5,40.00%
+Waterloo,2016,CTAS 1,8,0.7,72.00%
+Waterloo,2016,CTAS 2,10,0.8,79.00%
+Waterloo,2016,CTAS 3,11,0.8,79.00%
+Waterloo,2016,CTAS 4,12,0.8,81.00%
+Waterloo,2016,CTAS 5,12,0.8,78.00%
+Weeneebayko Area Health Authority,2016,SCA,6,0.95,75.00%
+Weeneebayko Area Health Authority,2016,CTAS 1,8,0.95,88.90%
+Weeneebayko Area Health Authority,2016,CTAS 2,10,0.95,85.60%
+Weeneebayko Area Health Authority,2016,CTAS 3,10,0.95,87.90%
+Weeneebayko Area Health Authority,2016,CTAS 4,10,0.95,86.50%
+Weeneebayko Area Health Authority,2016,CTAS 5,10,0.95,88.90%
+York Region,2016,SCA,6,0.6,70.00%
+York Region,2016,CTAS 1,8,0.75,80.00%
+York Region,2016,CTAS 2,10,0.8,84.00%
+York Region,2016,CTAS 3,15,0.9,92.00%
+York Region,2016,CTAS 4,20,0.9,96.00%
+York Region,2016,CTAS 5,25,0.9,98.00%
+Algoma,2015,SCA,6,0.35,48.00%
+Algoma,2015,CTAS 1,8,0.5,52.00%
+Algoma,2015,CTAS 2,17,0.75,82.00%
+Algoma,2015,CTAS 3,17,0.75,83.00%
+Algoma,2015,CTAS 4,17,0.75,86.00%
+Algoma,2015,CTAS 5,17,0.75,86.00%
+Beausoleil First Nation,2015,SCA,6,0.9,No data available
+Beausoleil First Nation,2015,CTAS 1,8,0.9,100.00%
+Beausoleil First Nation,2015,CTAS 2,8,0.75,76.47%
+Beausoleil First Nation,2015,CTAS 3,15,0.75,87.82%
+Beausoleil First Nation,2015,CTAS 4,30,0.85,89.29%
+Beausoleil First Nation,2015,CTAS 5,30,0.9,100.00%
+Brant,2015,SCA,6,0.35,38.00%
+Brant,2015,CTAS 1,8,0.65,68.00%
+Brant,2015,CTAS 2,15,0.9,95.00%
+Brant,2015,CTAS 3,15,0.9,94.00%
+Brant,2015,CTAS 4,15,0.9,93.00%
+Brant,2015,CTAS 5,15,0.9,92.00%
+Bruce,2015,SCA,6,0.35,36.10%
+Bruce,2015,CTAS 1,8,0.5,45.10%
+Bruce,2015,CTAS 2,10,0.55,52.30%
+Bruce,2015,CTAS 3,15,0.7,71.80%
+Bruce,2015,CTAS 4,20,0.85,83.80%
+Bruce,2015,CTAS 5,25,0.9,92.90%
+Chatham-Kent,2015,SCA,6,0.45,45.33%
+Chatham-Kent,2015,CTAS 1,8,0.6,59.30%
+Chatham-Kent,2015,CTAS 2,12,0.8,83.10%
+Chatham-Kent,2015,CTAS 3,15,0.9,87.74%
+Chatham-Kent,2015,CTAS 4,30,0.95,99.30%
+Chatham-Kent,2015,CTAS 5,30,0.95,99.29%
+Chippewas of Rama First Nation,2015,SCA,6,0.9,No data available
+Chippewas of Rama First Nation,2015,CTAS 1,8,0.75,83.33%
+Chippewas of Rama First Nation,2015,CTAS 2,10,0.75,90.82%
+Chippewas of Rama First Nation,2015,CTAS 3,15,0.75,94.89%
+Chippewas of Rama First Nation,2015,CTAS 4,20,0.75,100.00%
+Chippewas of Rama First Nation,2015,CTAS 5,25,0.75,100.00%
+Cochrane,2015,SCA,6,0.5,55.77%
+Cochrane,2015,CTAS 1,8,0.6,71.88%
+Cochrane,2015,CTAS 2,10,0.75,78.69%
+Cochrane,2015,CTAS 3,15,0.75,88.99%
+Cochrane,2015,CTAS 4,20,0.75,94.77%
+Cochrane,2015,CTAS 5,30,0.75,96.63%
+Cornwall,2015,SCA,6,0.55,41.00%
+Cornwall,2015,CTAS 1,8,0.68,62.00%
+Cornwall,2015,CTAS 2,10,0.65,67.00%
+Cornwall,2015,CTAS 3,10,0.65,64.00%
+Cornwall,2015,CTAS 4,10,0.65,65.00%
+Cornwall,2015,CTAS 5,10,0.65,59.00%
+Dufferin,2015,SCA,6,0.35,25.00%
+Dufferin,2015,CTAS 1,8,0.6,66.67%
+Dufferin,2015,CTAS 2,15,0.9,95.19%
+Dufferin,2015,CTAS 3,30,0.9,99.94%
+Dufferin,2015,CTAS 4,30,0.9,99.19%
+Dufferin,2015,CTAS 5,30,0.9,99.66%
+Durham,2015,SCA,6,0.6,66.55%
+Durham,2015,CTAS 1,8,0.75,78.62%
+Durham,2015,CTAS 2,10,0.75,88.46%
+Durham,2015,CTAS 3,15,0.75,95.38%
+Durham,2015,CTAS 4,20,0.75,98.37%
+Durham,2015,CTAS 5,25,0.75,99.36%
+Elgin,2015,SCA,6,0.45,60.00%
+Elgin,2015,CTAS 1,8,0.6,74.00%
+Elgin,2015,CTAS 2,10,0.75,82.00%
+Elgin,2015,CTAS 3,14,0.85,92.00%
+Elgin,2015,CTAS 4,20,0.9,98.00%
+Elgin,2015,CTAS 5,20,0.9,98.00%
+Essex,2015,SCA,6,0.55,54.00%
+Essex,2015,CTAS 1,8,0.75,75.00%
+Essex,2015,CTAS 2,10,0.9,86.00%
+Essex,2015,CTAS 3,12,0.9,87.00%
+Essex,2015,CTAS 4,14,0.9,92.00%
+Essex,2015,CTAS 5,14,0.9,91.00%
+Frontenac,2015,SCA,6,0.48,49.35%
+Frontenac,2015,CTAS 1,8,0.68,68.29%
+Frontenac,2015,CTAS 2,10,0.65,80.63%
+Frontenac,2015,CTAS 3,10,0.65,79.60%
+Frontenac,2015,CTAS 4,10,0.65,79.77%
+Frontenac,2015,CTAS 5,10,0.65,80.43%
+Grey,2015,SCA,6,0.4,45.45%
+Grey,2015,CTAS 1,8,0.5,60.96%
+Grey,2015,CTAS 2,15,0.9,90.46%
+Grey,2015,CTAS 3,30,0.9,99.95%
+Grey,2015,CTAS 4,30,0.9,100.00%
+Grey,2015,CTAS 5,30,0.9,99.59%
+Guelph,2015,SCA,6,0.65,59.80%
+Guelph,2015,CTAS 1,8,0.65,61.74%
+Guelph,2015,CTAS 2,10,0.75,74.57%
+Guelph,2015,CTAS 3,15,0.9,89.90%
+Guelph,2015,CTAS 4,15,0.9,87.22%
+Guelph,2015,CTAS 5,20,0.9,95.21%
+Haldimand,2015,SCA,6,0.4,45.00%
+Haldimand,2015,CTAS 1,8,0.5,49.28%
+Haldimand,2015,CTAS 2,17,0.9,91.48%
+Haldimand,2015,CTAS 3,17,0.9,90.59%
+Haldimand,2015,CTAS 4,20,0.9,95.88%
+Haldimand,2015,CTAS 5,20,0.9,95.22%
+Haliburton,2015,SCA,6,0.2,20.00%
+Haliburton,2015,CTAS 1,8,0.3,30.00%
+Haliburton,2015,CTAS 2,15,0.65,69.00%
+Haliburton,2015,CTAS 3,15,0.65,63.00%
+Haliburton,2015,CTAS 4,15,0.65,67.00%
+Haliburton,2015,CTAS 5,15,0.65,66.00%
+Halton,2015,SCA,6,0.55,71.00%
+Halton,2015,CTAS 1,8,0.75,76.00%
+Halton,2015,CTAS 2,10,0.75,86.00%
+Halton,2015,CTAS 3,15,0.75,93.00%
+Halton,2015,CTAS 4,20,0.75,98.00%
+Halton,2015,CTAS 5,25,0.75,99.00%
+Hamilton,2015,SCA,6,0.75,75.00%
+Hamilton,2015,CTAS 1,8,0.75,78.00%
+Hamilton,2015,CTAS 2,10,0.75,81.00%
+Hamilton,2015,CTAS 3,15,0.75,89.00%
+Hamilton,2015,CTAS 4,20,0.75,94.00%
+Hamilton,2015,CTAS 5,25,0.75,97.00%
+Hastings,2015,SCA,6,0.45,43.00%
+Hastings,2015,CTAS 1,8,0.55,66.00%
+Hastings,2015,CTAS 2,10,0.65,77.00%
+Hastings,2015,CTAS 3,15,0.65,89.00%
+Hastings,2015,CTAS 4,20,0.65,94.00%
+Hastings,2015,CTAS 5,25,0.65,98.00%
+Huron,2015,SCA,6,0.4,9.52%
+Huron,2015,CTAS 1,8,0.4,45.45%
+Huron,2015,CTAS 2,17,0.65,90.72%
+Huron,2015,CTAS 3,17,0.5,89.49%
+Huron,2015,CTAS 4,30,0.65,98.08%
+Huron,2015,CTAS 5,30,0.5,100.00%
+Kawartha Lakes,2015,SCA,6,0.3,46.67%
+Kawartha Lakes,2015,CTAS 1,8,0.5,59.60%
+Kawartha Lakes,2015,CTAS 2,10,0.6,70.09%
+Kawartha Lakes,2015,CTAS 3,20,0.75,84.90%
+Kawartha Lakes,2015,CTAS 4,25,0.75,93.01%
+Kawartha Lakes,2015,CTAS 5,30,0.75,92.61%
+Kenora,2015,SCA,6,0.3,41.30%
+Kenora,2015,CTAS 1,8,0.4,52.40%
+Kenora,2015,CTAS 2,15,0.7,74.90%
+Kenora,2015,CTAS 3,15,0.75,73.90%
+Kenora,2015,CTAS 4,20,0.75,79.10%
+Kenora,2015,CTAS 5,25,0.75,82.80%
+Lambton (Rural),2015,SCA,6,0.45,61.00%
+Lambton (Rural),2015,CTAS 1,8,0.6,77.00%
+Lambton (Rural),2015,CTAS 2,10,0.7,80.00%
+Lambton (Rural),2015,CTAS 3,10,0.65,81.00%
+Lambton (Rural),2015,CTAS 4,12,0.8,88.00%
+Lambton (Rural),2015,CTAS 5,15,0.9,94.00%
+Lambton (Urban),2015,SCA,6,0.6,61.00%
+Lambton (Urban),2015,CTAS 1,8,0.85,77.00%
+Lambton (Urban),2015,CTAS 2,10,0.9,85.00%
+Lambton (Urban),2015,CTAS 3,10,0.85,81.00%
+Lambton (Urban),2015,CTAS 4,12,0.9,88.00%
+Lambton (Urban),2015,CTAS 5,15,0.95,94.00%
+Lanark,2015,SCA,6,0.55,46.00%
+Lanark,2015,CTAS 1,8,0.55,67.00%
+Lanark,2015,CTAS 2,10,0.55,70.00%
+Lanark,2015,CTAS 3,10,0.55,70.00%
+Lanark,2015,CTAS 4,10,0.55,72.00%
+Lanark,2015,CTAS 5,10,0.55,76.00%
+Leeds and Grenville,2015,SCA,6,0.3,33.33%
+Leeds and Grenville,2015,CTAS 1,8,0.45,43.62%
+Leeds and Grenville,2015,CTAS 2,10,0.6,60.90%
+Leeds and Grenville,2015,CTAS 3,15,0.65,70.80%
+Leeds and Grenville,2015,CTAS 4,20,0.65,90.31%
+Leeds and Grenville,2015,CTAS 5,30,0.65,98.82%
+Lennox and Addington,2015,SCA,6,,36.36%
+Lennox and Addington,2015,CTAS 1,8,0.5,42.66%
+Lennox and Addington,2015,CTAS 2,10,0.6,54.81%
+Lennox and Addington,2015,CTAS 3,15,0.6,74.77%
+Lennox and Addington,2015,CTAS 4,20,0.6,87.60%
+Lennox and Addington,2015,CTAS 5,25,0.6,93.44%
+Manitoulin-Sudbury,2015,SCA,6,0.2,32.10%
+Manitoulin-Sudbury,2015,CTAS 1,8,0.25,35.70%
+Manitoulin-Sudbury,2015,CTAS 2,25,0.8,86.10%
+Manitoulin-Sudbury,2015,CTAS 3,25,0.8,89.30%
+Manitoulin-Sudbury,2015,CTAS 4,25,0.8,88.90%
+Manitoulin-Sudbury,2015,CTAS 5,25,0.8,88.90%
+Middlesex,2015,SCA,6,0.5,78.82%
+Middlesex,2015,CTAS 1,8,0.5,83.78%
+Middlesex,2015,CTAS 2,8,0.5,75.79%
+Middlesex,2015,CTAS 3,8,0.5,65.09%
+Middlesex,2015,CTAS 4,12,0.5,86.77%
+Middlesex,2015,CTAS 5,12,0.5,85.07%
+Muskoka,2015,SCA,6,0.25,35.50%
+Muskoka,2015,CTAS 1,8,0.45,50.00%
+Muskoka,2015,CTAS 2,14,0.75,79.00%
+Muskoka,2015,CTAS 3,14,0.75,81.00%
+Muskoka,2015,CTAS 4,16,0.75,87.00%
+Muskoka,2015,CTAS 5,16,0.75,82.00%
+Naotkamegwanning First Nations (Whitefish Bay),2015,SCA,6,0.45,No data available
+Naotkamegwanning First Nations (Whitefish Bay),2015,CTAS 1,8,0.45,50.00%
+Naotkamegwanning First Nations (Whitefish Bay),2015,CTAS 2,12,0.6,83.33%
+Naotkamegwanning First Nations (Whitefish Bay),2015,CTAS 3,12,0.6,76.06%
+Naotkamegwanning First Nations (Whitefish Bay),2015,CTAS 4,12,0.6,87.50%
+Naotkamegwanning First Nations (Whitefish Bay),2015,CTAS 5,12,0.6,87.94%
+Niagara,2015,SCA,6,0.55,59.00%
+Niagara,2015,CTAS 1,8,0.8,76.10%
+Niagara,2015,CTAS 2,11,0.9,83.90%
+Niagara,2015,CTAS 3,15,0.9,89.90%
+Niagara,2015,CTAS 4,20,0.9,94.20%
+Niagara,2015,CTAS 5,30,0.9,99.40%
+Nipissing,2015,SCA,6,0.4,46.77%
+Nipissing,2015,CTAS 1,8,0.7,61.58%
+Nipissing,2015,CTAS 2,,0.9,87.74%
+Nipissing,2015,CTAS 3,,0.9,88.63%
+Nipissing,2015,CTAS 4,,0.9,90.74%
+Nipissing,2015,CTAS 5,,0.9,91.86%
+Norfolk,2015,SCA,6,0.5,62.50%
+Norfolk,2015,CTAS 1,8,0.5,70.42%
+Norfolk,2015,CTAS 2,13,0.9,89.31%
+Norfolk,2015,CTAS 3,13,0.9,85.50%
+Norfolk,2015,CTAS 4,20,0.9,97.08%
+Norfolk,2015,CTAS 5,30,0.9,100.00%
+Northumberland,2015,SCA,6,0.45,40.00%
+Northumberland,2015,CTAS 1,8,0.55,58.00%
+Northumberland,2015,CTAS 2,10,0.65,58.86%
+Northumberland,2015,CTAS 3,10,0.65,62.00%
+Northumberland,2015,CTAS 4,10,0.65,63.79%
+Northumberland,2015,CTAS 5,10,0.65,57.46%
+Oneida Nation of the Thames,2015,SCA,6,0.5,66.00%
+Oneida Nation of the Thames,2015,CTAS 1,8,0.5,75.00%
+Oneida Nation of the Thames,2015,CTAS 2,14,0.8,93.00%
+Oneida Nation of the Thames,2015,CTAS 3,18,0.8,97.00%
+Oneida Nation of the Thames,2015,CTAS 4,18,0.8,100.00%
+Oneida Nation of the Thames,2015,CTAS 5,18,0.8,100.00%
+Ottawa,2015,SCA,6,0.65,63.70%
+Ottawa,2015,CTAS 1,8,0.75,73.00%
+Ottawa,2015,CTAS 2,10,0.75,81.00%
+Ottawa,2015,CTAS 3,15,0.75,91.80%
+Ottawa,2015,CTAS 4,20,0.75,96.40%
+Ottawa,2015,CTAS 5,25,0.75,97.60%
+Oxford,2015,SCA,6,,46.50%
+Oxford,2015,CTAS 1,8,0.7,73.10%
+Oxford,2015,CTAS 2,10,0.8,80.70%
+Oxford,2015,CTAS 3,15,0.9,93.40%
+Oxford,2015,CTAS 4,15,0.8,93.20%
+Oxford,2015,CTAS 5,15,0.8,92.80%
+Parry Sound,2015,SCA,6,0.4,15.00%
+Parry Sound,2015,CTAS 1,8,0.33,30.00%
+Parry Sound,2015,CTAS 2,11,0.45,55.00%
+Parry Sound,2015,CTAS 3,12,0.5,55.00%
+Parry Sound,2015,CTAS 4,13,0.5,65.00%
+Parry Sound,2015,CTAS 5,15,0.75,69.00%
+Peel,2015,SCA,6,0.7,77.00%
+Peel,2015,CTAS 1,8,0.75,74.00%
+Peel,2015,CTAS 2,10,0.9,89.00%
+Peel,2015,CTAS 3,13,0.9,97.00%
+Peel,2015,CTAS 4,14,0.9,97.00%
+Peel,2015,CTAS 5,14,0.9,97.00%
+Perth,2015,SCA,6,0.51,47.00%
+Perth,2015,CTAS 1,8,0.7,61.00%
+Perth,2015,CTAS 2,16,0.75,95.00%
+Perth,2015,CTAS 3,16,0.75,93.00%
+Perth,2015,CTAS 4,16,0.75,93.00%
+Perth,2015,CTAS 5,30,0.75,99.00%
+Peterborough,2015,SCA,6,0.5,50.50%
+Peterborough,2015,CTAS 1,8,0.66,63.50%
+Peterborough,2015,CTAS 2,10,0.65,75.20%
+Peterborough,2015,CTAS 3,10,0.65,70.20%
+Peterborough,2015,CTAS 4,10,0.65,72.40%
+Peterborough,2015,CTAS 5,10,0.65,70.50%
+Prescott and Russell,2015,SCA,6,0.3,42.00%
+Prescott and Russell,2015,CTAS 1,8,0.45,50.00%
+Prescott and Russell,2015,CTAS 2,15,0.9,91.00%
+Prescott and Russell,2015,CTAS 3,15,0.9,88.00%
+Prescott and Russell,2015,CTAS 4,15,0.9,88.00%
+Prescott and Russell,2015,CTAS 5,15,0.9,88.00%
+Prince Edward,2015,SCA,6,0.45,24.00%
+Prince Edward,2015,CTAS 1,8,0.55,45.00%
+Prince Edward,2015,CTAS 2,10,0.65,52.00%
+Prince Edward,2015,CTAS 3,15,0.65,71.00%
+Prince Edward,2015,CTAS 4,20,0.65,84.00%
+Prince Edward,2015,CTAS 5,25,0.65,96.00%
+Rainy River ,2015,SCA,6,0.45,62.50%
+Rainy River ,2015,CTAS 1,8,0.6,63.64%
+Rainy River ,2015,CTAS 2,10,0.65,67.28%
+Rainy River ,2015,CTAS 3,15,0.65,81.83%
+Rainy River ,2015,CTAS 4,30,0.65,89.20%
+Rainy River ,2015,CTAS 5,30,0.75,90.81%
+Renfrew,2015,SCA,6,0.35,44.18%
+Renfrew,2015,CTAS 1,8,0.55,56.18%
+Renfrew,2015,CTAS 2,10,0.65,68.28%
+Renfrew,2015,CTAS 3,10,0.65,66.17%
+Renfrew,2015,CTAS 4,10,0.65,69.48%
+Renfrew,2015,CTAS 5,10,0.65,70.01%
+Sault Ste. Marie,2015,SCA,6,0.5,63.00%
+Sault Ste. Marie,2015,CTAS 1,8,0.7,74.00%
+Sault Ste. Marie,2015,CTAS 2,10,0.75,84.00%
+Sault Ste. Marie,2015,CTAS 3,15,0.8,95.00%
+Sault Ste. Marie,2015,CTAS 4,25,0.8,99.00%
+Sault Ste. Marie,2015,CTAS 5,30,0.8,100.00%
+Simcoe,2015,SCA,6,0.5,51.00%
+Simcoe,2015,CTAS 1,8,0.5,65.30%
+Simcoe,2015,CTAS 2,10,0.7,70.00%
+Simcoe,2015,CTAS 3,15,0.85,89.00%
+Simcoe,2015,CTAS 4,20,0.9,96.00%
+Simcoe,2015,CTAS 5,25,0.9,97.00%
+Six Nations of the Grand River,2015,SCA,6,0.75,20.00%
+Six Nations of the Grand River,2015,CTAS 1,8,0.8,37.50%
+Six Nations of the Grand River,2015,CTAS 2,12,0.8,84.40%
+Six Nations of the Grand River,2015,CTAS 3,15,0.8,88.38%
+Six Nations of the Grand River,2015,CTAS 4,15,0.8,88.99%
+Six Nations of the Grand River,2015,CTAS 5,15,0.8,82.69%
+Sudbury,2015,SCA,6,0.7,73.00%
+Sudbury,2015,CTAS 1,8,0.8,81.00%
+Sudbury,2015,CTAS 2,10,0.85,86.00%
+Sudbury,2015,CTAS 3,15,0.85,97.00%
+Sudbury,2015,CTAS 4,15,0.85,98.00%
+Sudbury,2015,CTAS 5,15,0.85,97.00%
+Thunder Bay (City),2015,SCA,6,0.5,72.00%
+Thunder Bay (City),2015,CTAS 1,8,0.7,79.00%
+Thunder Bay (City),2015,CTAS 2,15,0.9,95.70%
+Thunder Bay (City),2015,CTAS 3,15,0.9,94.30%
+Thunder Bay (City),2015,CTAS 4,20,0.9,98.60%
+Thunder Bay (City),2015,CTAS 5,20,0.9,97.70%
+Thunder Bay (District),2015,SCA,6,0.4,11.54%
+Thunder Bay (District),2015,CTAS 1,8,0.6,45.65%
+Thunder Bay (District),2015,CTAS 2,25,0.9,85.38%
+Thunder Bay (District),2015,CTAS 3,25,0.9,84.90%
+Thunder Bay (District),2015,CTAS 4,30,0.9,92.14%
+Thunder Bay (District),2015,CTAS 5,40,0.9,94.22%
+Timiskaming (Urban),2015,SCA,6,0.35,45.00%
+Timiskaming (Urban),2015,CTAS 1,8,0.5,61.00%
+Timiskaming (Urban),2015,CTAS 2,10,0.7,67.00%
+Timiskaming (Urban),2015,CTAS 3,12,0.8,76.00%
+Timiskaming (Urban),2015,CTAS 4,15,0.8,84.00%
+Timiskaming (Urban),2015,CTAS 5,20,0.9,91.00%
+Toronto,2015,SCA,6,0.6,88.50%
+Toronto,2015,CTAS 1,8,0.75,79.80%
+Toronto,2015,CTAS 2,10,0.75,90.70%
+Toronto,2015,CTAS 3,15,0.75,86.70%
+Toronto,2015,CTAS 4,20,0.75,93.90%
+Toronto,2015,CTAS 5,25,0.75,98.00%
+Waterloo,2015,SCA,6,0.5,38.00%
+Waterloo,2015,CTAS 1,8,0.7,68.00%
+Waterloo,2015,CTAS 2,10,0.8,78.00%
+Waterloo,2015,CTAS 3,11,0.8,78.00%
+Waterloo,2015,CTAS 4,12,0.8,80.00%
+Waterloo,2015,CTAS 5,12,0.8,79.00%
+Weeneebayko Area Health Authority,2015,SCA,6,0.95,100.00%
+Weeneebayko Area Health Authority,2015,CTAS 1,8,0.95,88.24%
+Weeneebayko Area Health Authority,2015,CTAS 2,10,0.95,86.61%
+Weeneebayko Area Health Authority,2015,CTAS 3,10,0.95,85.21%
+Weeneebayko Area Health Authority,2015,CTAS 4,10,0.95,75.24%
+Weeneebayko Area Health Authority,2015,CTAS 5,10,0.95,81.25%
+York Region,2015,SCA,6,0.6,66.00%
+York Region,2015,CTAS 1,8,0.75,79.00%
+York Region,2015,CTAS 2,10,0.8,87.00%
+York Region,2015,CTAS 3,15,0.9,98.00%
+York Region,2015,CTAS 4,20,0.9,99.00%
+York Region,2015,CTAS 5,25,0.9,100.00%
+Algoma,2014,SCA,6,0.35,63.00%
+Algoma,2014,CTAS 1,8,0.5,67.90%
+Algoma,2014,CTAS 2,17,0.75,80.10%
+Algoma,2014,CTAS 3,17,0.75,80.70%
+Algoma,2014,CTAS 4,17,0.75,86.50%
+Algoma,2014,CTAS 5,17,0.75,83.10%
+Beausoleil First Nation,2014,SCA,6,0.9,No data available
+Beausoleil First Nation,2014,CTAS 1,8,0.9,50.00%
+Beausoleil First Nation,2014,CTAS 2,8,0.75,82.54%
+Beausoleil First Nation,2014,CTAS 3,15,0.75,85.29%
+Beausoleil First Nation,2014,CTAS 4,30,0.85,92.65%
+Beausoleil First Nation,2014,CTAS 5,30,0.9,No data available
+Brant,2014,SCA,6,0.35,39.00%
+Brant,2014,CTAS 1,8,0.65,66.00%
+Brant,2014,CTAS 2,15,0.9,95.00%
+Brant,2014,CTAS 3,15,0.9,95.00%
+Brant,2014,CTAS 4,15,0.9,92.00%
+Brant,2014,CTAS 5,15,0.9,93.00%
+Bruce,2014,SCA,6,0.4,38.50%
+Bruce,2014,CTAS 1,8,0.5,46.60%
+Bruce,2014,CTAS 2,10,0.55,51.20%
+Bruce,2014,CTAS 3,15,0.7,70.00%
+Bruce,2014,CTAS 4,20,0.75,86.70%
+Bruce,2014,CTAS 5,25,0.75,93.00%
+Chatham-Kent,2014,SCA,6,0.45,52.00%
+Chatham-Kent,2014,CTAS 1,8,0.6,71.00%
+Chatham-Kent,2014,CTAS 2,12,0.8,83.00%
+Chatham-Kent,2014,CTAS 3,15,0.9,86.00%
+Chatham-Kent,2014,CTAS 4,30,0.95,99.00%
+Chatham-Kent,2014,CTAS 5,30,0.95,99.00%
+Chippewas of Rama First Nation,2014,SCA,6,0.9,100.00%
+Chippewas of Rama First Nation,2014,CTAS 1,8,0.75,66.67%
+Chippewas of Rama First Nation,2014,CTAS 2,10,0.75,87.14%
+Chippewas of Rama First Nation,2014,CTAS 3,15,0.75,90.32%
+Chippewas of Rama First Nation,2014,CTAS 4,20,0.75,100.00%
+Chippewas of Rama First Nation,2014,CTAS 5,25,0.75,100.00%
+Cochrane,2014,SCA,6,0.5,56.86%
+Cochrane,2014,CTAS 1,8,0.6,75.00%
+Cochrane,2014,CTAS 2,10,0.75,79.86%
+Cochrane,2014,CTAS 3,15,0.75,87.80%
+Cochrane,2014,CTAS 4,20,0.75,94.44%
+Cochrane,2014,CTAS 5,30,0.75,95.19%
+Cornwall,2014,SCA,6,0.55,43.00%
+Cornwall,2014,CTAS 1,8,0.68,60.00%
+Cornwall,2014,CTAS 2,10,0.65,67.00%
+Cornwall,2014,CTAS 3,10,0.65,66.00%
+Cornwall,2014,CTAS 4,10,0.65,65.00%
+Cornwall,2014,CTAS 5,10,0.65,72.00%
+Dufferin,2014,SCA,6,0.35,40.74%
+Dufferin,2014,CTAS 1,8,0.6,67.65%
+Dufferin,2014,CTAS 2,15,0.9,91.47%
+Dufferin,2014,CTAS 3,30,0.9,99.53%
+Dufferin,2014,CTAS 4,30,0.9,98.99%
+Dufferin,2014,CTAS 5,30,0.9,100.00%
+Durham,2014,SCA,6,0.6,63.22%
+Durham,2014,CTAS 1,8,0.75,76.50%
+Durham,2014,CTAS 2,10,0.75,88.98%
+Durham,2014,CTAS 3,15,0.75,95.40%
+Durham,2014,CTAS 4,20,0.75,98.79%
+Durham,2014,CTAS 5,25,0.75,99.46%
+Elgin,2014,SCA,6,0.45,49.00%
+Elgin,2014,CTAS 1,8,0.6,67.00%
+Elgin,2014,CTAS 2,10,0.75,84.00%
+Elgin,2014,CTAS 3,14,0.85,91.00%
+Elgin,2014,CTAS 4,20,0.9,96.00%
+Elgin,2014,CTAS 5,20,0.9,96.00%
+Essex,2014,SCA,6,0.55,58.47%
+Essex,2014,CTAS 1,8,0.75,76.58%
+Essex,2014,CTAS 2,10,0.9,86.36%
+Essex,2014,CTAS 3,12,0.9,87.86%
+Essex,2014,CTAS 4,14,0.9,92.22%
+Essex,2014,CTAS 5,14,0.9,92.50%
+Frontenac,2014,SCA,6,0.48,51.92%
+Frontenac,2014,CTAS 1,8,0.68,71.07%
+Frontenac,2014,CTAS 2,10,0.65,81.08%
+Frontenac,2014,CTAS 3,10,0.65,79.46%
+Frontenac,2014,CTAS 4,10,0.65,79.02%
+Frontenac,2014,CTAS 5,10,0.65,78.78%
+Grey,2014,SCA,6,0.4,56.00%
+Grey,2014,CTAS 1,8,0.5,66.89%
+Grey,2014,CTAS 2,15,0.9,90.13%
+Grey,2014,CTAS 3,30,0.9,99.74%
+Grey,2014,CTAS 4,30,0.9,98.83%
+Grey,2014,CTAS 5,30,0.9,99.54%
+Guelph,2014,SCA,6,0.65,55.70%
+Guelph,2014,CTAS 1,8,0.65,57.29%
+Guelph,2014,CTAS 2,10,0.75,70.49%
+Guelph,2014,CTAS 3,15,0.9,89.73%
+Guelph,2014,CTAS 4,15,0.9,87.89%
+Guelph,2014,CTAS 5,20,0.9,95.83%
+Haldimand,2014,SCA,6,0.4,41.90%
+Haldimand,2014,CTAS 1,8,0.5,57.30%
+Haldimand,2014,CTAS 2,17,0.9,90.60%
+Haldimand,2014,CTAS 3,17,0.9,93.70%
+Haldimand,2014,CTAS 4,20,0.9,95.10%
+Haldimand,2014,CTAS 5,20,0.9,94.30%
+Haliburton,2014,SCA,6,0.33,0.00%
+Haliburton,2014,CTAS 1,8,0.4,21.00%
+Haliburton,2014,CTAS 2,15,0.65,59.00%
+Haliburton,2014,CTAS 3,15,0.65,62.00%
+Haliburton,2014,CTAS 4,15,0.65,63.00%
+Haliburton,2014,CTAS 5,15,0.65,57.00%
+Halton,2014,SCA,6,0.55,52.90%
+Halton,2014,CTAS 1,8,0.75,73.50%
+Halton,2014,CTAS 2,10,0.75,88.60%
+Halton,2014,CTAS 3,15,0.75,98.30%
+Halton,2014,CTAS 4,20,0.75,99.70%
+Halton,2014,CTAS 5,25,0.75,100.00%
+Hamilton,2014,SCA,6,0.75,74.20%
+Hamilton,2014,CTAS 1,8,0.75,75.50%
+Hamilton,2014,CTAS 2,10,0.75,80.20%
+Hamilton,2014,CTAS 3,15,0.75,88.40%
+Hamilton,2014,CTAS 4,20,0.75,94.10%
+Hamilton,2014,CTAS 5,25,0.75,93.50%
+Hastings,2014,SCA,6,0.45,18.00%
+Hastings,2014,CTAS 1,8,0.55,60.00%
+Hastings,2014,CTAS 2,10,0.65,78.00%
+Hastings,2014,CTAS 3,15,0.65,89.00%
+Hastings,2014,CTAS 4,20,0.65,94.00%
+Hastings,2014,CTAS 5,25,0.65,97.00%
+Huron,2014,SCA,6,0.4,42.11%
+Huron,2014,CTAS 1,8,0.4,41.38%
+Huron,2014,CTAS 2,17,0.65,91.29%
+Huron,2014,CTAS 3,17,0.5,92.47%
+Huron,2014,CTAS 4,30,0.65,100.00%
+Huron,2014,CTAS 5,30,0.5,100.00%
+Kawartha Lakes,2014,SCA,6,0.3,25.71%
+Kawartha Lakes,2014,CTAS 1,8,0.55,50.00%
+Kawartha Lakes,2014,CTAS 2,10,0.7,66.93%
+Kawartha Lakes,2014,CTAS 3,15,0.75,85.74%
+Kawartha Lakes,2014,CTAS 4,20,0.75,92.81%
+Kawartha Lakes,2014,CTAS 5,25,0.75,94.92%
+Kenora,2014,SCA,6,0.35,31.20%
+Kenora,2014,CTAS 1,8,0.55,43.00%
+Kenora,2014,CTAS 2,15,0.7,74.50%
+Kenora,2014,CTAS 3,15,0.75,74.20%
+Kenora,2014,CTAS 4,20,0.75,77.70%
+Kenora,2014,CTAS 5,25,0.75,82.70%
+Lambton (Rural),2014,SCA,6,0.45,84.00%
+Lambton (Rural),2014,CTAS 1,8,0.6,58.00%
+Lambton (Rural),2014,CTAS 2,10,0.7,72.00%
+Lambton (Rural),2014,CTAS 3,10,0.65,69.00%
+Lambton (Rural),2014,CTAS 4,12,0.8,78.00%
+Lambton (Rural),2014,CTAS 5,15,0.9,90.00%
+Lambton (Urban),2014,SCA,6,0.6,57.00%
+Lambton (Urban),2014,CTAS 1,8,0.85,88.00%
+Lambton (Urban),2014,CTAS 2,10,0.9,92.00%
+Lambton (Urban),2014,CTAS 3,10,0.85,86.00%
+Lambton (Urban),2014,CTAS 4,12,0.9,93.00%
+Lambton (Urban),2014,CTAS 5,15,0.95,97.00%
+Lanark,2014,SCA,6,0.55,46.90%
+Lanark,2014,CTAS 1,8,0.55,62.42%
+Lanark,2014,CTAS 2,10,0.55,72.94%
+Lanark,2014,CTAS 3,10,0.55,73.89%
+Lanark,2014,CTAS 4,10,0.55,79.13%
+Lanark,2014,CTAS 5,10,0.55,75.94%
+Leeds and Grenville,2014,SCA,6,0.3,40.96%
+Leeds and Grenville,2014,CTAS 1,8,0.45,52.94%
+Leeds and Grenville,2014,CTAS 2,10,0.6,62.98%
+Leeds and Grenville,2014,CTAS 3,15,0.65,77.80%
+Leeds and Grenville,2014,CTAS 4,20,0.65,91.63%
+Leeds and Grenville,2014,CTAS 5,30,0.65,99.00%
+Lennox and Addington,2014,SCA,6,,12.50%
+Lennox and Addington,2014,CTAS 1,8,0.5,43.86%
+Lennox and Addington,2014,CTAS 2,10,0.6,55.26%
+Lennox and Addington,2014,CTAS 3,15,0.6,74.82%
+Lennox and Addington,2014,CTAS 4,20,0.6,86.04%
+Lennox and Addington,2014,CTAS 5,25,0.6,85.19%
+Manitoulin-Sudbury,2014,SCA,6,0.15,21.70%
+Manitoulin-Sudbury,2014,CTAS 1,8,0.25,28.30%
+Manitoulin-Sudbury,2014,CTAS 2,25,0.8,83.60%
+Manitoulin-Sudbury,2014,CTAS 3,25,0.8,84.00%
+Manitoulin-Sudbury,2014,CTAS 4,25,0.8,83.60%
+Manitoulin-Sudbury,2014,CTAS 5,25,0.8,88.70%
+Middlesex,2014,SCA,6,0.5,79.25%
+Middlesex,2014,CTAS 1,8,0.5,82.59%
+Middlesex,2014,CTAS 2,8,0.5,77.41%
+Middlesex,2014,CTAS 3,8,0.5,66.76%
+Middlesex,2014,CTAS 4,12,0.5,88.33%
+Middlesex,2014,CTAS 5,12,0.5,88.08%
+Muskoka,2014,SCA,6,0.65,57.00%
+Muskoka,2014,CTAS 1,8,0.6,57.00%
+Muskoka,2014,CTAS 2,14,0.8,77.00%
+Muskoka,2014,CTAS 3,14,0.75,77.00%
+Muskoka,2014,CTAS 4,16,0.75,89.00%
+Muskoka,2014,CTAS 5,16,0.75,81.00%
+Naotkamegwanning First Nations (Whitefish Bay),2014,SCA,6,0.6,25.00%
+Naotkamegwanning First Nations (Whitefish Bay),2014,CTAS 1,8,0.6,16.67%
+Naotkamegwanning First Nations (Whitefish Bay),2014,CTAS 2,8,0.6,61.54%
+Naotkamegwanning First Nations (Whitefish Bay),2014,CTAS 3,8,0.6,72.26%
+Naotkamegwanning First Nations (Whitefish Bay),2014,CTAS 4,8,0.6,63.27%
+Naotkamegwanning First Nations (Whitefish Bay),2014,CTAS 5,8,0.6,63.87%
+Niagara,2014,SCA,6,0.55,58.80%
+Niagara,2014,CTAS 1,8,0.8,72.10%
+Niagara,2014,CTAS 2,11,0.9,85.10%
+Niagara,2014,CTAS 3,15,0.9,91.30%
+Niagara,2014,CTAS 4,20,0.9,96.60%
+Niagara,2014,CTAS 5,30,0.9,99.70%
+Nipissing,2014,SCA,6,0.6,42.50%
+Nipissing,2014,CTAS 1,8,0.7,69.59%
+Nipissing,2014,CTAS 2,,0.9,89.14%
+Nipissing,2014,CTAS 3,,0.9,87.26%
+Nipissing,2014,CTAS 4,,0.9,91.35%
+Nipissing,2014,CTAS 5,,0.9,92.11%
+Norfolk,2014,SCA,6,0.4,40.24%
+Norfolk,2014,CTAS 1,8,0.5,61.42%
+Norfolk,2014,CTAS 2,13,0.9,87.34%
+Norfolk,2014,CTAS 3,13,0.9,86.94%
+Norfolk,2014,CTAS 4,20,0.9,97.79%
+Norfolk,2014,CTAS 5,30,0.9,100.00%
+Northumberland,2014,SCA,6,0.45,19.23%
+Northumberland,2014,CTAS 1,8,0.55,51.00%
+Northumberland,2014,CTAS 2,10,0.65,61.76%
+Northumberland,2014,CTAS 3,10,0.65,65.67%
+Northumberland,2014,CTAS 4,10,0.65,92.62%
+Northumberland,2014,CTAS 5,10,0.65,64.29%
+Oneida Nation of the Thames,2014,SCA,6,0.5,50.00%
+Oneida Nation of the Thames,2014,CTAS 1,8,0.5,67.00%
+Oneida Nation of the Thames,2014,CTAS 2,14,0.8,91.00%
+Oneida Nation of the Thames,2014,CTAS 3,18,0.8,98.00%
+Oneida Nation of the Thames,2014,CTAS 4,18,0.8,84.00%
+Oneida Nation of the Thames,2014,CTAS 5,18,0.8,100.00%
+Ottawa,2014,SCA,6,0.65,63.00%
+Ottawa,2014,CTAS 1,8,0.75,79.50%
+Ottawa,2014,CTAS 2,10,0.75,82.90%
+Ottawa,2014,CTAS 3,15,0.75,93.50%
+Ottawa,2014,CTAS 4,20,0.75,98.00%
+Ottawa,2014,CTAS 5,25,0.75,99.20%
+Oxford,2014,SCA,6,,35.30%
+Oxford,2014,CTAS 1,8,0.7,70.10%
+Oxford,2014,CTAS 2,10,0.8,84.00%
+Oxford,2014,CTAS 3,15,0.9,94.00%
+Oxford,2014,CTAS 4,15,0.8,93.60%
+Oxford,2014,CTAS 5,15,0.8,91.40%
+Parry Sound,2014,SCA,6,0.33,40.00%
+Parry Sound,2014,CTAS 1,8,0.43,34.00%
+Parry Sound,2014,CTAS 2,11,0.5,41.00%
+Parry Sound,2014,CTAS 3,12,0.5,55.00%
+Parry Sound,2014,CTAS 4,13,0.5,58.00%
+Parry Sound,2014,CTAS 5,15,0.75,79.00%
+Peel,2014,SCA,6,0.7,73.00%
+Peel,2014,CTAS 1,8,0.75,72.00%
+Peel,2014,CTAS 2,10,0.9,86.00%
+Peel,2014,CTAS 3,13,0.9,96.00%
+Peel,2014,CTAS 4,14,0.9,97.00%
+Peel,2014,CTAS 5,14,0.9,96.00%
+Perth,2014,SCA,6,0.51,53.00%
+Perth,2014,CTAS 1,8,0.7,72.00%
+Perth,2014,CTAS 2,16,0.75,96.75%
+Perth,2014,CTAS 3,16,0.75,93.77%
+Perth,2014,CTAS 4,16,0.75,94.40%
+Perth,2014,CTAS 5,30,0.75,100.00%
+Peterborough,2014,SCA,6,0.5,59.34%
+Peterborough,2014,CTAS 1,8,0.66,64.08%
+Peterborough,2014,CTAS 2,10,0.65,72.69%
+Peterborough,2014,CTAS 3,10,0.65,69.38%
+Peterborough,2014,CTAS 4,10,0.65,70.88%
+Peterborough,2014,CTAS 5,10,0.65,68.79%
+Prescott and Russell,2014,SCA,6,0.3,43.00%
+Prescott and Russell,2014,CTAS 1,8,0.45,53.00%
+Prescott and Russell,2014,CTAS 2,10,0.6,63.00%
+Prescott and Russell,2014,CTAS 3,10,0.6,61.00%
+Prescott and Russell,2014,CTAS 4,10,0.6,60.00%
+Prescott and Russell,2014,CTAS 5,10,0.6,61.00%
+Prince Edward,2014,SCA,6,0.45,25.00%
+Prince Edward,2014,CTAS 1,8,0.55,48.00%
+Prince Edward,2014,CTAS 2,10,0.65,51.00%
+Prince Edward,2014,CTAS 3,15,0.65,69.00%
+Prince Edward,2014,CTAS 4,20,0.65,78.00%
+Prince Edward,2014,CTAS 5,25,0.65,81.00%
+Rainy River ,2014,SCA,6,0.45,66.67%
+Rainy River ,2014,CTAS 1,8,0.6,52.94%
+Rainy River ,2014,CTAS 2,10,0.65,67.95%
+Rainy River ,2014,CTAS 3,15,0.65,77.02%
+Rainy River ,2014,CTAS 4,15,0.7,76.33%
+Rainy River ,2014,CTAS 5,30,0.75,83.65%
+Renfrew,2014,SCA,6,0.35,41.30%
+Renfrew,2014,CTAS 1,8,0.55,56.21%
+Renfrew,2014,CTAS 2,10,0.65,68.46%
+Renfrew,2014,CTAS 3,10,0.65,66.67%
+Renfrew,2014,CTAS 4,10,0.65,71.76%
+Renfrew,2014,CTAS 5,10,0.65,69.63%
+Sault Ste. Marie,2014,SCA,6,0.4,79.00%
+Sault Ste. Marie,2014,CTAS 1,8,0.7,70.00%
+Sault Ste. Marie,2014,CTAS 2,10,0.75,85.00%
+Sault Ste. Marie,2014,CTAS 3,15,0.8,95.00%
+Sault Ste. Marie,2014,CTAS 4,30,0.75,99.00%
+Sault Ste. Marie,2014,CTAS 5,60,0.75,99.00%
+Simcoe,2014,SCA,6,0.39,51.00%
+Simcoe,2014,CTAS 1,8,0.5,52.00%
+Simcoe,2014,CTAS 2,10,0.7,69.00%
+Simcoe,2014,CTAS 3,15,0.85,88.00%
+Simcoe,2014,CTAS 4,20,0.9,95.00%
+Simcoe,2014,CTAS 5,25,0.9,98.00%
+Six Nations of the Grand River,2014,SCA,6,0.7,No data available
+Six Nations of the Grand River,2014,CTAS 1,8,0.75,61.54%
+Six Nations of the Grand River,2014,CTAS 2,12,0.8,77.49%
+Six Nations of the Grand River,2014,CTAS 3,15,0.8,91.28%
+Six Nations of the Grand River,2014,CTAS 4,15,0.8,91.95%
+Six Nations of the Grand River,2014,CTAS 5,15,0.8,92.86%
+Sudbury,2014,SCA,6,0.7,65.00%
+Sudbury,2014,CTAS 1,8,0.8,80.00%
+Sudbury,2014,CTAS 2,10,0.85,86.00%
+Sudbury,2014,CTAS 3,15,0.85,97.00%
+Sudbury,2014,CTAS 4,15,0.85,98.00%
+Sudbury,2014,CTAS 5,15,0.85,97.00%
+Thunder Bay (City),2014,SCA,6,0.5,69.30%
+Thunder Bay (City),2014,CTAS 1,8,0.7,80.58%
+Thunder Bay (City),2014,CTAS 2,15,0.9,96.04%
+Thunder Bay (City),2014,CTAS 3,15,0.9,94.03%
+Thunder Bay (City),2014,CTAS 4,20,0.9,98.18%
+Thunder Bay (City),2014,CTAS 5,20,0.9,99.04%
+Thunder Bay (District),2014,SCA,6,0.45,43.48%
+Thunder Bay (District),2014,CTAS 1,8,0.6,54.00%
+Thunder Bay (District),2014,CTAS 2,25,0.9,87.34%
+Thunder Bay (District),2014,CTAS 3,25,0.9,86.70%
+Thunder Bay (District),2014,CTAS 4,30,0.9,88.83%
+Thunder Bay (District),2014,CTAS 5,40,0.9,94.72%
+Timiskaming (Rural),2014,SCA,6,0.45,47.00%
+Timiskaming (Rural),2014,CTAS 1,8,0.6,48.00%
+Timiskaming (Rural),2014,CTAS 2,10,0.7,69.00%
+Timiskaming (Rural),2014,CTAS 3,12,0.8,78.00%
+Timiskaming (Rural),2014,CTAS 4,15,0.9,82.00%
+Timiskaming (Rural),2014,CTAS 5,20,0.9,93.00%
+Timiskaming (Urban),2014,SCA,6,0.45,47.00%
+Timiskaming (Urban),2014,CTAS 1,8,0.6,48.00%
+Timiskaming (Urban),2014,CTAS 2,10,0.7,69.00%
+Timiskaming (Urban),2014,CTAS 3,12,0.8,78.00%
+Timiskaming (Urban),2014,CTAS 4,15,0.9,82.00%
+Timiskaming (Urban),2014,CTAS 5,20,0.9,93.00%
+Toronto,2014,SCA,6,0.6,87.30%
+Toronto,2014,CTAS 1,8,0.75,77.40%
+Toronto,2014,CTAS 2,10,0.75,88.50%
+Toronto,2014,CTAS 3,15,0.75,85.20%
+Toronto,2014,CTAS 4,20,0.75,92.90%
+Toronto,2014,CTAS 5,25,0.75,97.40%
+Waterloo,2014,SCA,6,0.5,39.00%
+Waterloo,2014,CTAS 1,8,0.7,66.00%
+Waterloo,2014,CTAS 2,,0.8,83.00%
+Waterloo,2014,CTAS 3,,0.8,78.00%
+Waterloo,2014,CTAS 4,,0.8,74.00%
+Waterloo,2014,CTAS 5,,0.8,71.00%
+Weeneebayko Area Health Authority,2014,SCA,6,0.95,75.00%
+Weeneebayko Area Health Authority,2014,CTAS 1,8,0.95,82.61%
+Weeneebayko Area Health Authority,2014,CTAS 2,8,0.9,85.06%
+Weeneebayko Area Health Authority,2014,CTAS 3,8,0.9,86.89%
+Weeneebayko Area Health Authority,2014,CTAS 4,8,0.9,85.29%
+Weeneebayko Area Health Authority,2014,CTAS 5,8,0.9,87.88%
+York Region,2014,SCA,6,0.6,67.00%
+York Region,2014,CTAS 1,8,0.75,76.00%
+York Region,2014,CTAS 2,10,0.8,88.00%
+York Region,2014,CTAS 3,15,0.9,97.00%
+York Region,2014,CTAS 4,20,0.9,99.00%
+York Region,2014,CTAS 5,25,0.9,100.00%
+Algoma,2013,SCA,6,0.35,51.60%
+Algoma,2013,CTAS 1,8,0.5,57.10%
+Algoma,2013,CTAS 2,17,0.75,84.60%
+Algoma,2013,CTAS 3,17,0.75,82.70%
+Algoma,2013,CTAS 4,17,0.75,86.10%
+Algoma,2013,CTAS 5,17,0.75,83.90%
+Beausoleil First Nation,2013,SCA,6,0.9,No data available
+Beausoleil First Nation,2013,CTAS 1,8,0.9,100.00%
+Beausoleil First Nation,2013,CTAS 2,8,0.75,87.00%
+Beausoleil First Nation,2013,CTAS 3,15,0.75,89.00%
+Beausoleil First Nation,2013,CTAS 4,30,0.85,100.00%
+Beausoleil First Nation,2013,CTAS 5,20,0.9,100.00%
+Brant,2013,SCA,6,0.35,47.00%
+Brant,2013,CTAS 1,8,0.65,71.00%
+Brant,2013,CTAS 2,15,0.9,96.00%
+Brant,2013,CTAS 3,15,0.9,96.00%
+Brant,2013,CTAS 4,15,0.9,96.00%
+Brant,2013,CTAS 5,15,0.9,96.00%
+Bruce,2013,SCA,6,0.4,30.95%
+Bruce,2013,CTAS 1,8,0.5,52.13%
+Bruce,2013,CTAS 2,10,0.55,59.26%
+Bruce,2013,CTAS 3,15,0.7,71.04%
+Bruce,2013,CTAS 4,20,0.75,87.16%
+Bruce,2013,CTAS 5,25,0.75,95.22%
+Chatham-Kent,2013,SCA,6,0.45,50.00%
+Chatham-Kent,2013,CTAS 1,8,0.6,80.00%
+Chatham-Kent,2013,CTAS 2,12,0.85,85.00%
+Chatham-Kent,2013,CTAS 3,15,0.9,90.00%
+Chatham-Kent,2013,CTAS 4,30,1,99.00%
+Chatham-Kent,2013,CTAS 5,30,1,100.00%
+Chippewas of Rama First Nation,2013,SCA,6,0.9,No data available
+Chippewas of Rama First Nation,2013,CTAS 1,8,0.75,100.00%
+Chippewas of Rama First Nation,2013,CTAS 2,10,0.75,100.00%
+Chippewas of Rama First Nation,2013,CTAS 3,15,0.75,99.30%
+Chippewas of Rama First Nation,2013,CTAS 4,20,0.75,100.00%
+Chippewas of Rama First Nation,2013,CTAS 5,25,0.75,100.00%
+Cochrane,2013,SCA,6,0.5,40.90%
+Cochrane,2013,CTAS 1,8,0.6,72.10%
+Cochrane,2013,CTAS 2,10,0.75,82.60%
+Cochrane,2013,CTAS 3,15,0.75,89.60%
+Cochrane,2013,CTAS 4,20,0.75,94.60%
+Cochrane,2013,CTAS 5,30,0.75,98.00%
+Cornwall,2013,SCA,6,0.55,49.00%
+Cornwall,2013,CTAS 1,8,0.68,64.00%
+Cornwall,2013,CTAS 2,10,0.65,74.00%
+Cornwall,2013,CTAS 3,10,0.65,71.00%
+Cornwall,2013,CTAS 4,10,0.65,74.00%
+Cornwall,2013,CTAS 5,10,0.65,78.00%
+Dufferin,2013,SCA,6,0.35,50.00%
+Dufferin,2013,CTAS 1,8,0.6,70.00%
+Dufferin,2013,CTAS 2,15,0.9,91.80%
+Dufferin,2013,CTAS 3,30,0.9,99.70%
+Dufferin,2013,CTAS 4,30,0.9,99.80%
+Dufferin,2013,CTAS 5,30,0.9,99.05%
+Durham,2013,SCA,6,0.6,61.40%
+Durham,2013,CTAS 1,8,0.75,77.70%
+Durham,2013,CTAS 2,10,0.75,91.40%
+Durham,2013,CTAS 3,15,0.75,97.10%
+Durham,2013,CTAS 4,20,0.75,99.40%
+Durham,2013,CTAS 5,25,0.75,99.60%
+Elgin,2013,SCA,6,0.45,63.80%
+Elgin,2013,CTAS 1,8,0.6,76.10%
+Elgin,2013,CTAS 2,10,0.75,82.70%
+Elgin,2013,CTAS 3,14,0.85,90.90%
+Elgin,2013,CTAS 4,20,0.9,96.90%
+Elgin,2013,CTAS 5,20,0.9,98.00%
+Essex,2013,SCA,6,0.55,51.00%
+Essex,2013,CTAS 1,8,0.75,80.00%
+Essex,2013,CTAS 2,10,0.9,89.40%
+Essex,2013,CTAS 3,12,0.9,95.20%
+Essex,2013,CTAS 4,14,0.9,97.80%
+Essex,2013,CTAS 5,14,0.9,97.40%
+Frontenac,2013,SCA,6,0.48,58.40%
+Frontenac,2013,CTAS 1,8,0.68,72.50%
+Frontenac,2013,CTAS 2,10,0.65,83.50%
+Frontenac,2013,CTAS 3,10,0.65,83.37%
+Frontenac,2013,CTAS 4,10,0.65,87.10%
+Frontenac,2013,CTAS 5,10,0.65,85.66%
+Grey,2013,SCA,6,0.4,49.00%
+Grey,2013,CTAS 1,8,0.5,58.30%
+Grey,2013,CTAS 2,15,0.9,90.30%
+Grey,2013,CTAS 3,30,0.9,99.88%
+Grey,2013,CTAS 4,30,0.9,100.00%
+Grey,2013,CTAS 5,30,0.9,99.30%
+Guelph,2013,SCA,6,0.65,59.00%
+Guelph,2013,CTAS 1,8,0.65,66.70%
+Guelph,2013,CTAS 2,10,0.75,74.40%
+Guelph,2013,CTAS 3,15,0.9,90.50%
+Guelph,2013,CTAS 4,15,0.9,89.20%
+Guelph,2013,CTAS 5,20,0.9,95.80%
+Haldimand,2013,SCA,6,0.4,43.30%
+Haldimand,2013,CTAS 1,8,0.5,56.00%
+Haldimand,2013,CTAS 2,17,0.9,92.30%
+Haldimand,2013,CTAS 3,17,0.9,90.90%
+Haldimand,2013,CTAS 4,20,0.9,95.30%
+Haldimand,2013,CTAS 5,20,0.9,95.80%
+Haliburton,2013,SCA,6,0.33,13.00%
+Haliburton,2013,CTAS 1,8,0.4,29.00%
+Haliburton,2013,CTAS 2,15,0.65,69.00%
+Haliburton,2013,CTAS 3,15,0.65,73.00%
+Haliburton,2013,CTAS 4,15,0.65,89.00%
+Haliburton,2013,CTAS 5,15,0.65,80.00%
+Halton,2013,SCA,6,0.55,64.40%
+Halton,2013,CTAS 1,8,0.75,79.50%
+Halton,2013,CTAS 2,10,0.75,89.70%
+Halton,2013,CTAS 3,15,0.75,97.90%
+Halton,2013,CTAS 4,20,0.75,99.60%
+Halton,2013,CTAS 5,25,0.75,100.00%
+Hamilton,2013,SCA,6,0.75,77.00%
+Hamilton,2013,CTAS 1,8,0.75,76.60%
+Hamilton,2013,CTAS 2,10,0.75,82.20%
+Hamilton,2013,CTAS 3,15,0.75,88.70%
+Hamilton,2013,CTAS 4,20,0.75,94.90%
+Hamilton,2013,CTAS 5,25,0.75,97.50%
+Hastings,2013,SCA,6,0.5,40.00%
+Hastings,2013,CTAS 1,8,0.55,62.00%
+Hastings,2013,CTAS 2,10,0.65,80.00%
+Hastings,2013,CTAS 3,15,0.65,89.00%
+Hastings,2013,CTAS 4,20,0.65,95.00%
+Hastings,2013,CTAS 5,25,0.65,97.00%
+Huron,2013,SCA,6,,29.00%
+Huron,2013,CTAS 1,8,0.35,49.00%
+Huron,2013,CTAS 2,17,0.5,88.00%
+Huron,2013,CTAS 3,17,0.5,84.00%
+Huron,2013,CTAS 4,120,0.5,100.00%
+Huron,2013,CTAS 5,240,0.5,100.00%
+Kawartha Lakes,2013,SCA,6,0.45,30.20%
+Kawartha Lakes,2013,CTAS 1,8,0.55,55.70%
+Kawartha Lakes,2013,CTAS 2,,0.52,90.60%
+Kawartha Lakes,2013,CTAS 3,,0.53,88.60%
+Kawartha Lakes,2013,CTAS 4,19,0.57,90.80%
+Kawartha Lakes,2013,CTAS 5,,0.62,83.10%
+Kenora,2013,SCA,6,0.45,34.50%
+Kenora,2013,CTAS 1,8,0.6,46.00%
+Kenora,2013,CTAS 2,15,0.7,74.40%
+Kenora,2013,CTAS 3,15,0.75,73.80%
+Kenora,2013,CTAS 4,20,0.75,80.00%
+Kenora,2013,CTAS 5,25,0.75,86.50%
+Lambton (Rural),2013,SCA,6,0.45,57.00%
+Lambton (Rural),2013,CTAS 1,8,0.6,65.00%
+Lambton (Rural),2013,CTAS 2,10,0.7,72.00%
+Lambton (Rural),2013,CTAS 3,10,0.65,69.00%
+Lambton (Rural),2013,CTAS 4,12,0.8,82.00%
+Lambton (Rural),2013,CTAS 5,15,0.9,90.00%
+Lambton (Urban),2013,SCA,6,0.6,73.00%
+Lambton (Urban),2013,CTAS 1,8,0.85,81.00%
+Lambton (Urban),2013,CTAS 2,10,0.9,93.00%
+Lambton (Urban),2013,CTAS 3,10,0.85,88.00%
+Lambton (Urban),2013,CTAS 4,12,0.9,92.00%
+Lambton (Urban),2013,CTAS 5,15,0.95,97.00%
+Lanark,2013,SCA,6,0.55,62.10%
+Lanark,2013,CTAS 1,8,0.55,69.80%
+Lanark,2013,CTAS 2,10,0.55,73.40%
+Lanark,2013,CTAS 3,10,0.55,72.00%
+Lanark,2013,CTAS 4,10,0.55,72.30%
+Lanark,2013,CTAS 5,10,0.55,74.50%
+Leeds and Grenville,2013,SCA,6,0.42,37.90%
+Leeds and Grenville,2013,CTAS 1,8,0.52,44.10%
+Leeds and Grenville,2013,CTAS 2,10,0.65,60.90%
+Leeds and Grenville,2013,CTAS 3,10,0.65,60.30%
+Leeds and Grenville,2013,CTAS 4,10,0.65,63.90%
+Leeds and Grenville,2013,CTAS 5,10,0.65,62.20%
+Lennox and Addington,2013,SCA,6,,39.30%
+Lennox and Addington,2013,CTAS 1,8,0.5,44.20%
+Lennox and Addington,2013,CTAS 2,10,0.55,57.20%
+Lennox and Addington,2013,CTAS 3,15,0.55,75.20%
+Lennox and Addington,2013,CTAS 4,20,0.55,84.50%
+Lennox and Addington,2013,CTAS 5,25,0.55,87.20%
+Manitoulin-Sudbury,2013,SCA,6,0.15,16.80%
+Manitoulin-Sudbury,2013,CTAS 1,8,0.25,32.10%
+Manitoulin-Sudbury,2013,CTAS 2,25,0.8,85.50%
+Manitoulin-Sudbury,2013,CTAS 3,25,0.8,87.70%
+Manitoulin-Sudbury,2013,CTAS 4,25,0.8,88.50%
+Manitoulin-Sudbury,2013,CTAS 5,25,0.8,93.50%
+Middlesex,2013,SCA,6,0.5,77.10%
+Middlesex,2013,CTAS 1,8,0.5,85.60%
+Middlesex,2013,CTAS 2,8,0.5,80.60%
+Middlesex,2013,CTAS 3,8,0.5,80.20%
+Middlesex,2013,CTAS 4,12,0.5,96.50%
+Middlesex,2013,CTAS 5,12,0.5,96.80%
+Muskoka,2013,SCA,6,0.25,42.50%
+Muskoka,2013,CTAS 1,8,0.45,51.00%
+Muskoka,2013,CTAS 2,14,0.75,80.00%
+Muskoka,2013,CTAS 3,14,0.75,80.00%
+Muskoka,2013,CTAS 4,16,0.75,86.00%
+Muskoka,2013,CTAS 5,16,0.75,82.00%
+Naotkamegwanning First Nations (Whitefish Bay),2013,SCA,6,0.6,No data available
+Naotkamegwanning First Nations (Whitefish Bay),2013,CTAS 1,8,0.6,No data available
+Naotkamegwanning First Nations (Whitefish Bay),2013,CTAS 2,8,0.6,100.00%
+Naotkamegwanning First Nations (Whitefish Bay),2013,CTAS 3,8,0.6,50.00%
+Naotkamegwanning First Nations (Whitefish Bay),2013,CTAS 4,8,0.6,0.00%
+Naotkamegwanning First Nations (Whitefish Bay),2013,CTAS 5,8,0.6,50.00%
+Niagara,2013,SCA,6,0.55,59.10%
+Niagara,2013,CTAS 1,8,0.8,77.70%
+Niagara,2013,CTAS 2,11,0.9,85.95%
+Niagara,2013,CTAS 3,15,0.9,93.10%
+Niagara,2013,CTAS 4,20,0.9,97.30%
+Niagara,2013,CTAS 5,30,0.9,99.80%
+Nipissing,2013,SCA,6,0.7,50.00%
+Nipissing,2013,CTAS 1,8,0.7,72.80%
+Nipissing,2013,CTAS 2,,0.9,87.10%
+Nipissing,2013,CTAS 3,,0.9,88.80%
+Nipissing,2013,CTAS 4,,0.9,91.50%
+Nipissing,2013,CTAS 5,,0.9,95.53%
+Norfolk,2013,SCA,6,0.5,38.50%
+Norfolk,2013,CTAS 1,8,0.5,65.80%
+Norfolk,2013,CTAS 2,13,0.9,90.10%
+Norfolk,2013,CTAS 3,13,0.9,86.50%
+Norfolk,2013,CTAS 4,20,0.9,97.60%
+Norfolk,2013,CTAS 5,30,0.9,99.20%
+Northumberland,2013,SCA,6,0.45,46.00%
+Northumberland,2013,CTAS 1,8,0.55,50.00%
+Northumberland,2013,CTAS 2,10,0.65,59.00%
+Northumberland,2013,CTAS 3,10,0.65,65.00%
+Northumberland,2013,CTAS 4,10,0.65,63.00%
+Northumberland,2013,CTAS 5,10,0.65,65.00%
+Oneida Nation of the Thames,2013,SCA,6,0.5,67.00%
+Oneida Nation of the Thames,2013,CTAS 1,8,0.5,100.00%
+Oneida Nation of the Thames,2013,CTAS 2,14,0.8,95.00%
+Oneida Nation of the Thames,2013,CTAS 3,18,0.8,98.00%
+Oneida Nation of the Thames,2013,CTAS 4,18,0.8,98.00%
+Oneida Nation of the Thames,2013,CTAS 5,18,0.8,98.00%
+Ottawa,2013,SCA,6,0.65,73.50%
+Ottawa,2013,CTAS 1,8,0.75,83.60%
+Ottawa,2013,CTAS 2,10,0.75,85.50%
+Ottawa,2013,CTAS 3,15,0.75,95.40%
+Ottawa,2013,CTAS 4,20,0.75,98.70%
+Ottawa,2013,CTAS 5,25,0.75,99.60%
+Oxford,2013,SCA,6,,41.90%
+Oxford,2013,CTAS 1,8,0.7,72.00%
+Oxford,2013,CTAS 2,10,0.8,86.70%
+Oxford,2013,CTAS 3,15,0.9,96.20%
+Oxford,2013,CTAS 4,15,0.8,96.30%
+Oxford,2013,CTAS 5,15,0.8,95.90%
+Parry Sound,2013,SCA,6,0.33,30.30%
+Parry Sound,2013,CTAS 1,8,0.43,41.20%
+Parry Sound,2013,CTAS 2,11,0.5,52.10%
+Parry Sound,2013,CTAS 3,12,0.5,53.00%
+Parry Sound,2013,CTAS 4,13,0.5,65.20%
+Parry Sound,2013,CTAS 5,15,0.75,65.00%
+Peel,2013,SCA,6,0.7,72.10%
+Peel,2013,CTAS 1,8,0.75,73.60%
+Peel,2013,CTAS 2,10,0.9,87.10%
+Peel,2013,CTAS 3,13,0.9,95.90%
+Peel,2013,CTAS 4,14,0.9,96.90%
+Peel,2013,CTAS 5,14,0.9,95.60%
+Perth,2013,SCA,6,0.51,0.00%
+Perth,2013,CTAS 1,8,0.7,69.20%
+Perth,2013,CTAS 2,16,0.75,96.60%
+Perth,2013,CTAS 3,16,0.75,95.80%
+Perth,2013,CTAS 4,16,0.75,94.70%
+Perth,2013,CTAS 5,30,0.75,96.60%
+Peterborough,2013,SCA,6,0.5,51.96%
+Peterborough,2013,CTAS 1,8,0.66,55.86%
+Peterborough,2013,CTAS 2,10,0.65,72.48%
+Peterborough,2013,CTAS 3,10,0.65,75.20%
+Peterborough,2013,CTAS 4,10,0.65,79.67%
+Peterborough,2013,CTAS 5,10,0.65,76.34%
+Prescott and Russell,2013,SCA,6,0.3,33.00%
+Prescott and Russell,2013,CTAS 1,8,0.45,50.00%
+Prescott and Russell,2013,CTAS 2,10,0.6,65.00%
+Prescott and Russell,2013,CTAS 3,10,0.6,63.00%
+Prescott and Russell,2013,CTAS 4,10,0.6,68.00%
+Prescott and Russell,2013,CTAS 5,10,0.6,62.00%
+Prince Edward,2013,SCA,6,0.5,0.00%
+Prince Edward,2013,CTAS 1,8,0.55,19.00%
+Prince Edward,2013,CTAS 2,10,0.65,50.00%
+Prince Edward,2013,CTAS 3,15,0.65,78.00%
+Prince Edward,2013,CTAS 4,20,0.65,90.00%
+Prince Edward,2013,CTAS 5,25,0.65,94.00%
+Rainy River ,2013,SCA,6,0.45,28.57%
+Rainy River ,2013,CTAS 1,8,0.5,62.50%
+Rainy River ,2013,CTAS 2,10,0.65,69.10%
+Rainy River ,2013,CTAS 3,15,0.65,77.40%
+Rainy River ,2013,CTAS 4,15,0.65,72.10%
+Rainy River ,2013,CTAS 5,30,0.75,93.20%
+Renfrew,2013,SCA,6,0.35,38.40%
+Renfrew,2013,CTAS 1,8,0.55,58.40%
+Renfrew,2013,CTAS 2,10,0.65,67.54%
+Renfrew,2013,CTAS 3,10,0.65,66.58%
+Renfrew,2013,CTAS 4,10,0.65,71.90%
+Renfrew,2013,CTAS 5,10,0.65,76.50%
+Sault Ste. Marie,2013,SCA,6,0.4,59.70%
+Sault Ste. Marie,2013,CTAS 1,8,0.7,69.60%
+Sault Ste. Marie,2013,CTAS 2,10,0.75,84.10%
+Sault Ste. Marie,2013,CTAS 3,15,0.8,94.50%
+Sault Ste. Marie,2013,CTAS 4,30,0.75,98.50%
+Sault Ste. Marie,2013,CTAS 5,60,0.75,99.50%
+Simcoe,2013,SCA,6,0.39,59.00%
+Simcoe,2013,CTAS 1,8,0.5,59.00%
+Simcoe,2013,CTAS 2,10,0.7,70.00%
+Simcoe,2013,CTAS 3,15,0.85,89.00%
+Simcoe,2013,CTAS 4,20,0.9,96.00%
+Simcoe,2013,CTAS 5,25,0.9,98.00%
+Six Nations of the Grand River,2013,SCA,6,0.7,50.00%
+Six Nations of the Grand River,2013,CTAS 1,8,0.75,60.00%
+Six Nations of the Grand River,2013,CTAS 2,12,0.8,84.40%
+Six Nations of the Grand River,2013,CTAS 3,15,0.8,92.40%
+Six Nations of the Grand River,2013,CTAS 4,15,0.8,86.60%
+Six Nations of the Grand River,2013,CTAS 5,15,0.8,72.40%
+Sudbury,2013,SCA,6,0.7,67.00%
+Sudbury,2013,CTAS 1,8,0.8,73.00%
+Sudbury,2013,CTAS 2,10,0.85,87.00%
+Sudbury,2013,CTAS 3,15,0.85,97.00%
+Sudbury,2013,CTAS 4,15,0.85,97.00%
+Sudbury,2013,CTAS 5,15,0.85,97.00%
+Thunder Bay (City),2013,SCA,6,0.5,64.00%
+Thunder Bay (City),2013,CTAS 1,8,0.7,81.00%
+Thunder Bay (City),2013,CTAS 2,15,0.9,95.71%
+Thunder Bay (City),2013,CTAS 3,15,0.9,94.60%
+Thunder Bay (City),2013,CTAS 4,20,0.9,98.47%
+Thunder Bay (City),2013,CTAS 5,20,0.9,97.65%
+Thunder Bay (District),2013,SCA,6,0.45,38.89%
+Thunder Bay (District),2013,CTAS 1,8,0.6,48.70%
+Thunder Bay (City),2013,CTAS 2,25,0.9,86.34%
+Thunder Bay (District),2013,CTAS 3,25,0.9,86.50%
+Thunder Bay (District),2013,CTAS 4,30,0.9,90.20%
+Thunder Bay (District),2013,CTAS 5,40,0.9,94.20%
+Timiskaming (Rural),2013,SCA,6,0.45,35.00%
+Timiskaming (Rural),2013,CTAS 1,8,0.6,58.10%
+Timiskaming (Rural),2013,CTAS 2,10,0.7,66.60%
+Timiskaming (Rural),2013,CTAS 3,12,0.8,76.90%
+Timiskaming (Rural),2013,CTAS 4,15,0.9,86.80%
+Timiskaming (Rural),2013,CTAS 5,20,0.9,93.10%
+Timiskaming (Urban),2013,SCA,6,0.45,35.00%
+Timiskaming (Urban),2013,CTAS 1,8,0.6,58.10%
+Timiskaming (Urban),2013,CTAS 2,10,0.7,66.60%
+Timiskaming (Urban),2013,CTAS 3,12,0.8,76.90%
+Timiskaming (Urban),2013,CTAS 4,15,0.9,86.80%
+Timiskaming (Urban),2013,CTAS 5,20,0.9,93.10%
+Toronto,2013,SCA,6,0.6,75.60%
+Toronto,2013,CTAS 1,8,0.75,70.40%
+Toronto,2013,CTAS 2,10,0.75,78.00%
+Toronto,2013,CTAS 3,15,0.75,86.50%
+Toronto,2013,CTAS 4,20,0.75,94.30%
+Toronto,2013,CTAS 5,25,0.75,98.00%
+Waterloo,2013,SCA,6,0.5,40.00%
+Waterloo,2013,CTAS 1,8,0.7,74.00%
+Waterloo,2013,CTAS 2,,0.8,84.00%
+Waterloo,2013,CTAS 3,,0.8,78.00%
+Waterloo,2013,CTAS 4,,0.8,75.00%
+Waterloo,2013,CTAS 5,,0.8,74.00%
+Weeneebayko Area Health Authority,2013,SCA,6,0.95,100.00%
+Weeneebayko Area Health Authority,2013,CTAS 1,8,0.95,88.90%
+Weeneebayko Area Health Authority,2013,CTAS 2,8,0.97,88.90%
+Weeneebayko Area Health Authority,2013,CTAS 3,8,0.97,89.42%
+Weeneebayko Area Health Authority,2013,CTAS 4,8,0.97,90.40%
+Weeneebayko Area Health Authority,2013,CTAS 5,8,0.97,87.70%
+York Region,2013,SCA,6,0.6,60.00%
+York Region,2013,CTAS 1,8,0.75,75.00%
+York Region,2013,CTAS 2,10,0.8,84.00%
+York Region,2013,CTAS 3,15,0.9,97.00%
+York Region,2013,CTAS 4,20,0.9,99.00%
+York Region,2013,CTAS 5,25,0.9,100.00%

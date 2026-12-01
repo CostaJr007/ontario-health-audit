@@ -1,0 +1,160 @@
+snum,hospital_name,lat,lon,geo_status,is_admitting_er,is_ottawa_core,is_eastern_ontario
+1264,Niagara Health System-Port Colborne Site,42.8796,-79.25906,upstream_site,0,0,0
+1307,Sault Area Hospital-Sault Ste. Marie,46.54821,-84.31145,upstream_full,1,0,0
+1311,Scarborough Health Network-Birchmount Site,43.8016,-79.2994,remediated_verified,1,0,0
+1339,St. Joseph's Health Care System-Hamilton,43.26231,-79.85543,upstream_site,1,0,0
+1359,University Health Network-General Site,43.6586,-79.38816,upstream_site,1,0,0
+1364,University Health Network-Western Site,43.65357,-79.4055,upstream_site,1,0,0
+2368,North Shore Health Network - Richards Landing,46.29353,-84.03507,upstream_site,0,0,0
+3742,Sinai Health System-Mount Sinai Site,43.65745,-79.39032,upstream_site,1,0,0
+4800,Unity Health Toronto - St. Joseph's,43.6397,-79.4495,remediated_verified,1,0,0
+4802,Mackenzie Health-Jane Street Site,43.8415,-79.5352,remediated_verified,0,0,0
+4823,North Shore Health Network - Blind River Site,46.187,-82.92432,upstream_full,1,0,0
+4824,Hospital for Sick Children (The),43.65727,-79.38756,upstream_stripped,1,0,0
+4825,Queensway-Carleton Hospital,45.33514,-75.8079,upstream_full,1,1,1
+4827,Scarborough Health Network-Scar.Gen.Site,43.7565,-79.2477,remediated_verified,1,0,0
+4828,Niagara Health System-Welland County,42.97874,-79.24861,upstream_alias3,1,0,0
+4829,Niagara Health System-Greater Niagara,43.09417,-79.08919,upstream_alias3,1,0,0
+4831,Unity Health Toronto-St. Michael's,43.65364,-79.37781,upstream_site,1,0,0
+4832,Royal Victoria Regional Health Centre,44.4149,-79.66304,upstream_full,1,0,0
+4833,Southlake Regional Health Centre,44.06028,-79.45168,upstream_full,1,0,0
+4834,Guelph General Hospital,43.55596,-80.25242,upstream_full,1,0,0
+4835,Niagara Health System-St Catharines Gen,43.16224,-79.22941,upstream_site,1,0,0
+4836,Espanola General Hospital,46.24878,-81.78155,upstream_full,1,0,0
+4838,Woodstock Hospital,43.10636,-80.75371,upstream_full,1,0,0
+4839,Rural Road Health Services-Alexandra,43.03172,-80.87594,upstream_site,1,0,0
+4840,Health Sciences North-Laurentian,46.46699,-80.99649,upstream_stripped,1,0,0
+4841,Haldimand War Memorial Hospital,42.90547,-79.62494,upstream_full,1,0,0
+4842,Pembroke Regional Hospital Inc.,45.81473,-77.10705,upstream_alias3,1,0,1
+4843,Peterborough Regional Health Centre,44.29964,-78.34813,upstream_full,1,0,0
+4844,Huron Perth Healthcare Alliance-Clinton,43.62174,-81.54309,upstream_site,1,0,0
+4845,Huron Perth Healthcare Alliance-Seaforth,43.55182,-81.38416,upstream_site,1,0,0
+4846,St. Thomas-Elgin General Hospital,42.76317,-81.18037,upstream_full,1,0,0
+4847,Campbellford Memorial Hospital,44.31284,-77.78992,upstream_full,1,0,0
+4848,South Huron Hospital,43.34385,-81.48083,upstream_full,1,0,0
+4849,Ottawa Hospital (The)-Civic Site,45.3924,-75.7214,remediated_verified,1,1,1
+4850,South Bruce Grey Health Centre-Durham,44.17994,-80.82965,upstream_site,1,0,0
+4852,Ottawa Hospital (The)-General Site,45.4018,-75.6465,remediated_verified,1,1,1
+4853,West Haldimand General Hospital,42.95851,-80.04452,upstream_full,1,0,0
+4855,Children's Hospital Of Eastern Ontario,45.40148,-75.65146,upstream_full,1,1,1
+4856,Lennox and Addington County Gen Hospital,44.23982,-76.96711,upstream_full,1,0,0
+4857,Rural Road Health Services-Tillsonburg,42.86334,-80.7356,upstream_site,1,0,0
+4858,South Bruce Grey Health Centre-Kincardine,44.18846,-81.62504,upstream_full,1,0,0
+4859,South Bruce Grey Health Centre-Walkerton,44.12217,-81.15314,upstream_site,1,0,0
+4860,South Bruce Grey Health Centre-Chesley,44.29863,-81.09316,upstream_site,1,0,0
+4861,Quinte Health - Belleville,44.162,-77.3614,remediated_verified,1,0,0
+4862,Quinte Health - Bancroft,45.0645,-77.8615,remediated_verified,1,0,0
+4863,Quinte Health - Trenton,44.1079,-77.5691,remediated_verified,1,0,0
+4864,Quinte Health - Picton,44.0101,-77.1352,remediated_verified,1,0,0
+4865,Atikokan General Hospital,48.75447,-91.59767,upstream_full,1,0,0
+4866,Huron Perth Healthcare Alliance-St. Marys,43.25923,-81.15163,upstream_site,1,0,0
+4867,Cambridge Memorial Hospital,43.37836,-80.32881,upstream_full,1,0,0
+4868,Erie Shores Healthcare,42.04897,-82.61458,upstream_full,1,0,0
+4869,Kingston Health Sciences Centre-Kingston General,44.22367,-76.49338,upstream_site,1,0,0
+4870,Kingston Health Sciences Centre-Hotel Dieu,44.23071,-76.48616,upstream_site,0,0,0
+4871,WRHN-Midtown,43.45629,-80.51205,upstream_full,1,0,0
+4872,Orillia Soldiers' Memorial Hospital,44.60491,-79.4258,upstream_full,1,0,0
+4873,Bluewater Health - Sarnia General Site,42.97675,-82.39034,upstream_stripped,1,0,0
+4874,Groves Memorial Community Hospital,43.69729,-80.39382,upstream_full,1,0,0
+4875,Wingham And District Hospital,43.88486,-81.3067,upstream_full,1,0,0
+4876,Listowel Memorial Hospital,43.73271,-80.94926,upstream_full,1,0,0
+4878,McCausland Hospital,48.78016,-87.10716,upstream_full,1,0,0
+4879,Timmins and District Hospital,48.48763,-81.3144,upstream_full,1,0,0
+4883,Four Counties Health Services Corporation,42.6833,-81.78909,upstream_alias,1,0,0
+4884,Hopital Montfort,45.4459,-75.63941,upstream_full,1,1,1
+4885,Brightshores Health System-Owen Sound,44.56985,-80.91191,upstream_site,1,0,0
+4886,Brightshores Health System-Markdale Site,44.31368,-80.64499,upstream_site,1,0,0
+4887,Brightshores Health System-Meaford Site,44.6058,-80.59957,upstream_site,1,0,0
+4888,Brightshores Health System-Southampton Site,44.49387,-81.36587,upstream_site,1,0,0
+4889,Brightshores Health System-Wiarton Site,44.73682,-81.13822,upstream_site,1,0,0
+4890,Mackenzie Health-Richmond Hill Hospital,43.87107,-79.45086,upstream_full,1,0,0
+4891,Scarborough Health Network-Centenary Site,43.7801,-79.1904,remediated_verified,1,0,0
+4892,Lakeridge Health-Ajax Site,43.8384,-79.0195,remediated_verified,1,0,0
+4893,Norfolk General Hospital,42.8353,-80.3139,upstream_full,1,0,0
+4894,Joseph Brant Hospital,43.31717,-79.80275,upstream_full,1,0,0
+4895,Sensenbrenner Hospital,49.42494,-82.42798,upstream_full,1,0,0
+4896,Strathroy Middlesex General Hospital,42.96107,-81.63368,upstream_full,1,0,0
+4897,Headwaters Health Care Centre-Dufferin,43.91991,-80.07404,upstream_full,1,0,0
+4898,Almonte General Hospital,45.22965,-76.18747,upstream_full,1,0,1
+4899,Manitouwadge General Hospital,49.12768,-85.82473,upstream_full,1,0,0
+4900,West Nipissing General Hospital,46.37229,-79.91761,upstream_full,1,0,0
+4901,Huron Perth Healthcare Alliance-Stratford,43.36806,-80.99681,upstream_site,1,0,0
+4902,Hopital Notre Dame Hospital (Hearst),49.68548,-83.67918,upstream_full,1,0,0
+4903,Lakeridge Health-Bowmanville Site,43.9102,-78.6808,remediated_verified,1,0,0
+4904,Lakeridge Health-Oshawa Site,43.9055,-78.869,remediated_verified,1,0,0
+4905,Lakeridge Health-Port Perry Site,44.1042,-78.951,remediated_verified,1,0,0
+4906,St. Francis Memorial Hospital,45.48218,-77.69457,upstream_full,1,0,0
+4907,Ross Memorial Hospital,44.3532,-78.7508,upstream_full,1,0,0
+4909,WRHN-Queen's Boulvard,43.4384,-80.5008,remediated_verified,1,0,0
+4910,Deep River And District Hospital,46.09101,-77.47504,upstream_full,1,0,0
+4911,Nipigon District Memorial Hospital,49.0157,-88.2761,upstream_full,1,0,0
+4912,Renfrew Victoria Hospital,45.48196,-76.69737,upstream_full,1,0,1
+4913,The Lady Minto Hospital,49.0707,-81.0215,upstream_alias,1,0,0
+4914,Brockville General Hospital,44.59787,-75.68135,upstream_full,1,0,1
+4915,Mattawa General Hospital,46.31081,-78.71363,upstream_full,1,0,0
+4916,Carleton Place And District Memorial Hospital,45.14114,-76.13688,upstream_full,1,0,1
+4917,Hanover And District Hospital,44.14162,-81.02953,upstream_full,1,0,0
+4920,Halton Healthcare Services Corp-Oakville,43.45171,-79.76488,upstream_site,1,0,0
+4921,Halton Healthcare Services Corp-Milton,43.49703,-79.86864,upstream_site,1,0,0
+4922,Kemptville District Hospital,45.00979,-75.64245,upstream_full,1,0,1
+4923,Smooth Rock Falls Hospital,49.27172,-81.6107,upstream_full,1,0,0
+4924,The Red Lake Margaret Cochenour Memorial Hospital,51.01328,-93.82185,upstream_alias3,1,0,0
+4925,Collingwood General And Marine Hospital,44.49989,-80.20285,upstream_full,1,0,0
+4926,Arnprior Regional Health,45.44117,-76.35304,upstream_alias3,1,0,1
+4928,Manitoulin Health Centre - Little Current,45.97857,-81.92655,upstream_full,1,0,0
+4929,Manitoulin Health Centre - Mindemoya Unit,45.7347,-82.1695,remediated_verified,1,0,0
+4930,Services De Sante De Chapleau Health Services,47.84098,-83.41483,upstream_alias3,1,0,0
+4931,Sunnybrook Health Sciences Centre,43.72275,-79.37554,upstream_full,1,0,0
+4932,Bingham Memorial Hospital,48.53905,-80.47044,upstream_full,1,0,0
+4933,North Wellington Health Care - Mount Forest,43.974,-80.73752,upstream_alias3,1,0,0
+4934,North Wellington Health Care - Palmerston,43.83888,-80.84303,upstream_site,1,0,0
+4935,Tor. East Hlth Ntwrk-Michael Garron Hosp,43.69016,-79.32502,upstream_site,1,0,0
+4936,Hamilton Health Sciences Corp-General,43.2618,-79.8548,remediated_verified,1,0,0
+4937,Niagara Health System-Fort Erie Douglas Site,42.91176,-78.92423,upstream_alias3,0,0,0
+4938,North York General Hospital,43.76919,-79.36258,upstream_full,1,0,0
+4939,Oak Valley Health-Markham Stouffville Hospital,43.88344,-79.23128,upstream_site,1,0,0
+4940,West Parry Sound Health Centre,45.34063,-80.01742,upstream_full,1,0,0
+4941,Northumberland Hills Hospital,43.9779,-78.19795,upstream_full,1,0,0
+4942,Chatham-Kent Health Alliance-Chatham,42.40572,-82.18538,upstream_corp,1,0,0
+4943,Chatham-Kent Health Alliance-Wallaceburg,42.5968,-82.3814,remediated_verified,1,0,0
+4944,St. Joseph's General Hospital,46.385,-82.66083,upstream_full,1,0,0
+4945,Georgian Bay General Hosp-Midland Site,44.74173,-79.91424,upstream_site,1,0,0
+4946,Centre For Addiction And Mental Health,43.64303,-79.41864,upstream_alias3,1,0,0
+4947,Glengarry Memorial Hospital,45.30684,-74.64451,upstream_full,1,0,1
+4948,William Osler Health System-Etobicoke Site,43.72908,-79.59789,upstream_site,1,0,0
+4949,London Hlth Sciences Ctr-Victoria Hosp,42.96026,-81.22547,upstream_site,1,0,0
+4950,Dryden Regional Health Centre,49.76969,-92.83924,upstream_full,1,0,0
+4951,Stevenson Memorial Hospital Alliston,44.15543,-79.87487,upstream_full,1,0,0
+4952,Lady Dunn Health Centre,48.00048,-84.7722,upstream_full,1,0,0
+4954,"St. Joseph's Health Care, London",43.00059,-81.25456,upstream_alias3,1,0,0
+4955,Bluewater Health-Charlotte Eleanor Englehart (Petrolia),42.8804,-82.1419,remediated_verified,1,0,0
+4956,Geraldton District Hospital,49.72348,-86.95639,upstream_full,1,0,0
+4957,Temiskaming Hospital,47.49562,-79.69333,upstream_full,1,0,0
+4958,Winchester District Memorial Hospital,45.08826,-75.35428,upstream_full,1,0,1
+4959,Hawkesbury And District General Hospital,45.5996,-74.60728,upstream_full,1,0,1
+4960,Anson General Hospital,48.76936,-80.68502,upstream_full,1,0,0
+4961,Hamilton Health Sciences Corp-Juravinski,43.23993,-79.84489,upstream_site,1,0,0
+4962,Hamilton Health Sciences Corp-McMaster,43.25955,-79.91738,upstream_site,1,0,0
+4963,London Hlth Sciences Ctr-University Hosp,43.01301,-81.27498,upstream_site,1,0,0
+4964,Thunder Bay Regional Hlth Sciences Ctr,48.42354,-89.26959,upstream_alias3,1,0,0
+4966,Haliburton Highlands Health Services Corp - Haliburton,44.92545,-78.73035,upstream_site,1,0,0
+4967,Brightshores Health System-Lions Head Site,44.98628,-81.24897,upstream_alias3,1,0,0
+4969,Cornwall Community Hospital,45.0295,-74.71795,upstream_full,1,0,1
+4970,Oak Valley Health-Uxbridge Hospital,44.10295,-79.1272,upstream_site,1,0,0
+4971,Muskoka Algonquin Healthcare-Huntsville,45.33922,-79.20574,upstream_site,1,0,0
+4972,Muskoka Algonquin Healthcare-Bracebridge,45.04778,-79.31469,upstream_site,1,0,0
+4973,Halton Healthcare Services Corp-Georgetown,43.64461,-79.93373,upstream_site,1,0,0
+4974,Brant Community Healthcare Sys-Brantford,43.15185,-80.27623,upstream_site,1,0,0
+4976,William Osler Health System-Civic Site,43.7483,-79.7435,remediated_verified,1,0,0
+4980,Weeneebayko Area Health Authority - Moose Factory,51.25009,-80.61707,upstream_full,1,0,0
+4981,North Bay Regional Health Centre,46.33488,-79.499,upstream_full,1,0,0
+4983,Trillium Health Partners-Credit Valley,43.55944,-79.70371,upstream_site,1,0,0
+4984,Trillium Health Partners-Mississauga,43.57193,-79.60808,upstream_site,1,0,0
+4985,Trillium Health Partners-Queensway Hlth,43.60999,-79.56272,upstream_alias3,0,0,0
+4987,North Shore Health Network - Thessalon Site,46.26293,-83.56243,upstream_full,0,0,0
+4989,Hamilton Health Sciences Corp-West Lincoln,43.18918,-79.54143,upstream_site,1,0,0
+4990,Humber River Health-Wilson Site,43.72789,-79.47795,upstream_stripped,1,0,0
+5038,Wilson Memorial General Hospital,48.7189,-86.37529,upstream_full,1,0,0
+5066,William Osler Health System-Peel Memorial,43.69088,-79.75124,upstream_site,0,0,0
+6003,Sioux Lookout Meno-Ya-Win Health Centre - Cntr,50.10564,-91.92789,upstream_stripped,1,0,0
+6585,Mackenzie Health-Cortellucci Vaughan Hosp,43.8529,-79.5378,remediated_verified,1,0,0
