@@ -23,7 +23,7 @@ Applying Little’s Law at an 85% ward occupancy ceiling, clearing that exit bot
 There is also a denominator detail in the public data: 8 of Ontario’s 159 reported ER sites are non-admitting urgent care or specialty centres, and 20 multi-site hospital campuses had duplicate or mislocated coordinates in public geocodes that required remediation before mapping.
 
 I built an end-to-end Python/SQLite audit reconciling Ontario Health site records with CIHI’s 2025–2026 NACRS release and published the capacity simulator and supporting tables on GitHub:
-[Link to your GitHub repository]
+https://github.com/CostaJr007/ontario-health-audit
 
 ---
 
@@ -46,4 +46,4 @@ To test what it would actually take to relieve the bottleneck, I reconciled 12 m
 2. Exit door (beds): Using Little’s Law at a safe 85% ward occupancy ceiling, restoring the 8-hour admission benchmark requires +103 staffed inpatient beds across Ottawa (+35 Civic, +35 General, +16 Queensway-Carleton, +11 Montfort, +5 CHEO) and +1,350 across Ontario — while enacted provincial budgets project 2,407 fewer funded beds by 2028–29 (FAO 2026).
 
 Full ETL audit, spatial remediation notes, and interactive capacity simulator:
-[Link to your GitHub repository]
+https://github.com/CostaJr007/ontario-health-audit
