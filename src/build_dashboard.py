@@ -127,9 +127,9 @@ def build_editorial_svg(
     W, H = 1080, 1350
 
     # Projectors: Left = Entire Ontario; Right = Focused Ottawa & Eastern Ontario zoom
-    proj_on = GeoBoxProjector(-95.2, -74.2, 41.7, 56.9, box_x=48, box_y=362, box_w=274, box_h=336)
+    proj_on = GeoBoxProjector(-95.2, -74.2, 41.7, 56.9, box_x=48, box_y=366, box_w=274, box_h=336)
     east_bbox = (-76.88, -74.48, 44.54, 45.76)
-    proj_east = GeoBoxProjector(*east_bbox, box_x=348, box_y=302, box_w=682, box_h=442)
+    proj_east = GeoBoxProjector(*east_bbox, box_x=348, box_y=320, box_w=682, box_h=428)
 
     # Render Entire Province polygons
     prov_paths: list[str] = []
@@ -212,13 +212,13 @@ def build_editorial_svg(
 
     # Mobile-legible (>=15px-17px), zero-overlap callout labels for Ottawa's 5 ERs + 2 regional anchors
     callouts_spec = [
-        ("4849", "TOH Civic", "32.3h · +35 beds", 654, 350, "end"),
-        ("4825", "Queensway-Carleton", "30.9h · +16 beds", 636, 456, "end"),
-        ("4884", "Hôpital Montfort", "27.0h · +11 beds", 770, 346, "start"),
-        ("4852", "TOH General", "30.1h · +35 beds", 782, 418, "start"),
-        ("4855", "CHEO (Pediatric)", "21.1h · +5 beds", 776, 492, "start"),
-        ("4912", "Renfrew · 15.0h", "", 416, 374, "middle"),
-        ("4969", "Cornwall · 14.2h", "", 934, 606, "middle"),
+        ("4849", "TOH Civic", "32.3h · +35 beds", 654, 366, "end"),
+        ("4825", "Queensway-Carleton", "30.9h · +16 beds", 636, 468, "end"),
+        ("4884", "Hôpital Montfort", "27.0h · +11 beds", 770, 362, "start"),
+        ("4852", "TOH General", "30.1h · +35 beds", 782, 432, "start"),
+        ("4855", "CHEO (Pediatric)", "21.1h · +5 beds", 776, 504, "start"),
+        ("4912", "Renfrew · 15.0h", "", 416, 390, "middle"),
+        ("4969", "Cornwall · 14.2h", "", 934, 616, "middle"),
     ]
 
     callout_svgs: list[str] = []
@@ -246,15 +246,15 @@ def build_editorial_svg(
                 f'font-size="15" font-weight="600" fill="#486581">{html.escape(sub)}</text>'
             )
 
-    # Annotate the 2 province-wide target-meeting ERs cleanly at 15px
+    # Annotate the 2 province-wide target-meeting ERs cleanly at 14.5px
     prov_callouts: list[str] = []
     for h in admitting_aug:
         if float(h["aug2026_adm_p90_h"]) <= 8.0:
             px, py = proj_on.project(float(h["lon"]), float(h["lat"]))
             is_lions = "Lions Head" in h["hospital_name"]
             short_nm = "Lion's Head (6.5h)" if is_lions else "St. Thomas (8.0h)"
-            ly_off = py - 20 if is_lions else py + 28
-            lx_off = px - 12
+            ly_off = py - 24 if is_lions else py + 28
+            lx_off = px - 24 if is_lions else px - 12
             prov_callouts.append(
                 f'<line x1="{px}" y1="{py}" x2="{lx_off + 2}" y2="{ly_off - 5}" stroke="#1F6391" stroke-width="1.3" />'
                 f'<text x="{lx_off}" y="{ly_off}" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" '
@@ -272,7 +272,7 @@ def build_editorial_svg(
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Ontario and Ottawa Emergency Care Capacity Audit">
   <defs>
     <clipPath id="east-clip">
-      <rect x="348" y="302" width="682" height="442" rx="6" />
+      <rect x="348" y="320" width="682" height="428" rx="6" />
     </clipPath>
   </defs>
 
@@ -293,13 +293,13 @@ def build_editorial_svg(
         letter-spacing="-0.4" fill="#172A3A">the 8-hour bed wait target.</text>
 
   <!-- Dateline -->
-  <text x="58" y="278" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19.5" font-weight="400"
+  <text x="58" y="274" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400"
         fill="#52606D">August 2026 performance · 90th-percentile (P90) wait for a bed</text>
 
   <!-- Map Section Headers -->
-  <text x="184" y="346" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
+  <text x="184" y="348" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
         font-size="17" font-weight="600" fill="#486581">Entire province</text>
-  <text x="689" y="290" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
+  <text x="689" y="310" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
         font-size="17" font-weight="600" fill="#486581">Ottawa and eastern Ontario (0 of {in_zoom_count} met target)</text>
 
   <!-- Left Map: Entire Province -->
@@ -312,10 +312,10 @@ def build_editorial_svg(
 
   <!-- Right Map: Ottawa & Eastern Ontario Zoom -->
   <g id="eastern-ontario-map" clip-path="url(#east-clip)">
-    <rect x="348" y="302" width="682" height="442" fill="#EAE9E1" rx="6" />
+    <rect x="348" y="320" width="682" height="428" fill="#EAE9E1" rx="6" />
     {"".join(east_paths)}
     {"".join(ottawa_highlight_paths)}
-    <text x="660" y="518" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
+    <text x="660" y="530" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
           font-size="15" font-weight="700" letter-spacing="2.2" fill="#627D98">CITY OF OTTAWA</text>
     {"".join(east_dots)}
     {"".join(callout_svgs)}
