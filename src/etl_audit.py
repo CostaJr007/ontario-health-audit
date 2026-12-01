@@ -110,9 +110,103 @@ def clean_num(raw_val: str | None) -> float | None:
     if raw_val is None:
         return None
     s = raw_val.strip().replace(",", "").rstrip("*†‡§")
-    if s.lower() in ("", "—", "-", "–", "x", "..", "...", "n/r", "n/a", "na", "none"):
+    if s.lower() in ("", "—", "-", "–", "x", "..", "...", "n/r", "n/a", "na", "none", "tbd", "no data available"):
         return None
     return float(s)
+
+
+def parse_duration_seconds(raw_val: str | None) -> int | None:
+    """Parses '8 min 58 sec' duration strings into total seconds."""
+    if not raw_val:
+        return None
+    s = raw_val.strip().lower()
+    if "no data" in s or s in ("", "tbd", "n/a"):
+        return None
+    mins, secs = 0, 0
+    parts = s.split()
+    for idx, token in enumerate(parts):
+        if token.startswith("min") and idx > 0 and parts[idx - 1].isdigit():
+            mins = int(parts[idx - 1])
+        elif token.startswith("sec") and idx > 0 and parts[idx - 1].isdigit():
+            secs = int(parts[idx - 1])
+    return mins * 60 + secs
+
+
+def parse_ottawa_ambulance_historical() -> list[dict[str, Any]]:
+    """Extracts 2015-2023 Ottawa population, CACC calls, and CTAS 1 compliance (O. Reg. 257/00)."""
+    amb_dir = RAW_DIR / "ontario_ambulance"
+    by_year: dict[int, dict[str, Any]] = {}
+
+    def ensure_yr(yr: int) -> dict[str, Any]:
+        if yr not in by_year:
+            by_year[yr] = {
+                "reporting_year": yr,
+                "population_estimate": None,
+                "density_per_km2": None,
+                "avg_response_seconds": None,
+                "cacc_call_volume": None,
+                "calls_per_1000_pop": None,
+                "ctas1_8min_target_pct": 75.0,
+                "ctas1_8min_actual_pct": None,
+                "sca_6min_actual_pct": None,
+            }
+        return by_year[yr]
+
+    with open(
+        amb_dir / "population_estimates_land_area_population_density_and_average_response_times.csv",
+        encoding="utf-8-sig",
+        errors="replace",
+    ) as f:
+        for row in csv.DictReader(f):
+            if row.get("Ambulance Service Coverage Area", "").strip().lower() != "ottawa":
+                continue
+            yr_str = (row.get("Reporting Year") or "").strip()
+            if not yr_str.isdigit() or int(yr_str) < 2015:
+                continue
+            rec = ensure_yr(int(yr_str))
+            pop = clean_num(row.get("Population Estimate"))
+            dens = clean_num(row.get("Population Density (Per km2)"))
+            rec["population_estimate"] = int(pop) if pop is not None else None
+            rec["density_per_km2"] = dens
+            rec["avg_response_seconds"] = parse_duration_seconds(row.get("Average Response Time"))
+
+    with open(amb_dir / "average_response_times_and_call_volumes.csv", encoding="utf-8-sig", errors="replace") as f:
+        for row in csv.DictReader(f):
+            if row.get("CACC Location", "").strip().lower() != "ottawa":
+                continue
+            yr_str = (row.get("Reporting Year") or "").strip()
+            if not yr_str.isdigit() or int(yr_str) < 2015:
+                continue
+            rec = ensure_yr(int(yr_str))
+            calls = clean_num(row.get("Call Volume"))
+            rec["cacc_call_volume"] = int(calls) if calls is not None else None
+
+    with open(
+        amb_dir / "paramedic_services_response_time_plans_and_performance.csv",
+        encoding="utf-8-sig",
+        errors="replace",
+    ) as f:
+        for row in csv.DictReader(f):
+            if row.get("Ambulance Service Coverage Area", "").strip().lower() != "ottawa":
+                continue
+            yr_str = (row.get("Reporting Year") or "").strip()
+            if not yr_str.isdigit() or int(yr_str) < 2015:
+                continue
+            sev = (row.get("Patient Severity ") or row.get("Patient Severity") or "").strip().upper()
+            perf = clean_num((row.get("Performance (%)") or "").replace("%", ""))
+            rec = ensure_yr(int(yr_str))
+            if sev == "CTAS 1":
+                rec["ctas1_8min_actual_pct"] = perf
+            elif sev == "SCA":
+                rec["sca_6min_actual_pct"] = perf
+
+    out: list[dict[str, Any]] = []
+    for yr in sorted(by_year):
+        rec = by_year[yr]
+        if rec["population_estimate"] and rec["cacc_call_volume"]:
+            rec["calls_per_1000_pop"] = round(rec["cacc_call_volume"] / rec["population_estimate"] * 1000.0, 2)
+        out.append(rec)
+    return out
 
 
 def audit_ambulance_freshness() -> dict[str, Any]:
@@ -301,7 +395,8 @@ def run_etl() -> dict[str, Any]:
             }
         )
 
-    # 4. Freshness & Cross-Source Reconciliation Audit
+    # 4. Freshness & Cross-Source Reconciliation Audit + Historical Pre-Hospital Series (2015-2023)
+    amb_ottawa_hist = parse_ottawa_ambulance_historical()
     amb_audit = audit_ambulance_freshness()
     freshness_records = [
         {
@@ -428,6 +523,18 @@ def run_etl() -> dict[str, Any]:
             audit_reason TEXT NOT NULL
         );
 
+        CREATE TABLE fact_ambulance_ottawa_historical (
+            reporting_year INTEGER PRIMARY KEY,
+            population_estimate INTEGER,
+            density_per_km2 REAL,
+            avg_response_seconds INTEGER,
+            cacc_call_volume INTEGER,
+            calls_per_1000_pop REAL,
+            ctas1_8min_target_pct REAL,
+            ctas1_8min_actual_pct REAL,
+            sca_6min_actual_pct REAL
+        );
+
         CREATE INDEX idx_er_month_ind ON fact_er_monthly(month, indicator);
         CREATE INDEX idx_er_snum ON fact_er_monthly(snum);
 
@@ -485,6 +592,14 @@ def run_etl() -> dict[str, Any]:
         "INSERT INTO audit_dataset_freshness VALUES (:dataset, :min_period, :max_period, :total_rows_scanned, :status, :audit_reason)",
         freshness_records,
     )
+    cur.executemany(
+        """INSERT INTO fact_ambulance_ottawa_historical VALUES (
+            :reporting_year, :population_estimate, :density_per_km2, :avg_response_seconds,
+            :cacc_call_volume, :calls_per_1000_pop, :ctas1_8min_target_pct,
+            :ctas1_8min_actual_pct, :sca_6min_actual_pct
+        )""",
+        amb_ottawa_hist,
+    )
     conn.commit()
     conn.close()
 
@@ -501,6 +616,7 @@ def run_etl() -> dict[str, Any]:
     write_csv(PROC_DIR / "fact_er_monthly_clean.csv", clean_er_rows)
     write_csv(PROC_DIR / "fact_cihi_provincial_nacrs_2025_2026.csv", cihi_nacrs_rows)
     write_csv(PROC_DIR / "fact_cihi_ontario_hospital_beds_2024_2025.csv", cihi_ontario_beds)
+    write_csv(PROC_DIR / "fact_ambulance_ottawa_2015_2023.csv", amb_ottawa_hist)
 
     audit_report = {
         "audited_at_utc": datetime.now(timezone.utc).isoformat(),
@@ -520,6 +636,10 @@ def run_etl() -> dict[str, Any]:
             "remediated_sites": geocode_fixes,
         },
         "cross_source_reconciliation": reconciliation,
+        "historical_ottawa_ambulance_2015_2023": {
+            "legislation": "Ontario Regulation 257/00 (General) under the Ambulance Act",
+            "records": amb_ottawa_hist,
+        },
     }
     (PROC_DIR / "audit_report.json").write_text(
         json.dumps(audit_report, indent=2, ensure_ascii=False), encoding="utf-8"

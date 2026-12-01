@@ -51,7 +51,48 @@ Every candidate public dataset was audited for recency prior to modeling (`min_a
 | **CIHI NACRS ED Visits & Lengths of Stay** *(FY `2025–2026` Q1–Q4 XLSX)* | `2025-04` → `2026-03` | `9` jurisdictions | `FRESH_APPROVED` | Final closed-year release published **Sept 17, 2026** (`>95%` Ontario ED coverage). |
 | **CIHI Hospital Beds Staffed and in Operation** *(FY `2024–2025` CMDB XLSX)* | `2024-04` → `2025-03` | `137` ON corps | `FRESH_APPROVED` | Latest official facility-level bed capacity release published **May 14, 2026**. |
 | **Ontario GeoHub (LIO `LIO_Open03` Layers 13 & 14)** | Current (`2026`) | `783` polygons | `FRESH_APPROVED` | Official Upper-Tier, District, and Single-Tier municipal boundaries (`WGS84`). |
-| **Ontario Data Catalogue – Land Ambulance Response Time Standard** | `2013` → **`2023`** | `4,617` | `STALE_EXCLUDED` | Quarantined by ETL gate: latest provincial CSV row stops at `2023` (3-year lag). |
+| **Land Ambulance Response Time Standard** (`data.ontario.ca`) | `2013` → **`2023`** | `4,617` | `HISTORICAL_2015_2023` | Quarantined from `2025–2026` ER model (3-year lag; `2023` CTAS `TBD`), parsed separately into `fact_ambulance_ottawa_2015_2023.csv`. |
+
+---
+
+## Regulatory & Policy Framework (What Is Law vs. Benchmark?)
+
+Distinguishing statutory law from operational policy targets prevents misstating obligations in public reporting:
+
+1. **8-Hour & 4-Hour ED Targets — Provincial Policy Benchmark (Not Statutory Law):**
+   Established in `2008` under Ontario's **Emergency Department Wait Time Strategy** (Ministry of Health / **Ontario Health**, tied historically to **Pay for Results [P4R]** funding): `90%` of admitted or high-urgency ED patients should complete their stay within **`8.0` hours**, and `90%` of low-urgency non-admitted patients within **`4.0` hours**.
+2. **85% Ward Occupancy Ceiling — International Queueing & Safety Standard:**
+   Cited by the **Ontario Hospital Association (OHA)**, **OECD**, **NICE**, and **CAEP** as the threshold above which inpatient wards lose surge buffers and ED access block escalates non-linearly (OECD acute occupancy averages `~72%`, whereas Ontario acute hospitals run near `96%` per FAO).
+3. **Ambulance Response Standards — Statutory Regulation (`O. Reg. 257/00` under the *Ambulance Act*):**
+   Unlike ED wait targets, municipal land ambulance response plans and annual reporting are **legally mandated under Ontario Regulation 257/00** (*Ambulance Act*, R.S.O. 1990). Ottawa's council-approved target requires paramedics on scene within **`8` minutes on `75%` of life-threatening CTAS 1 calls** (and `6` minutes on `65%` of Sudden Cardiac Arrests).
+
+---
+
+## Pre-Hospital Pressure: Ottawa Population & Ambulance Trend (`2015–2023` Audited Series)
+
+Although provincial CSVs on `data.ontario.ca` stop at `2023` (and are therefore excluded from the `2025–2026` hospital model), the audited `2015–2023` Ottawa records in `data/processed/fact_ambulance_ottawa_2015_2023.csv` demonstrate how population growth and hospital offload bottlenecks hit street-level emergency response:
+
+| Year | Ottawa Population | Density (`/km²`) | CACC Call Volume | Calls / `1,000` Pop | Avg Response Time | CTAS 1 (`≤8m`, Target `75%`) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`2015`** | `956,929` | `343.0` | `128,802` | `134.6` | `6m 08s` (`368s`) | `73.0%` |
+| **`2018`** | `1,007,501` | `361.1` | `139,221` | `138.2` | `6m 31s` (`391s`) | `78.0%` |
+| **`2019`** | `1,007,501` | `361.1` | `142,154` | `141.1` | `6m 55s` (`415s`) | `75.1%` |
+| **`2022`** | `1,054,800` | `378.0` | `138,705` | `131.5` | `9m 35s` (`575s`) | `61.8%` |
+| **`2023`** | `1,054,800` | `378.0` | `148,877` | `141.1` | `8m 58s` (`538s`) | `TBD` *(missing in open CSV)* |
+
+* **Demand outpaced population (`2015 → 2023`):** Ottawa's covered population grew **`+10.2%`**, while emergency ambulance call volume rose **`+15.6%`** (`128,802` → `148,877`) and average response time slowed **`+46.2%`** (`6m 08s` → `8m 58s`).
+* **Subsequent Municipal Reporting (`2024–2025`):** Ottawa Paramedic Service annual reports note that introducing the **Medical Priority Dispatch System (MPDS)** and **Dedicated Offload Nurses** recovered CTAS 1 compliance to `75.1%` in `2024`, before rising demand pushed `2025` back to `70.4%` — reinforcing why open provincial CSV reporting must be updated beyond `2023`.
+
+---
+
+## Quantified Data-Backed Recommendations
+
+1. **Prioritize Inpatient Bed Staffing & ALC Flow (`+103` Ottawa / `+1,350` Ontario) Before Expecting Walk-In Diversion to Clear ERs:**
+   Because admitted boarding consumes **`3.79×`** more ER capacity hours than all low-urgency visits combined, reversing the FAO-projected `−2,407` funded bed contraction and maintaining an **`85%` acute ward occupancy ceiling** (paired with Long-Term Care and Home Care discharges for Alternate Level of Care patients) has nearly four times the throughput impact of clinic diversion alone.
+2. **Protect Statutory CTAS 1 Ambulance Compliance (`O. Reg. 257/00`) via Dedicated Offload Staffing & Open-Data Modernization:**
+   Institutionalize Dedicated Offload Nurse coverage across Ottawa's five EDs so inpatient boarding does not strand paramedics in triage hallways, and enforce automated `2024–2026` publishing on `data.ontario.ca` (eliminating `3`-year lags and `TBD` cells).
+3. **Target Outpatient & Primary Care Capacity (`~9` Clinic FTEs / `~135` Family MDs in Ottawa; `~161` / `~2,106` Ontario) as a Complementary Pressure Valve:**
+   Deploy extended-hours urgent clinics and interprofessional Family Health Teams calibrated to unattached neighbourhoods (`1,187` active panel benchmark) to relieve `~10%–11%` of total ER stretcher-hours while upstream inpatient capacity is expanded.
 
 ---
 

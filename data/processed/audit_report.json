@@ -1,5 +1,5 @@
 {
-  "audited_at_utc": "2026-12-01T01:56:34.183696+00:00",
+  "audited_at_utc": "2026-12-01T03:27:11.809336+00:00",
   "freshness_audit": [
     {
       "dataset": "Ontario Health - Time Spent in Emergency Departments (via ER Waits Ranked)",
@@ -260,5 +260,109 @@
     "high_urgency_cases_oh_12m": 4102131,
     "ctas_1_3_discharged_cihi_fy": 3925489,
     "note": "5-month calendar window shift plus small-cell suppression in monthly site tables explains the minor ~2.6% difference in admitted volumes, confirming high cross-source integrity."
+  },
+  "historical_ottawa_ambulance_2015_2023": {
+    "legislation": "Ontario Regulation 257/00 (General) under the Ambulance Act",
+    "records": [
+      {
+        "reporting_year": 2015,
+        "population_estimate": 956929,
+        "density_per_km2": 343.0,
+        "avg_response_seconds": 368,
+        "cacc_call_volume": 128802,
+        "calls_per_1000_pop": 134.6,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 73.0,
+        "sca_6min_actual_pct": 63.7
+      },
+      {
+        "reporting_year": 2016,
+        "population_estimate": 973481,
+        "density_per_km2": 348.9,
+        "avg_response_seconds": 386,
+        "cacc_call_volume": 134000,
+        "calls_per_1000_pop": 137.65,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 73.2,
+        "sca_6min_actual_pct": 69.3
+      },
+      {
+        "reporting_year": 2017,
+        "population_estimate": 994837,
+        "density_per_km2": 356.5,
+        "avg_response_seconds": 397,
+        "cacc_call_volume": 132966,
+        "calls_per_1000_pop": 133.66,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 77.3,
+        "sca_6min_actual_pct": 68.2
+      },
+      {
+        "reporting_year": 2018,
+        "population_estimate": 1007501,
+        "density_per_km2": 361.1,
+        "avg_response_seconds": 391,
+        "cacc_call_volume": 139221,
+        "calls_per_1000_pop": 138.18,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 78.0,
+        "sca_6min_actual_pct": 73.2
+      },
+      {
+        "reporting_year": 2019,
+        "population_estimate": 1007501,
+        "density_per_km2": 361.1,
+        "avg_response_seconds": 415,
+        "cacc_call_volume": 142154,
+        "calls_per_1000_pop": 141.1,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 75.1,
+        "sca_6min_actual_pct": 76.1
+      },
+      {
+        "reporting_year": 2020,
+        "population_estimate": 1028514,
+        "density_per_km2": 368.6,
+        "avg_response_seconds": 425,
+        "cacc_call_volume": 142125,
+        "calls_per_1000_pop": 138.18,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 75.7,
+        "sca_6min_actual_pct": 77.3
+      },
+      {
+        "reporting_year": 2021,
+        "population_estimate": 1043130,
+        "density_per_km2": 368.6,
+        "avg_response_seconds": 525,
+        "cacc_call_volume": 129106,
+        "calls_per_1000_pop": 123.77,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 66.8,
+        "sca_6min_actual_pct": 63.8
+      },
+      {
+        "reporting_year": 2022,
+        "population_estimate": 1054800,
+        "density_per_km2": 378.0,
+        "avg_response_seconds": 575,
+        "cacc_call_volume": 138705,
+        "calls_per_1000_pop": 131.5,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": 61.8,
+        "sca_6min_actual_pct": 48.4
+      },
+      {
+        "reporting_year": 2023,
+        "population_estimate": 1054800,
+        "density_per_km2": 378.0,
+        "avg_response_seconds": 538,
+        "cacc_call_volume": 148877,
+        "calls_per_1000_pop": 141.14,
+        "ctas1_8min_target_pct": 75.0,
+        "ctas1_8min_actual_pct": null,
+        "sca_6min_actual_pct": null
+      }
+    ]
   }
 }

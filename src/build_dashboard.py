@@ -372,10 +372,10 @@ def build_editorial_svg(
   </g>
 
   <!-- Crisp, Mobile-Readable Methodological Caveats & Sources -->
-  <g transform="translate(58, 1192)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15.5" fill="#52606D">
-    <text x="0" y="0">Attaching 2.5M Ontarians requires ~2,106 family MD FTEs (~135 in Ottawa), yet walk-in diversion alone cannot clear wards.</text>
-    <text x="0" y="25">Little's Law (L = λW) above 4.85h healthy mean; 8 non-admitting urgent care sites excluded (1 of 151 ERs ≤8h over 12m).</text>
-    <text x="0" y="62" font-size="15" font-weight="500" fill="#627D98">
+  <g transform="translate(58, 1192)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#52606D">
+    <text x="0" y="0">Targets: Ontario Health Wait Time Strategy (8h P90) &amp; OHA/OECD 85% ward cap; 8 non-admitting urgent care sites excluded.</text>
+    <text x="0" y="25">Little's Law (L = λW) above 4.85h healthy mean; attaching 2.5M Ontarians requires ~2,106 family MD FTEs (~135 in Ottawa).</text>
+    <text x="0" y="62" font-size="14.5" font-weight="500" fill="#627D98">
       Source: Ontario Health &amp; CIHI NACRS (2025–26), CIHI Beds (2024–25), FAO (2026) · Boundaries: Ontario GeoHub
     </text>
   </g>

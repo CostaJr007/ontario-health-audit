@@ -1,49 +1,48 @@
 # LinkedIn Post Drafts — Ontario & Ottawa Emergency Care Audit
 
-Both drafts follow the exact editorial structure of your **Building Faster Fund** post: sober, factual, zero sensationalism, exposing the structural mechanism hidden behind official metrics, and pointing readers to the auditable GitHub repository.
+Both drafts match your editorial **Building Faster Fund** cadence: crisp factual hook, explicit distinction between statutory regulations and policy benchmarks, transparent ETL/freshness caveats, and quantified, data-backed recommendations.
 
 ---
 
-## Option 1 — Provincial + Ottawa Zoom (Matches Your BFF Post Cadence)
+## Option 1 — Full Editorial Post (Provincial + Ottawa + Ambulance & Proposals) — *Recommended*
 
-Ontario’s benchmark for moving an admitted emergency patient into a hospital bed is 8 hours. In August 2026, just 2 of 150 admitting hospital ERs met it.
+Under Ontario’s Emergency Department Wait Time Strategy, 90% of patients needing hospital admission should move from the ER to an inpatient bed within 8 hours.
 
-Across Ottawa and eastern Ontario, 0 of 16 admitting hospitals met that threshold.
+In August 2026, just 2 of 150 admitting hospital ERs met that benchmark. In Ottawa and eastern Ontario, 0 of 15 did.
 
-Ontario Health tracks emergency performance at the 90th percentile — the time within which 9 out of 10 visits are completed. Over the full 12-month period from September 2025 to August 2026, only 1 of 151 admitting ERs across the province averaged 8 hours or less (a small rural site with 66 admissions).
+Public debate often blames ER crowding on low-urgency walk-ins that belong in family clinics. Reconciling 12 months of Ontario Health site records (Sept 2025 – Aug 2026) with CIHI’s 2025–2026 NACRS data shows why that diagnosis misses the main bottleneck:
 
-Public debate often treats ER crowding as a front-door problem caused by walk-in visits that belong in family clinics. The flow math tells a different story.
+• 1.16M low-urgency walk-ins consumed 3.6M ER hours (412 spaces 24/7). Diverting half requires ~161 outpatient MD FTEs province-wide (~9 in Ottawa), alongside ~2,106 family physician FTEs to attach 2.5M unattached Ontarians.
+• 750K admitted patients waiting for ward beds consumed 13.7M ER hours — 3.8× more capacity, locking up 1,563 ER stretchers 24/7 across Ontario (119 across Ottawa’s 5 hospitals).
 
-Over 12 months, 1.16 million low-urgency non-admitted visits consumed 3.6 million ER patient-hours across Ontario. Diverting half of them to outpatient clinics would take roughly 161 clinical physician FTEs province-wide (about 9 FTEs in Ottawa), alongside the ~2,106 family physician FTEs needed to attach 2.5 million unattached Ontarians.
+Unlike municipal paramedic response targets — which are legally mandated under Ontario Regulation 257/00 (Ambulance Act) — the 8-hour ER target is a provincial policy benchmark, and the 85% safe ward occupancy ceiling is an operational standard (OHA/OECD). In Ottawa, audited provincial ambulance data (2015–2023) shows population grew +10.2% (957K → 1.05M) while ambulance calls jumped +15.6% (128.8K → 148.9K) and average response times slowed from 6m08s to 8m58s before provincial CSV reporting stalled at 2023.
 
-By contrast, 750,167 patients who needed hospital admission spent 13.7 million hours waiting inside ERs — 3.8 times the capacity load of all low-urgency walk-ins combined. At any given hour, 1,563 ER stretchers in Ontario (119 across Ottawa’s five hospitals) are occupied 24/7 by patients already admitted and waiting for an upstairs bed.
+What the data supports doing next:
+1. Restore staffed inpatient capacity (+103 beds in Ottawa; +1,350 across Ontario via Little’s Law at 85% occupancy) and accelerate Long-Term Care / Home Care discharges for ALC patients — instead of the −2,407 funded bed drop projected by the FAO by 2028–29.
+2. Protect statutory CTAS 1 ambulance response (75% within 8 min under O. Reg. 257/00) by sustaining Dedicated Offload Nurses and updating Ontario’s open ambulance portal beyond 2023.
+3. Pair bed expansion with ~9 clinic MD FTEs in Ottawa (~161 province-wide) as a targeted relief valve for walk-ins, rather than expecting primary care alone to clear inpatient gridlock.
 
-Applying Little’s Law at an 85% ward occupancy ceiling, clearing that exit bottleneck requires roughly +1,350 staffed inpatient beds continuously available across Ontario (+103 in Ottawa alone). Instead, the Financial Accountability Office’s 2026 spending review projects funded hospital beds falling by 2,407 between 2025–26 and 2028–29.
-
-There is also a denominator detail in the public data: 8 of Ontario’s 159 reported ER sites are non-admitting urgent care or specialty centres, and 20 multi-site hospital campuses had duplicate or mislocated coordinates in public geocodes that required remediation before mapping.
-
-I built an end-to-end Python/SQLite audit reconciling Ontario Health site records with CIHI’s 2025–2026 NACRS release and published the capacity simulator and supporting tables on GitHub:
+Full Python/SQLite audit, 20-campus spatial geocode remediation, and interactive capacity simulator:
 https://github.com/CostaJr007/ontario-health-audit
+
+#DataAnalytics #DataEngineering #OntarioHealth #Ottawa #SQL #Python #HealthcareAnalytics #PublicPolicy
 
 ---
 
-## Option 2 — Ottawa-First Local Angle (Strong for Ottawa Hiring Managers & Civic Network)
+## Option 2 — Tighter Feed Version (Shorter Mobile Read, Same Structure)
 
-In Ottawa’s five hospital emergency rooms, an average of 119 stretchers are occupied 24 hours a day by patients who have already been admitted — and are simply waiting for an inpatient bed.
+Ontario’s Emergency Department Wait Time Strategy sets an 8-hour (90th-percentile) benchmark to move an admitted ER patient into a hospital bed. In August 2026, just 2 of 150 admitting ERs met it — and 0 of 5 in Ottawa.
 
-In August 2026, 0 of Ottawa’s 5 hospitals met Ontario’s 8-hour (90th percentile) admission target:
-• The Ottawa Hospital – Civic: 32.3h P90 (17.0h mean)
-• Queensway-Carleton Hospital: 30.9h P90 (and 4.7h average wait just to see a physician — slowest in Ontario)
-• The Ottawa Hospital – General: 30.1h P90 (16.8h mean)
-• Hôpital Montfort: 27.0h P90 (16.2h mean)
-• CHEO: 21.1h P90 (11.5h mean)
+Over 12 months (Sept 2025 – Aug 2026), admitted patients waiting for ward beds consumed 13.7M ER hours across Ontario (1,563 stretchers occupied 24/7; 119 in Ottawa) — 3.8× more ER capacity than all 1.16M low-urgency walk-ins combined.
 
-Province-wide, only 2 of 150 admitting ERs met the 8-hour benchmark in August 2026.
+Meanwhile, audited Ottawa ambulance records (mandated under O. Reg. 257/00 of the Ambulance Act) show call demand outpacing population growth (+15.6% calls vs. +10.2% population from 2015–2023, before provincial CSV updates stalled at 2023).
 
-To test what it would actually take to relieve the bottleneck, I reconciled 12 months of Ontario Health site data (Sept 2025 – Aug 2026) with CIHI’s 2025–2026 emergency and hospital bed tables and modeled both ends of the funnel:
+Based on Little’s Law at the OHA/OECD 85% safe ward occupancy ceiling, three data-backed priorities stand out:
+1. Expand staffed inpatient beds & ALC discharge pathways (+103 beds in Ottawa; +1,350 in Ontario) — reversing the FAO’s projected −2,407 funded bed decline by 2028–29.
+2. Sustain Dedicated Offload Nurses and modernize open provincial ambulance reporting beyond 2023.
+3. Add ~9 outpatient clinic MD FTEs in Ottawa (~161 province-wide) to absorb 50% of low-urgency walk-ins alongside primary care expansion (~135 family MD FTEs in Ottawa).
 
-1. Front door (doctors): Attaching Ottawa’s ~160,000 unattached residents takes ~135 family physician FTEs, while diverting 50% of Ottawa’s low-urgency ER walk-ins takes ~9 outpatient clinic physician FTEs. Yet across Ontario, admitted boarding consumes 3.8× more ER hours than all low-urgency walk-ins combined.
-2. Exit door (beds): Using Little’s Law at a safe 85% ward occupancy ceiling, restoring the 8-hour admission benchmark requires +103 staffed inpatient beds across Ottawa (+35 Civic, +35 General, +16 Queensway-Carleton, +11 Montfort, +5 CHEO) and +1,350 across Ontario — while enacted provincial budgets project 2,407 fewer funded beds by 2028–29 (FAO 2026).
-
-Full ETL audit, spatial remediation notes, and interactive capacity simulator:
+Full ETL audit, spatial remediation notes, and interactive queueing simulator:
 https://github.com/CostaJr007/ontario-health-audit
+
+#DataAnalytics #DataEngineering #Ottawa #Ontario #HealthcareData #Python #SQL
