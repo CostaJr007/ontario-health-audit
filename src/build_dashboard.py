@@ -123,13 +123,13 @@ def build_editorial_svg(
     hospitals: list[dict[str, Any]],
     muni_features: list[dict[str, Any]],
 ) -> str:
-    """Generates the 1080x1350 (4:5 LinkedIn portrait) editorial SVG card."""
+    """Generates the mobile-optimized, responsive 1080x1350 (4:5) editorial SVG card."""
     W, H = 1080, 1350
 
-    # Projectors: Left = Entire Ontario; Right = Ottawa & Eastern Ontario zoom
-    proj_on = GeoBoxProjector(-95.2, -74.2, 41.7, 56.9, box_x=48, box_y=365, box_w=275, box_h=340)
-    east_bbox = (-77.45, -74.28, 44.42, 45.96)
-    proj_east = GeoBoxProjector(*east_bbox, box_x=350, box_y=305, box_w=680, box_h=445)
+    # Projectors: Left = Entire Ontario; Right = Focused Ottawa & Eastern Ontario zoom
+    proj_on = GeoBoxProjector(-95.2, -74.2, 41.7, 56.9, box_x=48, box_y=362, box_w=274, box_h=336)
+    east_bbox = (-76.88, -74.48, 44.54, 45.76)
+    proj_east = GeoBoxProjector(*east_bbox, box_x=348, box_y=302, box_w=682, box_h=442)
 
     # Render Entire Province polygons
     prov_paths: list[str] = []
@@ -147,154 +147,160 @@ def build_editorial_svg(
     zx2, zy2 = proj_on.project(east_bbox[1], east_bbox[2])
     zoom_box_svg = (
         f'<rect x="{zx1}" y="{zy1}" width="{round(zx2 - zx1, 1)}" height="{round(zy2 - zy1, 1)}" '
-        f'fill="rgba(23,42,58,0.06)" stroke="#172A3A" stroke-width="1.1" stroke-dasharray="3,2" />'
+        f'fill="rgba(23,42,58,0.07)" stroke="#172A3A" stroke-width="1.2" stroke-dasharray="3,2" />'
     )
 
     # Render Eastern Ontario & Ottawa zoom polygons (clipped to zoom viewport)
     east_paths: list[str] = []
     ottawa_highlight_paths: list[str] = []
     for feat in muni_features:
-        d = rings_to_svg_path(feat["geometry"], proj_east, bbox_filter=(-78.2, -74.0, 44.0, 46.5), min_seg_px=1.6)
+        d = rings_to_svg_path(feat["geometry"], proj_east, bbox_filter=(-77.6, -74.0, 44.1, 46.3), min_seg_px=1.6)
         if not d:
             continue
         short = (feat.get("properties", {}).get("MUNICIPAL_NAME_SHORTFORM") or "").upper()
         if "OTTAWA" in short:
             ottawa_highlight_paths.append(
-                f'<path d="{d}" fill="#CBD6E0" stroke="#8FA3B5" stroke-width="1.6" />'
+                f'<path d="{d}" fill="#CBD6E0" stroke="#8FA3B5" stroke-width="1.7" />'
             )
         else:
             east_paths.append(
                 f'<path d="{d}" fill="#E1E6EA" stroke="#F4F3EE" stroke-width="1.2" />'
             )
 
-    # Hospital points on Province Inset & Eastern Ontario Map (August 2026 admitting sites)
     admitting_aug = [h for h in hospitals if h["aug2026_adm_p90_h"] not in ("", None, "None")]
 
     def dot_color(p90_val: float) -> str:
         if p90_val <= 8.0:
-            return "#1F6391"  # Met 8h target (steel blue)
+            return "#1F6391"  # Met <=8h P90 target (steel blue)
         if p90_val >= 30.0:
-            return "#A62B2B"  # Severe >30h P90 (crimson)
-        return "#D97254"      # Missed 8-30h P90 (terracotta)
+            return "#A62B2B"  # Severe >=30h P90 (crimson)
+        return "#D97254"      # Missed 8.1-29.9h P90 (terracotta)
 
     prov_dots: list[str] = []
-    # Plot missed first, then the 2 target-met sites on top so they stand out clearly
     for h in sorted(admitting_aug, key=lambda r: 1 if float(r["aug2026_adm_p90_h"]) <= 8.0 else 0):
         p90 = float(h["aug2026_adm_p90_h"])
         px, py = proj_on.project(float(h["lon"]), float(h["lat"]))
-        r_px = 4.2 if p90 <= 8.0 else 2.3
-        stroke = 'stroke="#FFFFFF" stroke-width="1.1"' if p90 <= 8.0 else 'opacity="0.78"'
+        r_px = 4.8 if p90 <= 8.0 else 2.4
+        stroke = 'stroke="#FFFFFF" stroke-width="1.3"' if p90 <= 8.0 else 'opacity="0.80"'
         prov_dots.append(f'<circle cx="{px}" cy="{py}" r="{r_px}" fill="{dot_color(p90)}" {stroke} />')
 
+    # Subtle cartographic separation for Smyth Rd co-located campuses (TOH General & CHEO)
+    jitter_px: dict[str, tuple[float, float]] = {
+        "4852": (6.5, -5.0),  # TOH General
+        "4855": (4.5, 7.5),   # CHEO (same health campus on Smyth Rd)
+    }
+
     east_dots: list[str] = []
-    east_Lookup: dict[str, tuple[float, float, dict[str, Any]]] = {}
+    east_lookup: dict[str, tuple[float, float, dict[str, Any]]] = {}
+    in_zoom_count = 0
     for h in admitting_aug:
         lon, lat = float(h["lon"]), float(h["lat"])
         if east_bbox[0] <= lon <= east_bbox[1] and east_bbox[2] <= lat <= east_bbox[3]:
+            in_zoom_count += 1
             p90 = float(h["aug2026_adm_p90_h"])
             beds_need = float(h["staffed_beds_needed_target_85occ"])
             px, py = proj_east.project(lon, lat)
+            jx, jy = jitter_px.get(h["snum"], (0.0, 0.0))
+            px, py = round(px + jx, 1), round(py + jy, 1)
             is_ott = int(h["is_ottawa_core"]) == 1
-            radius = max(5.0, min(11.5, 4.5 + math.sqrt(max(0.0, beds_need)) * 1.1)) if is_ott else 4.6
+            radius = max(5.8, min(11.5, 4.8 + math.sqrt(max(0.0, beds_need)) * 1.05)) if is_ott else 5.0
             east_dots.append(
                 f'<circle cx="{px}" cy="{py}" r="{round(radius, 1)}" fill="{dot_color(p90)}" '
-                f'stroke="#F4F3EE" stroke-width="1.5" />'
+                f'stroke="#F4F3EE" stroke-width="1.7" />'
             )
-            east_Lookup[h["snum"]] = (px, py, h)
+            east_lookup[h["snum"]] = (px, py, h)
 
-    # Hand-tuned, zero-overlap callout labels for Ottawa's 5 hospitals + regional anchors
-    # Each tuple: (snum, title, subtitle, label_x, label_y, text_anchor)
+    # Mobile-legible (>=15px-17px), zero-overlap callout labels for Ottawa's 5 ERs + 2 regional anchors
     callouts_spec = [
-        ("4884", "Hôpital Montfort", "27.0h P90 · +11 beds", 790, 362, "start"),
-        ("4849", "TOH Civic", "32.3h P90 · +35 beds", 648, 384, "end"),
-        ("4852", "TOH General", "30.1h P90 · +35 beds", 815, 430, "start"),
-        ("4855", "CHEO (Pediatric)", "21.1h P90 · +5 beds", 815, 496, "start"),
-        ("4825", "Queensway-Carleton", "30.9h P90 · +16 beds", 628, 488, "end"),
-        ("4842", "Pembroke", "31.0h P90", 454, 336, "start"),
-        ("4969", "Cornwall", "14.2h P90", 924, 618, "middle"),
-        ("4914", "Brockville", "28.7h P90", 706, 716, "end"),
+        ("4849", "TOH Civic", "32.3h · +35 beds", 654, 350, "end"),
+        ("4825", "Queensway-Carleton", "30.9h · +16 beds", 636, 456, "end"),
+        ("4884", "Hôpital Montfort", "27.0h · +11 beds", 770, 346, "start"),
+        ("4852", "TOH General", "30.1h · +35 beds", 782, 418, "start"),
+        ("4855", "CHEO (Pediatric)", "21.1h · +5 beds", 776, 492, "start"),
+        ("4912", "Renfrew · 15.0h", "", 416, 374, "middle"),
+        ("4969", "Cornwall · 14.2h", "", 934, 606, "middle"),
     ]
 
     callout_svgs: list[str] = []
     for snum, title, sub, lx, ly, anchor in callouts_spec:
-        if snum not in east_Lookup:
+        if snum not in east_lookup:
             continue
-        dx, dy, _ = east_Lookup[snum]
-        # Leader line endpoint slightly offset toward dot
-        line_end_x = lx + (6 if anchor == "end" else (-6 if anchor == "start" else 0))
-        line_end_y = ly - 4
-        box_w = max(len(title), len(sub)) * 7.2 + 16
-        box_h = 38 if sub else 22
+        dx, dy, _ = east_lookup[snum]
+        line_end_x = lx + (8 if anchor == "end" else (-8 if anchor == "start" else 0))
+        line_end_y = (ly + 8) if (anchor == "middle" and ly < dy) else (ly - 14 if anchor == "middle" else ly - 4)
+        box_w = max(len(title) * 9.2, len(sub) * 8.4) + 18
+        box_h = 44 if sub else 26
         bx = lx - box_w if anchor == "end" else (lx - box_w / 2 if anchor == "middle" else lx)
-        by = ly - 17
+        by = ly - 19
         callout_svgs.append(
             f'<line x1="{dx}" y1="{dy}" x2="{line_end_x}" y2="{line_end_y}" '
-            f'stroke="#34495E" stroke-width="1.15" />'
+            f'stroke="#334E68" stroke-width="1.35" />'
             f'<rect x="{round(bx, 1)}" y="{round(by, 1)}" width="{round(box_w, 1)}" height="{box_h}" '
-            f'rx="3" fill="#F4F3EE" fill-opacity="0.92" />'
+            f'rx="4" fill="#F4F3EE" fill-opacity="0.93" />'
             f'<text x="{lx}" y="{ly}" text-anchor="{anchor}" font-family="Inter, Segoe UI, Arial, sans-serif" '
-            f'font-size="13.5" font-weight="700" fill="#172A3A">{html.escape(title)}</text>'
+            f'font-size="16.5" font-weight="700" fill="#172A3A">{html.escape(title)}</text>'
         )
         if sub:
             callout_svgs.append(
-                f'<text x="{lx}" y="{ly + 16}" text-anchor="{anchor}" font-family="Inter, Segoe UI, Arial, sans-serif" '
-                f'font-size="12" font-weight="500" fill="#52606D">{html.escape(sub)}</text>'
+                f'<text x="{lx}" y="{ly + 19}" text-anchor="{anchor}" font-family="Inter, Segoe UI, Arial, sans-serif" '
+                f'font-size="15" font-weight="600" fill="#486581">{html.escape(sub)}</text>'
             )
 
-    # Also annotate the 2 hospitals on the province map that actually met <=8h in Aug 2026
+    # Annotate the 2 province-wide target-meeting ERs cleanly at 15px
     prov_callouts: list[str] = []
     for h in admitting_aug:
         if float(h["aug2026_adm_p90_h"]) <= 8.0:
             px, py = proj_on.project(float(h["lon"]), float(h["lat"]))
-            short_nm = "Lion's Head (6.5h)" if "Lions Head" in h["hospital_name"] else "St. Thomas (8.0h)"
-            ly_off = py - 18 if "Lions" in h["hospital_name"] else py + 24
-            lx_off = px - 10
+            is_lions = "Lions Head" in h["hospital_name"]
+            short_nm = "Lion's Head (6.5h)" if is_lions else "St. Thomas (8.0h)"
+            ly_off = py - 20 if is_lions else py + 28
+            lx_off = px - 12
             prov_callouts.append(
-                f'<line x1="{px}" y1="{py}" x2="{lx_off}" y2="{ly_off - 4}" stroke="#1F6391" stroke-width="1.1" />'
+                f'<line x1="{px}" y1="{py}" x2="{lx_off + 2}" y2="{ly_off - 5}" stroke="#1F6391" stroke-width="1.3" />'
                 f'<text x="{lx_off}" y="{ly_off}" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" '
-                f'font-size="11.5" font-weight="600" fill="#1F6391">{html.escape(short_nm)}</text>'
+                f'font-size="14.5" font-weight="700" fill="#1F6391">{html.escape(short_nm)}</text>'
             )
 
     # Flow comparison bar proportions (12-month Ontario patient-hours)
     on_sum = summary["ontario"]
     adm_hrs_m = round(on_sum["admitted_patient_hours_12m"] / 1_000_000, 1)  # 13.7M
     low_hrs_m = round(on_sum["low_urgency_patient_hours_12m"] / 1_000_000, 1)  # 3.6M
-    bar_max_w = 560.0
+    bar_max_w = 470.0
     adm_bar_w = bar_max_w
     low_bar_w = round(bar_max_w * (on_sum["low_urgency_patient_hours_12m"] / on_sum["admitted_patient_hours_12m"]), 1)
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Ontario and Ottawa Emergency Care Capacity Audit">
   <defs>
     <clipPath id="east-clip">
-      <rect x="348" y="298" width="684" height="465" rx="4" />
+      <rect x="348" y="302" width="682" height="442" rx="6" />
     </clipPath>
   </defs>
 
-  <!-- Editorial Paper Background -->
+  <!-- Editorial Warm Paper Canvas -->
   <rect width="{W}" height="{H}" fill="#F4F3EE" />
 
   <!-- Top Kicker -->
-  <text x="58" y="66" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700"
-        letter-spacing="1.4" fill="#4A5868">ONTARIO &amp; OTTAWA  /  EMERGENCY CARE CAPACITY AUDIT</text>
+  <text x="58" y="64" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700"
+        letter-spacing="1.4" fill="#486581">ONTARIO &amp; OTTAWA  /  EMERGENCY CARE AUDIT</text>
 
   <!-- Primary Headline -->
-  <text x="55" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="800"
-        letter-spacing="-1.5" fill="#172A3A">Only 2 of 150</text>
+  <text x="55" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="82" font-weight="800"
+        letter-spacing="-1.6" fill="#172A3A">Only 2 of 150</text>
 
-  <text x="58" y="198" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="35" font-weight="700"
+  <text x="58" y="198" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="700"
         letter-spacing="-0.4" fill="#172A3A">admitting hospital ERs met</text>
-  <text x="58" y="240" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="35" font-weight="700"
+  <text x="58" y="241" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="36" font-weight="700"
         letter-spacing="-0.4" fill="#172A3A">the 8-hour bed wait target.</text>
 
-  <!-- Subtitle / Vintage -->
-  <text x="58" y="276" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="400"
-        fill="#566370">August 2026 performance · 12-month flow audit (Sept 2025 – Aug 2026)</text>
+  <!-- Dateline -->
+  <text x="58" y="278" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19.5" font-weight="400"
+        fill="#52606D">August 2026 performance · 90th-percentile (P90) wait for a bed</text>
 
-  <!-- Map Section Titles -->
-  <text x="180" y="346" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
-        font-size="15.5" font-weight="600" fill="#4A5868">Entire province (150 ERs)</text>
-  <text x="690" y="290" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
-        font-size="15.5" font-weight="600" fill="#4A5868">Ottawa and eastern Ontario (0 of 16 met target)</text>
+  <!-- Map Section Headers -->
+  <text x="184" y="346" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="17" font-weight="600" fill="#486581">Entire province</text>
+  <text x="689" y="290" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
+        font-size="17" font-weight="600" fill="#486581">Ottawa and eastern Ontario (0 of {in_zoom_count} met target)</text>
 
   <!-- Left Map: Entire Province -->
   <g id="province-map">
@@ -304,75 +310,73 @@ def build_editorial_svg(
     {"".join(prov_callouts)}
   </g>
 
-  <!-- Right Map: Eastern Ontario & Ottawa Zoom -->
+  <!-- Right Map: Ottawa & Eastern Ontario Zoom -->
   <g id="eastern-ontario-map" clip-path="url(#east-clip)">
-    <rect x="348" y="298" width="684" height="465" fill="#ECEBE4" rx="4" />
+    <rect x="348" y="302" width="682" height="442" fill="#EAE9E1" rx="6" />
     {"".join(east_paths)}
     {"".join(ottawa_highlight_paths)}
-    <text x="688" y="534" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
-          font-size="12" font-weight="700" letter-spacing="2.0" fill="#6E8294">CITY OF OTTAWA</text>
+    <text x="660" y="518" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="15" font-weight="700" letter-spacing="2.2" fill="#627D98">CITY OF OTTAWA</text>
     {"".join(east_dots)}
     {"".join(callout_svgs)}
   </g>
 
-  <!-- Map Legend -->
-  <g transform="translate(58, 790)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15.5" fill="#172A3A">
-    <rect x="0" y="-12" width="26" height="12" rx="2" fill="#1F6391" />
-    <text x="36" y="-1" font-weight="600">Met ≤8h P90 target (2)</text>
+  <!-- Map Legend (Mobile-Ready 17.5px) -->
+  <g transform="translate(58, 782)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" fill="#172A3A">
+    <rect x="0" y="-13" width="28" height="13" rx="2.5" fill="#1F6391" />
+    <text x="38" y="-1" font-weight="700">Met ≤8h target (2)</text>
 
-    <rect x="242" y="-12" width="26" height="12" rx="2" fill="#D97254" />
-    <text x="278" y="-1" font-weight="500">8.1–29.9h P90 (106)</text>
+    <rect x="242" y="-13" width="28" height="13" rx="2.5" fill="#D97254" />
+    <text x="280" y="-1" font-weight="500">8.1–29.9h wait (106)</text>
 
-    <rect x="470" y="-12" width="26" height="12" rx="2" fill="#A62B2B" />
-    <text x="506" y="-1" font-weight="600">≥30h P90 boarding (42 · incl. 3 in Ottawa)</text>
+    <rect x="492" y="-13" width="28" height="13" rx="2.5" fill="#A62B2B" />
+    <text x="530" y="-1" font-weight="700">≥30h boarding (42 · incl. 3 in Ottawa)</text>
   </g>
 
   <!-- Divider 1 -->
-  <line x1="58" y1="822" x2="1022" y2="822" stroke="#CFD5DA" stroke-width="1.4" />
+  <line x1="58" y1="812" x2="1022" y2="812" stroke="#CBD2D9" stroke-width="1.5" />
 
-  <!-- Analytical Comparison Strip: Where ER Stretcher-Hours Actually Go -->
-  <text x="58" y="854" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700"
-        letter-spacing="0.6" fill="#172A3A">WHERE ER CAPACITY HOURS ACTUALLY GO (12-MONTH ONTARIO FLOW MODEL)</text>
+  <!-- Objective Capacity Comparison Strip -->
+  <text x="58" y="846" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700"
+        letter-spacing="0.8" fill="#486581">12-MONTH ER CAPACITY LOAD: BED BOARDING VS. WALK-INS</text>
 
   <!-- Bar 1: Admitted Boarding -->
-  <text x="58" y="888" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600"
-        fill="#172A3A">Admitted waiting for beds (750K)</text>
-  <rect x="330" y="872" width="{adm_bar_w}" height="22" rx="3" fill="#A62B2B" />
-  <text x="{330 + adm_bar_w + 12}" y="889" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15"
-        font-weight="700" fill="#A62B2B">{adm_hrs_m}M hrs (3.8×)</text>
-  <text x="330" y="911" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#566370">
-    Occupies 1,563 ER stretchers 24/7 across Ontario (119 stretchers 24/7 in Ottawa's 5 ERs)
+  <text x="58" y="886" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700"
+        fill="#172A3A">Admitted waiting for beds</text>
+  <rect x="310" y="868" width="{adm_bar_w}" height="24" rx="3" fill="#A62B2B" />
+  <text x="{310 + adm_bar_w + 14}" y="887" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17.5"
+        font-weight="800" fill="#A62B2B">{adm_hrs_m}M hrs (3.8×)</text>
+  <text x="310" y="912" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#52606D">
+    750K admissions · blocks 1,563 ER stretchers 24/7 (119 in Ottawa)
   </text>
 
-  <!-- Bar 2: All Low-Urgency Walk-Ins -->
-  <text x="58" y="948" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="500"
-        fill="#3E4C59">Low-urgency walk-ins (1.16M)</text>
-  <rect x="330" y="932" width="{low_bar_w}" height="22" rx="3" fill="#6E8CA0" />
-  <text x="{330 + low_bar_w + 12}" y="949" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15"
-        font-weight="600" fill="#3E4C59">{low_hrs_m}M hrs (412 spaces 24/7 · ~161 clinic MD FTEs divert 50%)</text>
+  <!-- Bar 2: Low-Urgency Walk-Ins -->
+  <text x="58" y="952" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="500"
+        fill="#334E68">Low-urgency walk-ins</text>
+  <rect x="310" y="934" width="{low_bar_w}" height="24" rx="3" fill="#6E8CA0" />
+  <text x="{310 + low_bar_w + 14}" y="953" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16.5"
+        font-weight="600" fill="#334E68">{low_hrs_m}M hrs · 1.16M visits (~161 clinic MD FTEs divert 50%)</text>
 
   <!-- Divider 2 -->
-  <line x1="58" y1="980" x2="1022" y2="980" stroke="#CFD5DA" stroke-width="1.4" />
+  <line x1="58" y1="984" x2="1022" y2="984" stroke="#CBD2D9" stroke-width="1.5" />
 
-  <!-- Bottom Two-Column Editorial KPIs -->
-  <g transform="translate(58, 1048)" font-family="Inter, Segoe UI, Arial, sans-serif">
-    <text x="0" y="0" font-size="48" font-weight="800" letter-spacing="-0.8" fill="#172A3A">+1,350 beds</text>
-    <text x="0" y="34" font-size="19" font-weight="600" fill="#1F6391">+103 staffed beds in Ottawa alone</text>
-    <text x="0" y="62" font-size="17" fill="#566370">Staffed inpatient beds needed at 85% ward</text>
-    <text x="0" y="86" font-size="17" fill="#566370">occupancy to restore ≤8h ER admissions</text>
+  <!-- Symmetric Two-Column Editorial KPIs (Pure Bed Need vs. Planned Bed Cut) -->
+  <g transform="translate(58, 1054)" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="0" y="0" font-size="52" font-weight="800" letter-spacing="-1.0" fill="#172A3A">+1,350 beds</text>
+    <text x="0" y="34" font-size="19" font-weight="500" fill="#52606D">Staffed beds needed at 85% ward</text>
+    <text x="0" y="60" font-size="19" font-weight="700" fill="#1F6391">occupancy to meet ≤8h (+103 in Ottawa)</text>
 
-    <text x="515" y="0" font-size="48" font-weight="800" letter-spacing="-0.8" fill="#A62B2B">−2,407 beds</text>
-    <text x="515" y="34" font-size="19" font-weight="600" fill="#566370">~2,106 family MD FTEs for 2.5M unattached</text>
-    <text x="515" y="62" font-size="17" fill="#566370">Projected drop in funded Ontario hospital</text>
-    <text x="515" y="86" font-size="17" fill="#566370">beds by 2028–29 under budget plans (FAO)</text>
+    <text x="512" y="0" font-size="52" font-weight="800" letter-spacing="-1.0" fill="#A62B2B">−2,407 beds</text>
+    <text x="512" y="34" font-size="19" font-weight="500" fill="#52606D">Projected drop in funded Ontario</text>
+    <text x="512" y="60" font-size="19" font-weight="500" fill="#52606D">hospital beds by 2028–29 (FAO 2026)</text>
   </g>
 
-  <!-- Methodological Caveat & Sources Footer -->
-  <g transform="translate(58, 1200)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14.5" fill="#566370">
-    <text x="0" y="0">Over 12 months, only 1 of 151 admitting ERs averaged ≤8h at P90; 8 non-admitting urgent care sites excluded.</text>
-    <text x="0" y="23">Bed model applies Little's Law (L = λW) above the 4.85h empirical healthy mean; conservative 8h-mean floor = +1,040 beds.</text>
-    <text x="0" y="58" font-size="13.5" fill="#687684">
-      Source: Ontario Health &amp; CIHI NACRS (2025–26), CIHI Hospital Beds (2024–25), FAO (2026) · Boundaries: Ontario GeoHub
+  <!-- Crisp, Mobile-Readable Methodological Caveats & Sources -->
+  <g transform="translate(58, 1192)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15.5" fill="#52606D">
+    <text x="0" y="0">Attaching 2.5M Ontarians requires ~2,106 family MD FTEs (~135 in Ottawa), yet walk-in diversion alone cannot clear wards.</text>
+    <text x="0" y="25">Little's Law (L = λW) above 4.85h healthy mean; 8 non-admitting urgent care sites excluded (1 of 151 ERs ≤8h over 12m).</text>
+    <text x="0" y="62" font-size="15" font-weight="500" fill="#627D98">
+      Source: Ontario Health &amp; CIHI NACRS (2025–26), CIHI Beds (2024–25), FAO (2026) · Boundaries: Ontario GeoHub
     </text>
   </g>
 </svg>
@@ -582,15 +586,17 @@ def build_interactive_html(
   <main>
     <div class="grid-2">
       <section class="panel">
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:8px;">
-          <h2 style="margin:0;">Editorial Infographic Card (4:5 LinkedIn Export)</h2>
-          <div style="display:flex; gap:8px;">
-            <button id="btn-dl-png" style="cursor:pointer; background:#172A3A; color:#FFF; border:none; border-radius:5px; padding:7px 12px; font-size:12.5px; font-weight:700;">Download PNG (2160×2700)</button>
-            <button id="btn-dl-svg" style="cursor:pointer; background:#F4F3EE; color:#172A3A; border:1px solid #C5CDD4; border-radius:5px; padding:7px 12px; font-size:12.5px; font-weight:600;">Download SVG</button>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:8px;">
+          <h2 style="margin:0;">Editorial Infographic Card (4:5 Responsive)</h2>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button id="btn-view-desk" style="cursor:pointer; background:#E3F0F8; color:#1F6391; border:1px solid #B6D4E8; border-radius:5px; padding:6px 10px; font-size:12px; font-weight:700;">Desktop View</button>
+            <button id="btn-view-mob" style="cursor:pointer; background:#F4F3EE; color:#566370; border:1px solid #C5CDD4; border-radius:5px; padding:6px 10px; font-size:12px; font-weight:600;">Mobile Feed (375px)</button>
+            <button id="btn-dl-png" style="cursor:pointer; background:#172A3A; color:#FFF; border:none; border-radius:5px; padding:6px 12px; font-size:12px; font-weight:700;">Download PNG (2160×2700)</button>
+            <button id="btn-dl-svg" style="cursor:pointer; background:#F4F3EE; color:#172A3A; border:1px solid #C5CDD4; border-radius:5px; padding:6px 10px; font-size:12px; font-weight:600;">SVG</button>
           </div>
         </div>
-        <p class="lead">Vector cartographic render built from Ontario GeoHub municipal polygons and remediated hospital coordinates.</p>
-        <div class="svg-preview" id="svg-card-holder">
+        <p class="lead">Mobile-optimized typography (≥15px) and official Ontario GeoHub municipal polygons. Toggle Mobile Feed (375px) to verify smartphone legibility.</p>
+        <div class="svg-preview" id="svg-card-holder" style="margin:0 auto; transition:max-width 0.2s ease;">
           {svg_content}
         </div>
       </section>
@@ -795,6 +801,22 @@ def build_interactive_html(
     updateSimulator();
     renderTable();
 
+    document.getElementById('btn-view-desk').addEventListener('click', () => {{
+      document.getElementById('svg-card-holder').style.maxWidth = '100%';
+      document.getElementById('btn-view-desk').style.background = '#E3F0F8';
+      document.getElementById('btn-view-desk').style.color = '#1F6391';
+      document.getElementById('btn-view-mob').style.background = '#F4F3EE';
+      document.getElementById('btn-view-mob').style.color = '#566370';
+    }});
+
+    document.getElementById('btn-view-mob').addEventListener('click', () => {{
+      document.getElementById('svg-card-holder').style.maxWidth = '375px';
+      document.getElementById('btn-view-mob').style.background = '#E3F0F8';
+      document.getElementById('btn-view-mob').style.color = '#1F6391';
+      document.getElementById('btn-view-desk').style.background = '#F4F3EE';
+      document.getElementById('btn-view-desk').style.color = '#566370';
+    }});
+
     document.getElementById('btn-dl-svg').addEventListener('click', () => {{
       const svgEl = document.querySelector('#svg-card-holder svg');
       const xml = new XMLSerializer().serializeToString(svgEl);
@@ -808,8 +830,12 @@ def build_interactive_html(
     }});
 
     document.getElementById('btn-dl-png').addEventListener('click', () => {{
-      const svgEl = document.querySelector('#svg-card-holder svg');
-      const xml = new XMLSerializer().serializeToString(svgEl);
+      const origSvg = document.querySelector('#svg-card-holder svg');
+      const clone = origSvg.cloneNode(true);
+      // Force native 2x vector rasterization before drawing onto 2160x2700 canvas
+      clone.setAttribute('width', '2160');
+      clone.setAttribute('height', '2700');
+      const xml = new XMLSerializer().serializeToString(clone);
       const blob = new Blob([xml], {{ type: 'image/svg+xml;charset=utf-8' }});
       const url = URL.createObjectURL(blob);
       const img = new Image();
