@@ -1,5 +1,8 @@
 # Ontario & Ottawa Emergency Care Capacity Audit (2025–2026)
 
+> **Live Interactive Simulator:** [costajr007.github.io/ontario-health-audit/outputs/interactive_dashboard.html](https://costajr007.github.io/ontario-health-audit/outputs/interactive_dashboard.html)
+
+
 Reproducible ETL pipeline, data-quality audit, and queueing/workforce capacity model examining emergency department (ED) bottlenecks across **159 Ontario emergency rooms and urgent care sites**, with a regional deep dive into **Ottawa's five acute-care hospitals**.
 
 <p align="center">
