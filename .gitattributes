@@ -1,3 +1,2 @@
-*.html linguist-detectable=false
-*.svg linguist-detectable=false
-*.geojson linguist-detectable=false
+*.html linguist-generated=true linguist-vendored=true
+*.svg linguist-generated=true
